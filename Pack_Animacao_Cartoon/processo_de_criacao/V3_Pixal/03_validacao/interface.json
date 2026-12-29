@@ -1,0 +1,18 @@
+{
+  "studio": "http://localhost:5178/v3.html",
+  "result": "pass",
+  "observed": [
+    "Cinco personagens carregados com 18 botões de animação",
+    "Seleção individual de Beto e elenco completo",
+    "Sentado de perfil, com e sem ossos, pés visíveis acima dos controles",
+    "Pausa e slider no instante zero",
+    "Troca de animação enquanto pausado aplica a pose imediatamente",
+    "Seleção de olhos neutros e sorriso aplicada ao elenco",
+    "Piscar automático pode ser desligado e religado",
+    "Cenário Estrada e captura PNG com o cenário composto",
+    "Reprodução ao vivo restaurada para a entrega",
+    "Console da página entregue sem erros"
+  ],
+  "linksHTTP200": ["/v3.html", "/index.html", "/versoes/v1_procedural/index.html", "/versoes/v2_trellis_original/index.html"],
+  "capture": "processo_de_criacao/V3_Pixal/04_capturas/estudio_v3_final.png"
+}

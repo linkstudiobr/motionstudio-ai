@@ -1,0 +1,14 @@
+{
+  "version": "trellis",
+  "path": "processo_de_criacao/Beto_regeneracao_IA/04_modelos/trellis_115_limpo/trellis_beto_limpo_115_00001.glb",
+  "static": true,
+  "meshes": [
+    {
+      "vertices": 251159,
+      "triangles": 294385,
+      "uv": true,
+      "material": "MeshStandardMaterial",
+      "map": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+pipeline_id: "commercial-promo-pipeline"
+name: "High-Converting Commercial Promo & Marketing Reel Pipeline"
+version: "1.0.0"
+description: "OpenMontage declarative blueprint for vertical reels, kinetic typography, instant 3-second hook, and high-impact CTA."
+aspect_ratio: "9:16"
+resolution:
+  width: 1080
+  height: 1920
+target_fps: 60
+runtime_engine: "remotion"
+
+rules:
+  zero_emojis: true
+  zero_overlap_clearance: true
+  min_title_font_rem: 4.5
+  min_badge_font_px: 28
+  first_frame_visible: true
+  safe_zone_margin_px: 120
+
+stages:
+  - stage: 1
+    id: "briefing_and_positioning"
+    name: "Commercial Positioning & Audience Pain Points"
+    skill: "motion-art-director"
+    description: "Define the core value proposition, audience friction, hook angle, and conversion trigger."
+    outputs:
+      - "hook_script"
+      - "value_propositions"
+      - "brand_palette"
+
+  - stage: 2
+    id: "audio_and_beat_matrix"
+    name: "60 FPS Audio Beat Matrix & Dynamic SFX"
+    skill: "audio-motion-sync"
+    description: "Map cuts strictly on beats (60 frames/sec). Synchronize sound effects with kinetic arrivals, whooshes, and punch-ins."
+    outputs:
+      - "beat_timeline"
+      - "sfx_mix"
+
+  - stage: 3
+    id: "storyboard_and_visual_hierarchy"
+    name: "Visual Storyboard & Hierarchy"
+    skill: "storyboard-visual-planner"
+    description: "Plan scene composition, focal anchor points, card clearance, and kinetic typography stagger."
+    outputs:
+      - "storyboard_breakdown"
+
+  - stage: 4
+    id: "layout_safety_check"
+    name: "Bounding Box & Text Clearance Verification"
+    skill: "smart-layout-text-safety"
+    utility: "src/utilities/layoutSafety.ts"
+    components:
+      - "src/components/ui/SmartSafeCard.tsx"
+    description: "Ensure zero overlap between titles, badges, and body copy using flex-gap or computed safe clearance."
+    outputs:
+      - "validated_layout_coordinates"
+
+  - stage: 5
+    id: "kinetic_typography_and_layers"
+    name: "Kinetic Typography & Parallax Composition"
+    skill: "advanced-kinetic-typography"
+    secondary_skill: "cinematic-compositing-depth"
+    description: "Compose multi-layer depth with 3D perspective transforms, character/word reveals, and glowing background volumetrics."
+    outputs:
+      - "scene_compositions"
+
+  - stage: 6
+    id: "camera_safe_guard"
+    name: "Camera Guard Clamping"
+    skill: "camera-safe-guard"
+    utility: "src/utilities/cameraGuard.ts"
+    description: "Verify that camera zooms and whip pans never push text or critical graphics outside the 980px action-safe bounds."
+    outputs:
+      - "clamped_camera_timeline"
+
+  - stage: 7
+    id: "pre_render_quality_audit"
+    name: "Automated Motion & Code Audit"
+    skill: "motion-quality-auditor"
+    runner: "node scripts/audit-motion-quality.js"
+    validation_criteria:
+      - "Zero Unicode emojis (Lucide icons only)"
+      - "Zero text-on-text collisions"
+      - "Target 60.00 FPS"
+    outputs:
+      - "audit_passed"
+
+  - stage: 8
+    id: "deterministic_rendering"
+    name: "Deterministic Video Rendering"
+    skill: "render-performance-engineer"
+    runner: "node scripts/render-video.js <CompositionName> <output_file.mp4>"
+    outputs:
+      - "output_mp4"
+
+  - stage: 9
+    id: "technical_validation"
+    name: "Technical Integrity Audit via FFprobe"
+    runner: "node scripts/validate-video.js <output_file.mp4>"
+    outputs:
+      - "ffprobe_report"
+
+  - stage: 10
+    id: "evidence_and_delivery"
+    name: "Keyframe Preview Extraction & Client Hand-off"
+    runner: "node scripts/generate-previews.js <output_file.mp4>"
+    outputs:
+      - "client_delivery_package"

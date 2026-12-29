@@ -1,0 +1,367 @@
+<template>
+<style>
+  #s7-root {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 15%, #ffffff 0%, #fff7ed 40%, #f8fafc 100%);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #0f172a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 70px;
+  }
+  .s7-grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(to right, rgba(234, 88, 12, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(234, 88, 12, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .s7-badge-results {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff7ed;
+    border: 1.5px solid #fed7aa;
+    color: #ea580c;
+    padding: 10px 24px;
+    border-radius: 9999px;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px rgba(234, 88, 12, 0.08);
+    z-index: 2;
+  }
+  .s7-badge-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ea580c;
+  }
+  .s7-main-title {
+    font-size: 64px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -1.2px;
+    text-align: center;
+    margin-bottom: 8px;
+    z-index: 2;
+  }
+  .s7-main-title span {
+    color: #ea580c;
+  }
+  .s7-subtitle {
+    font-size: 26px;
+    font-weight: 500;
+    color: #475569;
+    margin-bottom: 34px;
+    text-align: center;
+    z-index: 2;
+  }
+  .s7-results-row {
+    display: grid;
+    grid-template-columns: repeat(4, 350px);
+    gap: 24px;
+    margin-bottom: 34px;
+    z-index: 2;
+  }
+  .s7-result-card {
+    background: #ffffff;
+    border-radius: 20px;
+    border: 1.5px solid #e2e8f0;
+    padding: 24px 20px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+  }
+  .s7-res-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background: #fff7ed;
+    border: 1.5px solid #fed7aa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .s7-res-icon svg {
+    width: 32px;
+    height: 32px;
+    stroke: #ea580c;
+    stroke-width: 2.3;
+    fill: none;
+  }
+  .s7-res-text-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.25;
+  }
+  .s7-res-text-sub {
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 4px;
+  }
+  .s7-card-green .s7-res-icon {
+    background: #ecfdf5;
+    border-color: #a7f3d0;
+  }
+  .s7-card-green .s7-res-icon svg { stroke: #059669; }
+
+  .s7-card-purple .s7-res-icon {
+    background: #faf5ff;
+    border-color: #ddd6fe;
+  }
+  .s7-card-purple .s7-res-icon svg { stroke: #7c3aed; }
+
+  .s7-bottom-layout {
+    display: grid;
+    grid-template-columns: 500px 1fr;
+    gap: 32px;
+    width: 1470px;
+    z-index: 2;
+  }
+  .s7-progress-cert-card {
+    background: #ffffff;
+    border-radius: 22px;
+    border: 1.5px solid #e2e8f0;
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+  }
+  .s7-cert-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .s7-cert-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #eff6ff;
+    border: 2px solid #0078d4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .s7-cert-icon svg {
+    width: 28px;
+    height: 28px;
+    stroke: #0078d4;
+    stroke-width: 2.2;
+    fill: none;
+  }
+  .s7-cert-title {
+    font-size: 19px;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .s7-progress-graph {
+    margin: 16px 0;
+    height: 80px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+  }
+  .s7-graph-bar {
+    flex: 1;
+    background: #e2e8f0;
+    border-radius: 6px;
+  }
+  .s7-bar-active {
+    background: linear-gradient(180deg, #ea580c 0%, #f97316 100%);
+  }
+  .s7-ods-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .s7-ods-card {
+    border-radius: 22px;
+    padding: 28px 24px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+  }
+  .s7-ods-4 {
+    background: linear-gradient(135deg, #c5192d 0%, #e5243b 100%);
+  }
+  .s7-ods-8 {
+    background: linear-gradient(135deg, #8f1838 0%, #a21942 100%);
+  }
+  .s7-ods-num {
+    font-size: 44px;
+    font-weight: 900;
+    line-height: 1;
+    opacity: 0.95;
+  }
+  .s7-ods-title {
+    font-size: 23px;
+    font-weight: 800;
+    margin: 8px 0;
+    line-height: 1.25;
+  }
+  .s7-ods-desc {
+    font-size: 15px;
+    opacity: 0.92;
+    line-height: 1.35;
+  }
+  .s7-ods-icon-corner {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    opacity: 0.2;
+  }
+  .s7-ods-icon-corner svg {
+    width: 90px;
+    height: 90px;
+    stroke: #ffffff;
+    fill: none;
+  }
+</style>
+
+<div id="s7-root" data-composition-id="scene07" data-width="1920" data-height="1080" data-hold>
+  <div class="s7-grid-bg"></div>
+
+  <div class="s7-badge-results" id="s7-badgeResults" data-layout-ignore>
+    <span class="s7-badge-dot"></span>
+    Impacto e Sustentabilidade
+  </div>
+
+  <h2 class="s7-main-title" id="s7-mainTitle">
+    Resultados <span>Esperados</span>
+  </h2>
+
+  <p class="s7-subtitle" id="s7-subTitle">
+    Menos evasão, mais autonomia e alinhamento estratégico com a Agenda 2030 da ONU
+  </p>
+
+  <div class="s7-results-row">
+    <div class="s7-result-card" id="s7-rc1">
+      <div class="s7-res-icon">
+        <svg viewBox="0 0 24 24"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"></polyline><polyline points="17 18 23 18 23 12"></polyline></svg>
+      </div>
+      <div>
+        <div class="s7-res-text-title">Menos Abandono</div>
+        <div class="s7-res-text-sub" data-layout-ignore>Trilhas calibradas evitam frustração precoce</div>
+      </div>
+    </div>
+
+    <div class="s7-result-card s7-card-green" id="s7-rc2">
+      <div class="s7-res-icon">
+        <svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+      </div>
+      <div>
+        <div class="s7-res-text-title">Melhor Desempenho</div>
+        <div class="s7-res-text-sub" data-layout-ignore>Foco nas reais lacunas conceituais</div>
+      </div>
+    </div>
+
+    <div class="s7-result-card" id="s7-rc3">
+      <div class="s7-res-icon">
+        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      <div>
+        <div class="s7-res-text-title">Mais Autonomia</div>
+        <div class="s7-res-text-sub" data-layout-ignore>Estudante como agente ativo da sua rota</div>
+      </div>
+    </div>
+
+    <div class="s7-result-card s7-card-purple" id="s7-rc4">
+      <div class="s7-res-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"></circle><path d="M15 8h-6v8h2v5h2v-5h2z"></path></svg>
+      </div>
+      <div>
+        <div class="s7-res-text-title">Maior Acessibilidade</div>
+        <div class="s7-res-text-sub" data-layout-ignore>Inclusão em múltiplas mídias e offline</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="s7-bottom-layout">
+    <div class="s7-progress-cert-card" id="s7-certCard">
+      <div class="s7-cert-header">
+        <div class="s7-cert-icon">
+          <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+        </div>
+        <div>
+          <div class="s7-cert-title">Evolução Contínua de Habilidades</div>
+          <div style="font-size: 14px; color: #64748b;" data-layout-ignore>Conclusão de microcompetências</div>
+        </div>
+      </div>
+
+      <div class="s7-progress-graph">
+        <div class="s7-graph-bar s7-bar-active" style="height: 35%;"></div>
+        <div class="s7-graph-bar s7-bar-active" style="height: 50%;"></div>
+        <div class="s7-graph-bar s7-bar-active" style="height: 65%;"></div>
+        <div class="s7-graph-bar s7-bar-active" style="height: 80%;"></div>
+        <div class="s7-graph-bar s7-bar-active" style="height: 95%;"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; font-size: 15px; font-weight: 700; color: #059669;" data-layout-ignore>
+        <span>✓ Certificação Microsoft Conquistada</span>
+        <span>100% de Aproveitamento</span>
+      </div>
+    </div>
+
+    <div class="s7-ods-container" id="s7-odsContainer">
+      <div class="s7-ods-card s7-ods-4" id="s7-ods4">
+        <div class="s7-ods-num">ODS 4</div>
+        <div class="s7-ods-title">Educação de Qualidade</div>
+        <div class="s7-ods-desc" data-layout-ignore>Assegurar a educação inclusiva, equitativa e de qualidade, e promover oportunidades de aprendizagem ao longo da vida para todos.</div>
+        <div class="s7-ods-icon-corner">
+          <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        </div>
+      </div>
+
+      <div class="s7-ods-card s7-ods-8" id="s7-ods8">
+        <div class="s7-ods-num">ODS 8</div>
+        <div class="s7-ods-title">Trabalho Decente e Crescimento</div>
+        <div class="s7-ods-desc" data-layout-ignore>Promover o emprego pleno e produtivo e trabalho decente através de capacitação tecnológica alinhada às demandas reais.</div>
+        <div class="s7-ods-icon-corner">
+          <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline();
+
+  gsap.set(["#s7-badgeResults", "#s7-mainTitle", "#s7-subTitle", "#s7-rc1", "#s7-rc2", "#s7-rc3", "#s7-rc4", "#s7-certCard", "#s7-odsContainer"], { opacity: 0, y: 30 });
+  gsap.set([".s7-graph-bar"], { scaleY: 0, transformOrigin: "bottom" });
+
+  tl.to("#s7-badgeResults", { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }, 0.3)
+    .to("#s7-mainTitle", { opacity: 1, y: 0, duration: 1.0, ease: "power3.out" }, 0.7)
+    .to("#s7-subTitle", { opacity: 1, y: 0, duration: 1.0, ease: "power2.out" }, 1.2)
+    .to(["#s7-rc1", "#s7-rc2", "#s7-rc3", "#s7-rc4"], { opacity: 1, y: 0, stagger: 0.25, duration: 0.7, ease: "back.out(1.5)" }, 2.0)
+    .to("#s7-certCard", { opacity: 1, y: 0, duration: 0.9, ease: "power2.out" }, 4.5)
+    .to(".s7-graph-bar", { scaleY: 1, stagger: 0.15, duration: 0.6, ease: "power2.out" }, 5.5)
+    .to("#s7-odsContainer", { opacity: 1, y: 0, duration: 1.0, ease: "power2.out" }, 8.5)
+    .from("#s7-ods4", { scale: 0.88, duration: 0.8, ease: "back.out(1.6)" }, 9.0)
+    .from("#s7-ods8", { scale: 0.88, duration: 0.8, ease: "back.out(1.6)" }, 14.0)
+    .to(["#s7-ods4", "#s7-ods8"], { scale: 1.03, yoyo: true, repeat: 1, duration: 0.6 }, 18.0)
+    .to([".s7-result-card"], { y: "-=4", yoyo: true, repeat: 2, duration: 1.5 }, 20.0);
+
+  window.__timelines["scene07"] = tl;
+</script>
+</template>

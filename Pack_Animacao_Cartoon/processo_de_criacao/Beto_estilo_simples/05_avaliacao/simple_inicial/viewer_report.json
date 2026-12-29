@@ -1,0 +1,14 @@
+{
+  "version": "simple",
+  "path": "assets/beto_estilo_simples/beto_sorrindo.glb",
+  "static": true,
+  "meshes": [
+    {
+      "vertices": 83622,
+      "triangles": 98812,
+      "uv": true,
+      "material": "MeshStandardMaterial",
+      "map": true
+    }
+  ]
+}

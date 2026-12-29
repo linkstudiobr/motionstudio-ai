@@ -1,0 +1,1060 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 17,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "missing_timeline_registry",
+        "severity": "error",
+        "message": "Missing `window.__timelines` registration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Register each composition timeline on `window.__timelines[compositionId]`."
+      },
+      {
+        "code": "missing_or_empty_sub_composition",
+        "severity": "error",
+        "message": "data-composition-src references \"compositions/scene01.html\", but the file's resolved content has no element with a data-composition-id attribute.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Fix this before rendering: the render pre-flight rejects unusable sub-compositions. Write valid HTML into \"compositions/scene01.html\". It needs a <template> or <body> containing an element with data-composition-id, data-width, and data-height. Preview/studio still tolerates and skips the scene while you author it. If a scene-authoring step is still running, wait for it to finish before referencing the file, or re-run the step that generates it."
+      },
+      {
+        "code": "missing_or_empty_sub_composition",
+        "severity": "error",
+        "message": "data-composition-src references \"compositions/scene02.html\", but the file's resolved content has no element with a data-composition-id attribute.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Fix this before rendering: the render pre-flight rejects unusable sub-compositions. Write valid HTML into \"compositions/scene02.html\". It needs a <template> or <body> containing an element with data-composition-id, data-width, and data-height. Preview/studio still tolerates and skips the scene while you author it. If a scene-authoring step is still running, wait for it to finish before referencing the file, or re-run the step that generates it."
+      },
+      {
+        "code": "missing_or_empty_sub_composition",
+        "severity": "error",
+        "message": "data-composition-src references \"compositions/scene03.html\", but the file's resolved content has no element with a data-composition-id attribute.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Fix this before rendering: the render pre-flight rejects unusable sub-compositions. Write valid HTML into \"compositions/scene03.html\". It needs a <template> or <body> containing an element with data-composition-id, data-width, and data-height. Preview/studio still tolerates and skips the scene while you author it. If a scene-authoring step is still running, wait for it to finish before referencing the file, or re-run the step that generates it."
+      },
+      {
+        "code": "missing_or_empty_sub_composition",
+        "severity": "error",
+        "message": "data-composition-src references \"compositions/scene04.html\", but the file's resolved content has no element with a data-composition-id attribute.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Fix this before rendering: the render pre-flight rejects unusable sub-compositions. Write valid HTML into \"compositions/scene04.html\". It needs a <template> or <body> containing an element with data-composition-id, data-width, and data-height. Preview/studio still tolerates and skips the scene while you author it. If a scene-authoring step is still running, wait for it to finish before referencing the file, or re-run the step that generates it."
+      },
+      {
+        "code": "missing_or_empty_sub_composition",
+        "severity": "error",
+        "message": "data-composition-src references \"compositions/scene05.html\", but the file's resolved content has no element with a data-composition-id attribute.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Fix this before rendering: the render pre-flight rejects unusable sub-compositions. Write valid HTML into \"compositions/scene05.html\". It needs a <template> or <body> containing an element with data-composition-id, data-width, and data-height. Preview/studio still tolerates and skips the scene while you author it. If a scene-authoring step is still running, wait for it to finish before referencing the file, or re-run the step that generates it."
+      },
+      {
+        "code": "missing_or_empty_sub_composition",
+        "severity": "error",
+        "message": "data-composition-src references \"compositions/scene06.html\", but the file's resolved content has no element with a data-composition-id attribute.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Fix this before rendering: the render pre-flight rejects unusable sub-compositions. Write valid HTML into \"compositions/scene06.html\". It needs a <template> or <body> containing an element with data-composition-id, data-width, and data-height. Preview/studio still tolerates and skips the scene while you author it. If a scene-authoring step is still running, wait for it to finish before referencing the file, or re-run the step that generates it."
+      },
+      {
+        "code": "missing_or_empty_sub_composition",
+        "severity": "error",
+        "message": "data-composition-src references \"compositions/scene07.html\", but the file's resolved content has no element with a data-composition-id attribute.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Fix this before rendering: the render pre-flight rejects unusable sub-compositions. Write valid HTML into \"compositions/scene07.html\". It needs a <template> or <body> containing an element with data-composition-id, data-width, and data-height. Preview/studio still tolerates and skips the scene while you author it. If a scene-authoring step is still running, wait for it to finish before referencing the file, or re-run the step that generates it."
+      },
+      {
+        "code": "missing_or_empty_sub_composition",
+        "severity": "error",
+        "message": "data-composition-src references \"compositions/scene08.html\", but the file's resolved content has no element with a data-composition-id attribute.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Fix this before rendering: the render pre-flight rejects unusable sub-compositions. Write valid HTML into \"compositions/scene08.html\". It needs a <template> or <body> containing an element with data-composition-id, data-width, and data-height. Preview/studio still tolerates and skips the scene while you author it. If a scene-authoring step is still running, wait for it to finish before referencing the file, or re-run the step that generates it."
+      },
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      },
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      },
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: transform 0.3s ease` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".group-card",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: all 0.3s` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".route-card",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: transform 0.3s` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".flow-icon-circle",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      },
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      },
+      {
+        "code": "css_transition_used",
+        "severity": "warning",
+        "message": "CSS declaration `transition: height 0.5s ease` runs on the browser clock and cannot be seeked deterministically across render workers.",
+        "selector": ".graph-bar",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep the class or attribute swap for state; put the visual change on the paused GSAP timeline."
+      },
+      {
+        "code": "root_missing_composition_id",
+        "severity": "error",
+        "message": "Root composition is missing `data-composition-id`.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\learnadapt-ia\\compositions\\scene08.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable `data-composition-id` to the entry composition wrapper."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "motion_blur_no_movers",
+        "severity": "info",
+        "message": "data-motion-blur=\"on\" is set but nothing in the composition moves fast enough to blur, so it has no effect",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "220",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-motion-blur": "on"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "fixHint": "animate an element's transform or position by 2+ px per frame; if the motion is set from a timeline callback (onUpdate, render(t)), add data-motion-blur-events=\"on\"; otherwise drop data-motion-blur"
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 220,
+    "samples": [
+      12.222,
+      36.667,
+      61.111,
+      85.556,
+      110,
+      134.444,
+      158.889,
+      183.333,
+      207.778
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      12.222,
+      61.111,
+      110,
+      158.889,
+      207.778
+    ],
+    "checked": 5,
+    "passed": 5
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 7.71 s (22.40–30.12 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 22.404,
+        "seconds": 7.713,
+        "floorSeconds": 3,
+        "until": 30.117
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.67 s (30.48–34.16 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 30.484,
+        "seconds": 3.673,
+        "floorSeconds": 3,
+        "until": 34.157
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.67 s (56.56–60.23 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 56.561,
+        "seconds": 3.673,
+        "floorSeconds": 3,
+        "until": 60.234
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 52 text elements stay under it for 0.5 s or more, the smallest \"Mesmo Objetivo Final\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Mesmo Objetivo Final",
+        "selector": "div.panel-top-badge",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1539.5,
+          "y": 425.2,
+          "width": 136.5,
+          "height": 17
+        },
+        "time": 68.314,
+        "times": [
+          0,
+          20.2,
+          37.462,
+          37.462,
+          37.462,
+          46.277,
+          46.277,
+          47.012,
+          47.012,
+          68.314,
+          68.314,
+          68.314,
+          68.314,
+          68.314,
+          68.314,
+          68.314,
+          68.314,
+          68.314,
+          68.314,
+          68.314,
+          98.063,
+          98.063,
+          98.063,
+          98.063,
+          98.063,
+          130.017,
+          130.017,
+          130.017,
+          130.017,
+          130.017,
+          130.017,
+          130.017,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          162.337,
+          186.21,
+          186.21,
+          186.21,
+          186.21,
+          186.21,
+          217.796
+        ],
+        "fontPx": 14,
+        "floorPx": 28,
+        "seconds": 29.749,
+        "elements": [
+          {
+            "selector": "div.panel-top-badge",
+            "text": "Mesmo Objetivo Final",
+            "fontPx": 14,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#rc1 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Trilhas calibradas evitam frustração precoce",
+            "fontPx": 14,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#rc2 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Foco nas reais lacunas conceituais",
+            "fontPx": 14,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#rc3 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Estudante como agente ativo da sua rota",
+            "fontPx": 14,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#rc4 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Inclusão em múltiplas mídias e offline",
+            "fontPx": 14,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "div.cert-header > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Conclusão de microcompetências",
+            "fontPx": 14,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#g1 > div:nth-of-type(3)",
+            "text": "Conciliação com rotina acadêmica e provas",
+            "fontPx": 15,
+            "time": 47.012,
+            "seconds": 21.302
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Conhecimento Prévio",
+            "fontPx": 15,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Nível Intermediário",
+            "fontPx": 15,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Ritmo Preferencial",
+            "fontPx": 15,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Modular / Flexível",
+            "fontPx": 15,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Objetivo Declarado",
+            "fontPx": 15,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#sidebar > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Cloud & DevOps",
+            "fontPx": 15,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#step1 > div:nth-of-type(3)",
+            "text": "Objetivos, nível e preferências declarados",
+            "fontPx": 15,
+            "time": 98.063,
+            "seconds": 31.953
+          },
+          {
+            "selector": "#certCard > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "✓ Certificação Microsoft Conquistada",
+            "fontPx": 15,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#certCard > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "100% de Aproveitamento",
+            "fontPx": 15,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#ai1",
+            "text": "Legendas e transcrição",
+            "fontPx": 17,
+            "time": 130.017,
+            "seconds": 32.32
+          },
+          {
+            "selector": "#ai2",
+            "text": "Fonte ajustável",
+            "fontPx": 17,
+            "time": 130.017,
+            "seconds": 32.32
+          },
+          {
+            "selector": "#ai3",
+            "text": "Leitura simplificada",
+            "fontPx": 17,
+            "time": 130.017,
+            "seconds": 32.32
+          },
+          {
+            "selector": "#ai4",
+            "text": "Conexão limitada (offline)",
+            "fontPx": 17,
+            "time": 130.017,
+            "seconds": 32.32
+          },
+          {
+            "selector": "#badgeCase",
+            "text": "Caso 3 — Microsoft Learn",
+            "fontPx": 19,
+            "time": 0,
+            "seconds": 20.2
+          },
+          {
+            "selector": "#badgeProblem",
+            "text": "O Problema",
+            "fontPx": 19,
+            "time": 20.2,
+            "seconds": 26.077
+          },
+          {
+            "selector": "#badgeScope",
+            "text": "Diversidade Educacional",
+            "fontPx": 19,
+            "time": 46.277,
+            "seconds": 22.037
+          },
+          {
+            "selector": "#badgeSolution",
+            "text": "A Solução",
+            "fontPx": 19,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#badgeFlow",
+            "text": "Fluxo Operacional",
+            "fontPx": 19,
+            "time": 98.063,
+            "seconds": 31.953
+          },
+          {
+            "selector": "#badgeEthics",
+            "text": "Princípios Não Negociáveis",
+            "fontPx": 19,
+            "time": 130.017,
+            "seconds": 32.32
+          },
+          {
+            "selector": "#badgeResults",
+            "text": "Impacto e Sustentabilidade",
+            "fontPx": 19,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "div.cert-title",
+            "text": "Evolução Contínua de Habilidades",
+            "fontPx": 19,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#badgeConclusion",
+            "text": "Conclusão",
+            "fontPx": 19,
+            "time": 186.21,
+            "seconds": 33.79
+          },
+          {
+            "selector": "#convergenceStage > div:nth-of-type(1)",
+            "text": "Mesmo Objetivo Final",
+            "fontPx": 19,
+            "time": 217.796,
+            "seconds": 2.204
+          },
+          {
+            "selector": "#tag1",
+            "text": "Níveis diferentes",
+            "fontPx": 19.8,
+            "time": 37.462,
+            "seconds": 8.815
+          },
+          {
+            "selector": "#tag2",
+            "text": "Ritmos diferentes",
+            "fontPx": 19.8,
+            "time": 37.462,
+            "seconds": 8.815
+          },
+          {
+            "selector": "#tag3",
+            "text": "Objetivos diferentes",
+            "fontPx": 19.8,
+            "time": 37.462,
+            "seconds": 8.815
+          },
+          {
+            "selector": "#g1 > div:nth-of-type(2)",
+            "text": "Estudantes Universitários",
+            "fontPx": 20,
+            "time": 47.012,
+            "seconds": 21.302
+          },
+          {
+            "selector": "div.diag-header",
+            "text": "Diagnóstico Inicial",
+            "fontPx": 20,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#narrativeText",
+            "text": "O estudante informa seus objetivos, nível e preferências de estudo.",
+            "fontPx": 20,
+            "time": 98.063,
+            "seconds": 31.953
+          },
+          {
+            "selector": "#rc1 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Menos Abandono",
+            "fontPx": 20,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#rc2 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Melhor Desempenho",
+            "fontPx": 20,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#rc3 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Mais Autonomia",
+            "fontPx": 20,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#rc4 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Maior Acessibilidade",
+            "fontPx": 20,
+            "time": 162.337,
+            "seconds": 23.873
+          },
+          {
+            "selector": "div.equation-item.item-blue",
+            "text": "Personalização",
+            "fontPx": 20,
+            "time": 186.21,
+            "seconds": 33.79
+          },
+          {
+            "selector": "div.equation-item.item-green",
+            "text": "Inclusão",
+            "fontPx": 20,
+            "time": 186.21,
+            "seconds": 33.79
+          },
+          {
+            "selector": "div.equation-item.item-purple",
+            "text": "Privacidade (LGPD)",
+            "fontPx": 20,
+            "time": 186.21,
+            "seconds": 33.79
+          },
+          {
+            "selector": "div.equation-item.item-navy",
+            "text": "Supervisão Humana",
+            "fontPx": 20,
+            "time": 186.21,
+            "seconds": 33.79
+          },
+          {
+            "selector": "div.panel-top-title",
+            "text": "Trilhas Adaptáveis Sugeridas",
+            "fontPx": 22,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#step1 > div:nth-of-type(2)",
+            "text": "1. Perfil",
+            "fontPx": 24,
+            "time": 98.063,
+            "seconds": 31.953
+          },
+          {
+            "selector": "div.pillar-header.header-purple > div:nth-of-type(1)",
+            "text": "Recursos de Acessibilidade",
+            "fontPx": 24,
+            "time": 130.017,
+            "seconds": 32.32
+          },
+          {
+            "selector": "#scene03 > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Pessoas que precisam de flexibilidade para estudar em suas realidades cotidianas",
+            "fontPx": 26,
+            "time": 46.277,
+            "seconds": 22.037
+          },
+          {
+            "selector": "#scene04 > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Um assistente de aprendizagem personalizado com autonomia e supervisão humana",
+            "fontPx": 26,
+            "time": 68.314,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#scene05 > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Fluxo horizontal: da declaração de objetivos à escolha soberana do estudante",
+            "fontPx": 26,
+            "time": 98.063,
+            "seconds": 31.953
+          },
+          {
+            "selector": "#scene06 > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Tecnologia com acessibilidade universal, proteção de dados e primazia humana",
+            "fontPx": 26,
+            "time": 130.017,
+            "seconds": 32.32
+          },
+          {
+            "selector": "#scene07 > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Menos evasão, mais autonomia e alinhamento estratégico com a Agenda 2030 da ONU",
+            "fontPx": 26,
+            "time": 162.337,
+            "seconds": 23.873
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 19.10 s (72.72–91.82 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 72.721,
+        "seconds": 19.099,
+        "floorSeconds": 3,
+        "until": 91.82
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 23.14 s (98.06–121.20 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 98.063,
+        "seconds": 23.139,
+        "floorSeconds": 3,
+        "until": 121.202
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.51 s (121.57–127.08 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 121.569,
+        "seconds": 5.509,
+        "floorSeconds": 3,
+        "until": 127.078
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 31.95 s (130.02–161.97 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 130.017,
+        "seconds": 31.953,
+        "floorSeconds": 3,
+        "until": 161.97
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 23.51 s (162.34–185.84 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 162.337,
+        "seconds": 23.506,
+        "floorSeconds": 3,
+        "until": 185.843
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 27.55 s (186.21–213.76 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 186.21,
+        "seconds": 27.546,
+        "floorSeconds": 3,
+        "until": 213.756
+      }
+    ],
+    "enabled": true,
+    "step": 0.36700000000000443,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

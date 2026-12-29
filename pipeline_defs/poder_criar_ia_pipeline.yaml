@@ -1,0 +1,110 @@
+pipeline_id: "poder-criar-ia-pipeline"
+name: "O Poder de Criar com Inteligência Artificial"
+version: "1.0.0"
+description: "OpenMontage declarative blueprint for the 90-second 16:9 cinematic tech motion design commercial."
+aspect_ratio: "16:9"
+resolution:
+  width: 1920
+  height: 1080
+target_fps: 60
+duration_seconds: 90
+total_frames: 5400
+runtime_engine: "remotion"
+
+rules:
+  zero_emojis: true
+  zero_overlap_clearance: true
+  sixty_fps_mandatory: true
+  continuity_camera_guard: true
+
+scenes:
+  - scene: 1
+    id: "impacto_inicial"
+    title: "O Impacto Inicial"
+    start_second: 0.0
+    end_second: 7.0
+    start_frame: 0
+    end_frame: 420
+    text_overlay: "SUAS IDEIAS PODEM IR MUITO ALÉM."
+    narration: "E se você pudesse transformar suas ideias em projetos reais, usando inteligência artificial?"
+
+  - scene: 2
+    id: "mudanca_paradigma"
+    title: "A Mudança de Paradigma"
+    start_second: 7.0
+    end_second: 16.0
+    start_frame: 420
+    end_frame: 960
+    text_overlay: "ANTES: TUDO PARECIA COMPLICADO. -> AGORA: VOCÊ PODE COMEÇAR COM UMA IDEIA."
+    narration: "Antes, criar um site, desenvolver um sistema ou produzir uma animação podia exigir muito tempo e conhecimento técnico."
+
+  - scene: 3
+    id: "ideia_em_codigo"
+    title: "Uma Ideia se Transforma em Código"
+    start_second: 16.0
+    end_second: 29.0
+    start_frame: 960
+    end_frame: 1740
+    text_overlay: "VOCÊ DESCREVE A IDEIA. -> A IA AJUDA A CONSTRUIR."
+    narration: "Com a IA, você pode descrever o que deseja criar e receber ajuda para escrever o código, estruturar páginas e desenvolver funcionalidades."
+
+  - scene: 4
+    id: "codigo_ao_site"
+    title: "De Código a um Site Pronto"
+    start_second: 29.0
+    end_second: 41.0
+    start_frame: 1740
+    end_frame: 2460
+    text_overlay: "UMA IDEIA. -> UM SITE. -> UMA EXPERIÊNCIA DIGITAL."
+    narration: "Em poucos passos, você pode transformar uma descrição em um site visualmente completo, personalizar o design e preparar a experiência para diferentes dispositivos."
+
+  - scene: 5
+    id: "sistema_completo"
+    title: "Um Sistema Completo Ganha Vida"
+    start_second: 41.0
+    end_second: 54.0
+    start_frame: 2460
+    end_frame: 3240
+    text_overlay: "AGENDAMENTOS. -> CLIENTES. -> FINANCEIRO. -> SISTEMAS QUE RESOLVEM PROBLEMAS REAIS."
+    narration: "Você também pode usar a IA para desenvolver sistemas de agendamento, painéis administrativos, aplicações e ferramentas que ajudam empresas a resolver problemas reais."
+
+  - scene: 6
+    id: "programacao_a_criatividade"
+    title: "Da Programação à Criatividade"
+    start_second: 54.0
+    end_second: 65.0
+    start_frame: 3240
+    end_frame: 3900
+    text_overlay: "PROGRAMAR. -> DESENHAR. -> ANIMAR. -> CRIAR."
+    narration: "E não para por aí. A inteligência artificial também pode ajudar você a criar imagens, vídeos, personagens, animações e experiências visuais."
+
+  - scene: 7
+    id: "a_revelacao"
+    title: "A Revelação: Este Vídeo Também"
+    start_second: 65.0
+    end_second: 77.0
+    start_frame: 3900
+    end_frame: 4620
+    text_overlay: "SIM. ESTE MOTION TAMBÉM FOI CRIADO COM IA. -> DO CONCEITO À ANIMAÇÃO."
+    narration: "E tem um detalhe importante: este próprio motion foi criado inteiramente com inteligência artificial, da concepção à produção visual."
+
+  - scene: 8
+    id: "diferencial_humano"
+    title: "O Verdadeiro Diferencial é Você"
+    start_second: 77.0
+    end_second: 85.0
+    start_frame: 4620
+    end_frame: 5100
+    text_overlay: "A IA É A FERRAMENTA. -> SABER USÁ-LA É O DIFERENCIAL."
+    narration: "Mas existe uma diferença entre apenas usar uma ferramenta e saber transformar essa ferramenta em resultados. Aprender a orientar, avaliar e aprimorar a IA faz toda a diferença."
+
+  - scene: 9
+    id: "encerramento_cta"
+    title: "Encerramento e Chamada para Ação"
+    start_second: 85.0
+    end_second: 90.0
+    start_frame: 5100
+    end_frame: 5400
+    text_overlay: "APRENDA A USAR IA. -> TRANSFORME IDEIAS EM REALIDADE. -> COMECE A CRIAR."
+    narration: "Comece a criar."
+

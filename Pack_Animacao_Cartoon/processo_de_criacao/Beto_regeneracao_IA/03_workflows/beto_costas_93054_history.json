@@ -1,0 +1,167 @@
+{
+  "prompt": [
+    66,
+    "c1d01939-2515-4dd9-9035-5eebdf23b695",
+    {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "qwen image\\qwen_image_2.1_turbo_int8_convrot.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "2": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen image\\qwen3vl_8b_int8_convrot.safetensors",
+          "type": "qwen_image",
+          "device": "default"
+        }
+      },
+      "3": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+        }
+      },
+      "4": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "beto_regeneracao/beto_frente_com_nariz_93053.png"
+        }
+      },
+      "5": {
+        "class_type": "TextEncodeQwenImage21",
+        "inputs": {
+          "clip": [
+            "2",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ],
+          "prompt": "Create an exact BACK VIEW of the SAME single stylized 3D cartoon office man in <image1>, rotated exactly 180 degrees. This is the reverse angle for a character turnaround. Preserve his exact proportions, same size in the frame, head width, hair volume, T pose with arms horizontal, five naturally separated fingers, short stocky body, clothing design and colors. The back of his head is black neatly groomed hair, with ears visible at the sides. Blue knitted sleeveless sweater vest back, white shirt sleeves and collar at nape, gray trousers, black shoes. Brown diagonal leather messenger bag strap runs from his right shoulder to his left hip, with bag at his left hip. No front tie on the back, no face on the back. The backs of his hands face the camera; fingers stay slightly spread and compact. Full body orthographic rear view, same neutral diffuse studio light, isolated plain light gray background, no text, no panels, no other views or characters.",
+          "negative_prompt": "",
+          "resolution": 1024,
+          "images.image_1": [
+            "4",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "5",
+            1
+          ],
+          "latent_image": [
+            "5",
+            2
+          ],
+          "seed": 93054,
+          "steps": 12,
+          "cfg": 1.0,
+          "sampler_name": "euler",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "Beto_regeneracao/referencia_93054"
+        }
+      }
+    },
+    {
+      "client_id": "beto-regeneracao",
+      "create_time": 1793926470509
+    },
+    [
+      "8"
+    ]
+  ],
+  "outputs": {
+    "8": {
+      "images": [
+        {
+          "filename": "referencia_93054_00001_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "6a8086c3-1428-4ffa-9cc9-648ea92d35b8"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "c1d01939-2515-4dd9-9035-5eebdf23b695",
+          "timestamp": 1793926470510
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [
+            "4"
+          ],
+          "prompt_id": "c1d01939-2515-4dd9-9035-5eebdf23b695",
+          "timestamp": 1793926470528
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "c1d01939-2515-4dd9-9035-5eebdf23b695",
+          "timestamp": 1793926501622
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "8": {
+      "node_id": "8",
+      "display_node": "8",
+      "parent_node": null,
+      "real_node_id": "8"
+    }
+  }
+}

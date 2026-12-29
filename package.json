@@ -1,0 +1,45 @@
+{
+  "name": "motionstudio-ai",
+  "version": "1.0.0",
+  "description": "MotionStudio AI — Estúdio Profissional de Motion Graphics por Código (Remotion + GSAP + Three.js + FFmpeg)",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "render": "remotion render src/index.ts",
+    "render:ia": "node scripts/render-video.js PoderCriarIA poder_criar_ia.mp4",
+    "render:demo": "remotion render src/index.ts DemoShowcase renders/demo_showcase.mp4 --gl=angle",
+    "render:vertical": "remotion render src/index.ts VerticalReel renders/vertical_reel.mp4 --gl=angle",
+    "render:square": "remotion render src/index.ts SquarePromo renders/square_promo.mp4 --gl=angle",
+    "render:school": "node scripts/render-video.js SchoolSecurityReel school_security_reel.mp4",
+    "render:procedural": "node scripts/render-video.js ProceduralMotionReel procedural_motion_reel.mp4",
+    "pipeline:list": "node scripts/openmontage-pipeline-runner.js --list",
+    "pipeline:engines": "node scripts/openmontage-pipeline-runner.js --engines",
+    "pipeline:validate": "node scripts/openmontage-pipeline-runner.js --validate",
+    "audit:all": "node scripts/audit-motion-quality.js && node scripts/test-animation-quality.js",
+    "validate": "node scripts/validate-video.js renders/demo_showcase.mp4",
+    "inspect": "node scripts/inspect-media.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/plus-jakarta-sans": "^5.3.0",
+    "@remotion/cli": "^4.0.220",
+    "@remotion/media-utils": "^4.0.220",
+    "@remotion/motion-blur": "^4.0.539",
+    "@remotion/three": "^4.0.220",
+    "@types/three": "^0.160.0",
+    "gsap": "^3.12.5",
+    "lucide-react": "^1.63.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.220",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,327 @@
+<template>
+<style>
+  #root {
+    position: absolute;
+    inset: 0;
+    background: #060b18;
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  #s5-bg {
+    position: absolute;
+    inset: 0;
+    background: #060b18;
+  }
+
+  /* ===== BUSINESS ENVIRONMENT CARDS ===== */
+  /* Each environment is a stylized card sliding in */
+  .s5-env {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .s5-env-bg {
+    position: absolute;
+    inset: 0;
+  }
+
+  /* Environment specific gradients */
+  #s5-env-barbearia .s5-env-bg { background: linear-gradient(160deg, #1a1a2e 0%, #16213e 40%, #0f3460 100%); }
+  #s5-env-salao .s5-env-bg { background: linear-gradient(160deg, #1a0a2e 0%, #2d1b4e 40%, #4a1f8c 100%); }
+  #s5-env-restaurante .s5-env-bg { background: linear-gradient(160deg, #1a0a0a 0%, #3d1515 40%, #7c2a2a 100%); }
+  #s5-env-clinica .s5-env-bg { background: linear-gradient(160deg, #0a1a1a 0%, #0d3333 40%, #0e5252 100%); }
+
+  /* Scene icon and name */
+  .s5-env-label {
+    position: absolute;
+    top: 168px;
+    left: 60px;
+    right: 60px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .s5-env-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .s5-env-name {
+    font-size: 48px;
+    font-weight: 900;
+    color: white;
+    text-transform: uppercase;
+    line-height: 1.1;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  }
+
+  /* Illustrated counter scene */
+  .s5-scene-area {
+    position: absolute;
+    bottom: 400px;
+    left: 0;
+    right: 0;
+    height: 600px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  /* Counter shapes per environment */
+  .s5-counter {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    border-top: 3px solid rgba(255,255,255,0.1);
+  }
+
+  /* Plaque on counter (3D ACRYLIC) */
+  #s5-plaque-on-counter {
+    position: absolute;
+    bottom: 340px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 280px;
+    height: 420px;
+    perspective: 1200px;
+    z-index: 20;
+  }
+
+  .s5-plaque-3d {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transform: rotateY(-10deg) rotateX(6deg);
+  }
+
+  .s5-acrylic-edge {
+    position: absolute;
+    inset: 0;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.9);
+    border: 2px solid rgba(255,255,255,0.7);
+  }
+
+  .s5-print-face {
+    position: absolute;
+    inset: 0;
+    transform: translateZ(4px);
+    border-radius: 24px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.7), 0 0 40px rgba(26,115,232,0.4);
+  }
+
+  .s5-print-face img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .s5-sheen {
+    position: absolute;
+    inset: 0;
+    transform: translateZ(6px);
+    background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.1) 30%, transparent 60%);
+    border-radius: 24px;
+    border: 2px solid rgba(255,255,255,0.8);
+    pointer-events: none;
+  }
+
+  .s5-stand {
+    position: absolute;
+    bottom: -14px;
+    left: 50%;
+    transform: translateX(-50%) translateZ(-2px) rotateX(85deg);
+    width: 180px;
+    height: 60px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.6);
+    border: 2px solid rgba(255,255,255,0.8);
+    pointer-events: none;
+  }
+
+  /* Environment description text */
+  .s5-env-desc {
+    position: absolute;
+    bottom: 160px;
+    left: 60px;
+    right: 60px;
+    text-align: center;
+  }
+  .s5-env-desc p {
+    font-size: 30px;
+    color: rgba(255,255,255,0.8);
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  /* Title overlay */
+  #s5-main-title {
+    position: absolute;
+    top: 168px;
+    left: 60px;
+    right: 60px;
+    text-align: center;
+  }
+  #s5-main-title h2 {
+    font-size: 52px;
+    font-weight: 900;
+    color: #fff;
+    text-transform: uppercase;
+    line-height: 1.1;
+  }
+  #s5-main-title h2 span { color: #4285f4; }
+
+  /* Environment pill tags */
+  #s5-env-tags {
+    position: absolute;
+    top: 380px;
+    left: 60px;
+    right: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+  }
+
+  .s5-tag {
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    border: 1.5px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.08);
+  }
+</style>
+
+<div id="root" data-composition-id="scene05" data-width="1080" data-height="1920">
+  <div id="s5-bg"></div>
+
+  <!-- Main title -->
+  <div id="s5-main-title" class="clip" data-start="0.2" data-duration="4.8">
+    <div id="s5-title-inner">
+      <h2>UMA SOLUÇÃO<br/>PARA <span>QUALQUER</span><br/>NEGÓCIO</h2>
+    </div>
+  </div>
+
+  <!-- Environment tags -->
+  <div id="s5-env-tags" class="clip" data-start="0.8" data-duration="4.2">
+    <div id="s5-tags-inner" style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;">
+      <div class="s5-tag" id="s5-tag1">Barbearia</div>
+      <div class="s5-tag" id="s5-tag2">Salão de Beleza</div>
+      <div class="s5-tag" id="s5-tag3">Restaurante</div>
+      <div class="s5-tag" id="s5-tag4">Clínica</div>
+      <div class="s5-tag" id="s5-tag5">Loja</div>
+      <div class="s5-tag" id="s5-tag6">Recepção</div>
+    </div>
+  </div>
+
+  <!-- PLAQUE ON COUNTER (3D Physical Model) -->
+  <div id="s5-plaque-on-counter" data-layout-ignore>
+    <div class="s5-plaque-3d">
+      <div class="s5-stand"></div>
+      <div class="s5-acrylic-edge" style="transform:translateZ(-4px);"></div>
+      <div class="s5-acrylic-edge" style="transform:translateZ(0px);"></div>
+      <div class="s5-print-face">
+        <img src="assets/images/placa_azul_clean.png" alt="Plaquinha Google Avaliação 3D" />
+      </div>
+      <div class="s5-sheen"></div>
+    </div>
+  </div>
+
+  <!-- Description text -->
+  <div class="s5-env-desc" style="position:absolute;bottom:120px;left:60px;right:60px;text-align:center;" class="clip">
+    <div class="clip" id="s5-desc-clip" data-start="2.0" data-duration="3.0">
+      <div id="s5-desc-inner">
+        <p>Disponível no balcão,<br/>caixa ou recepção.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const tl = gsap.timeline({ paused: true });
+
+  // Background
+  tl.fromTo("#s5-bg", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0);
+
+  // Title reveals
+  tl.fromTo("#s5-title-inner",
+    { opacity: 0, filter: "blur(10px)", scale: 0.95 },
+    { opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.5, ease: "power4.out" },
+    0.2
+  );
+
+  // Tags stagger in
+  const tags = ["#s5-tag1","#s5-tag2","#s5-tag3","#s5-tag4","#s5-tag5","#s5-tag6"];
+  tags.forEach((tag, i) => {
+    tl.fromTo(tag,
+      { opacity: 0, scale: 0.5, y: 20 },
+      { opacity: 1, scale: 1, y: 0, duration: 0.3, ease: "back.out(2)" },
+      0.8 + i * 0.1
+    );
+  });
+
+  // Plaque reveals with 3D perspective
+  tl.fromTo("#s5-plaque-on-counter",
+    { y: 100, opacity: 0, rotationX: 30 },
+    { y: 0, opacity: 1, rotationX: 0, duration: 0.7, ease: "power3.out" },
+    1.0
+  );
+
+  // Plaque "highlight" - slight scale pulse to draw eye
+  tl.to("#s5-plaque-on-counter",
+    { scale: 1.08, boxShadow: "0 20px 70px rgba(0,0,0,0.6), 0 0 60px rgba(26,115,232,0.7)", duration: 0.6, ease: "power2.inOut" },
+    2.2
+  );
+  tl.to("#s5-plaque-on-counter",
+    { scale: 1, duration: 0.5, ease: "power2.out" },
+    2.8
+  );
+
+  // Description
+  tl.fromTo("#s5-desc-inner",
+    { opacity: 0, y: 20 },
+    { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+    2.0
+  );
+
+  // Background color shift (simulating different environments)
+  tl.to("#s5-bg",
+    { background: "linear-gradient(160deg, #1a0a2e 0%, #2d1b4e 100%)", duration: 0.8, ease: "power2.inOut" },
+    1.5
+  );
+  tl.to("#s5-bg",
+    { background: "linear-gradient(160deg, #0a1a0a 0%, #1b4e1b 100%)", duration: 0.8, ease: "power2.inOut" },
+    2.5
+  );
+  tl.to("#s5-bg",
+    { background: "linear-gradient(160deg, #060b18 0%, #0d1a3a 100%)", duration: 0.6, ease: "power2.inOut" },
+    3.5
+  );
+
+  // Exit: fast color flood with plaque staying
+  tl.to("#root",
+    { opacity: 0, duration: 0.4, ease: "power3.in" },
+    4.6
+  );
+
+  window.__timelines["scene05"] = tl;
+</script>
+</template>

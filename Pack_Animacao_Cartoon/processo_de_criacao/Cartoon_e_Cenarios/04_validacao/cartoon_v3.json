@@ -1,0 +1,471 @@
+{
+  "date": "2026-11-06T17:53:50.326Z",
+  "failures": [],
+  "characters": [
+    {
+      "id": "rafa",
+      "sameBodyAttributes": true,
+      "sameSkeleton": true,
+      "sameOriginalMaps": true,
+      "clips": [
+        {
+          "name": "idle",
+          "finite": true
+        },
+        {
+          "name": "walk",
+          "finite": true
+        },
+        {
+          "name": "run",
+          "finite": true
+        },
+        {
+          "name": "wave",
+          "finite": true
+        },
+        {
+          "name": "talk",
+          "finite": true
+        },
+        {
+          "name": "jump",
+          "finite": true
+        },
+        {
+          "name": "cheer",
+          "finite": true
+        },
+        {
+          "name": "sad",
+          "finite": true
+        },
+        {
+          "name": "think",
+          "finite": true
+        },
+        {
+          "name": "point",
+          "finite": true
+        },
+        {
+          "name": "dance",
+          "finite": true
+        },
+        {
+          "name": "nod_yes",
+          "finite": true
+        },
+        {
+          "name": "shake_no",
+          "finite": true
+        },
+        {
+          "name": "sit",
+          "finite": true
+        },
+        {
+          "name": "look_around",
+          "finite": true
+        },
+        {
+          "name": "surprised",
+          "finite": true
+        },
+        {
+          "name": "angry",
+          "finite": true
+        },
+        {
+          "name": "shrug",
+          "finite": true
+        }
+      ],
+      "sit": {
+        "L": {
+          "bendDegrees": 88.5700682432513,
+          "thighForward": 0.41252139502280794,
+          "shinDown": 0.41128366334521194
+        },
+        "R": {
+          "bendDegrees": 88.57006035003134,
+          "thighForward": 0.41255147602803927,
+          "shinDown": 0.41129303509716075
+        }
+      }
+    },
+    {
+      "id": "lua",
+      "sameBodyAttributes": true,
+      "sameSkeleton": true,
+      "sameOriginalMaps": true,
+      "clips": [
+        {
+          "name": "idle",
+          "finite": true
+        },
+        {
+          "name": "walk",
+          "finite": true
+        },
+        {
+          "name": "run",
+          "finite": true
+        },
+        {
+          "name": "wave",
+          "finite": true
+        },
+        {
+          "name": "talk",
+          "finite": true
+        },
+        {
+          "name": "jump",
+          "finite": true
+        },
+        {
+          "name": "cheer",
+          "finite": true
+        },
+        {
+          "name": "sad",
+          "finite": true
+        },
+        {
+          "name": "think",
+          "finite": true
+        },
+        {
+          "name": "point",
+          "finite": true
+        },
+        {
+          "name": "dance",
+          "finite": true
+        },
+        {
+          "name": "nod_yes",
+          "finite": true
+        },
+        {
+          "name": "shake_no",
+          "finite": true
+        },
+        {
+          "name": "sit",
+          "finite": true
+        },
+        {
+          "name": "look_around",
+          "finite": true
+        },
+        {
+          "name": "surprised",
+          "finite": true
+        },
+        {
+          "name": "angry",
+          "finite": true
+        },
+        {
+          "name": "shrug",
+          "finite": true
+        }
+      ],
+      "sit": {
+        "L": {
+          "bendDegrees": 88.57006595306821,
+          "thighForward": 0.3905225906106072,
+          "shinDown": 0.36210762824152737
+        },
+        "R": {
+          "bendDegrees": 88.57006246663117,
+          "thighForward": 0.3905837507788249,
+          "shinDown": 0.3620507641716123
+        }
+      }
+    },
+    {
+      "id": "beto",
+      "sameBodyAttributes": true,
+      "sameSkeleton": true,
+      "sameOriginalMaps": true,
+      "clips": [
+        {
+          "name": "idle",
+          "finite": true
+        },
+        {
+          "name": "walk",
+          "finite": true
+        },
+        {
+          "name": "run",
+          "finite": true
+        },
+        {
+          "name": "wave",
+          "finite": true
+        },
+        {
+          "name": "talk",
+          "finite": true
+        },
+        {
+          "name": "jump",
+          "finite": true
+        },
+        {
+          "name": "cheer",
+          "finite": true
+        },
+        {
+          "name": "sad",
+          "finite": true
+        },
+        {
+          "name": "think",
+          "finite": true
+        },
+        {
+          "name": "point",
+          "finite": true
+        },
+        {
+          "name": "dance",
+          "finite": true
+        },
+        {
+          "name": "nod_yes",
+          "finite": true
+        },
+        {
+          "name": "shake_no",
+          "finite": true
+        },
+        {
+          "name": "sit",
+          "finite": true
+        },
+        {
+          "name": "look_around",
+          "finite": true
+        },
+        {
+          "name": "surprised",
+          "finite": true
+        },
+        {
+          "name": "angry",
+          "finite": true
+        },
+        {
+          "name": "shrug",
+          "finite": true
+        }
+      ],
+      "sit": {
+        "L": {
+          "bendDegrees": 88.570059422509,
+          "thighForward": 0.21465462408441185,
+          "shinDown": 0.19578751562417332
+        },
+        "R": {
+          "bendDegrees": 88.57005974068028,
+          "thighForward": 0.2146635936249125,
+          "shinDown": 0.1957468598460873
+        }
+      }
+    },
+    {
+      "id": "cida",
+      "sameBodyAttributes": true,
+      "sameSkeleton": true,
+      "sameOriginalMaps": true,
+      "clips": [
+        {
+          "name": "idle",
+          "finite": true
+        },
+        {
+          "name": "walk",
+          "finite": true
+        },
+        {
+          "name": "run",
+          "finite": true
+        },
+        {
+          "name": "wave",
+          "finite": true
+        },
+        {
+          "name": "talk",
+          "finite": true
+        },
+        {
+          "name": "jump",
+          "finite": true
+        },
+        {
+          "name": "cheer",
+          "finite": true
+        },
+        {
+          "name": "sad",
+          "finite": true
+        },
+        {
+          "name": "think",
+          "finite": true
+        },
+        {
+          "name": "point",
+          "finite": true
+        },
+        {
+          "name": "dance",
+          "finite": true
+        },
+        {
+          "name": "nod_yes",
+          "finite": true
+        },
+        {
+          "name": "shake_no",
+          "finite": true
+        },
+        {
+          "name": "sit",
+          "finite": true
+        },
+        {
+          "name": "look_around",
+          "finite": true
+        },
+        {
+          "name": "surprised",
+          "finite": true
+        },
+        {
+          "name": "angry",
+          "finite": true
+        },
+        {
+          "name": "shrug",
+          "finite": true
+        }
+      ],
+      "sit": {
+        "L": {
+          "bendDegrees": 88.57006631220676,
+          "thighForward": 0.3028053369552176,
+          "shinDown": 0.2893248787667537
+        },
+        "R": {
+          "bendDegrees": 88.57006206520266,
+          "thighForward": 0.3029201693943775,
+          "shinDown": 0.28930418406924846
+        }
+      }
+    },
+    {
+      "id": "kai",
+      "sameBodyAttributes": true,
+      "sameSkeleton": true,
+      "sameOriginalMaps": true,
+      "clips": [
+        {
+          "name": "idle",
+          "finite": true
+        },
+        {
+          "name": "walk",
+          "finite": true
+        },
+        {
+          "name": "run",
+          "finite": true
+        },
+        {
+          "name": "wave",
+          "finite": true
+        },
+        {
+          "name": "talk",
+          "finite": true
+        },
+        {
+          "name": "jump",
+          "finite": true
+        },
+        {
+          "name": "cheer",
+          "finite": true
+        },
+        {
+          "name": "sad",
+          "finite": true
+        },
+        {
+          "name": "think",
+          "finite": true
+        },
+        {
+          "name": "point",
+          "finite": true
+        },
+        {
+          "name": "dance",
+          "finite": true
+        },
+        {
+          "name": "nod_yes",
+          "finite": true
+        },
+        {
+          "name": "shake_no",
+          "finite": true
+        },
+        {
+          "name": "sit",
+          "finite": true
+        },
+        {
+          "name": "look_around",
+          "finite": true
+        },
+        {
+          "name": "surprised",
+          "finite": true
+        },
+        {
+          "name": "angry",
+          "finite": true
+        },
+        {
+          "name": "shrug",
+          "finite": true
+        }
+      ],
+      "sit": {
+        "L": {
+          "bendDegrees": 88.57006617201985,
+          "thighForward": 0.4173966789209296,
+          "shinDown": 0.4449040727530561
+        },
+        "R": {
+          "bendDegrees": 88.57006200057711,
+          "thighForward": 0.4174076308920675,
+          "shinDown": 0.44494716594470696
+        }
+      }
+    }
+  ],
+  "summary": {
+    "characters": 5,
+    "actions": 90,
+    "pass": true
+  }
+}

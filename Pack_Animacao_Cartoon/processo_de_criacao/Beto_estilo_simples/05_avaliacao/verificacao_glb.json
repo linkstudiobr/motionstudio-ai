@@ -1,0 +1,55 @@
+{
+  "file": "C:\\Users\\WillianIA\\Documents\\Animação estilosa claude\\assets\\beto_estilo_simples\\beto_sorrindo.glb",
+  "bytes": 15700196,
+  "sha256": "f5ecb4882108ca7999aa4a111ab5ddb6e3e98db262dce7e5a4d6b1ed9e82a7ca",
+  "vertices": 83622,
+  "triangles": 98812,
+  "bounds": [
+    [
+      -0.4530637264251709,
+      -0.500449538230896,
+      -0.1606045365333557
+    ],
+    [
+      0.4531506896018982,
+      0.5003101229667664,
+      0.16169382631778717
+    ]
+  ],
+  "finite_attributes": {
+    "POSITION": true,
+    "TEXCOORD_0": true,
+    "NORMAL": true
+  },
+  "skins": 0,
+  "animations": 0,
+  "joints_attributes": false,
+  "uv": true,
+  "normals": true,
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 1.0,
+        "roughnessFactor": 1.0,
+        "baseColorFactor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "baseColorTexture": {
+          "index": 0,
+          "texCoord": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1,
+          "texCoord": 0
+        }
+      },
+      "doubleSided": true
+    }
+  ],
+  "images": 2,
+  "index_range_valid": true,
+  "pass": true
+}

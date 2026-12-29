@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "units": "meters",
+  "title": "Sala de aula",
+  "presetId": "aula",
+  "sky": "dia",
+  "reference": "rafa",
+  "referencePosition": [
+    3.25,
+    0,
+    1.6
+  ],
+  "style": {
+    "mode": "comic",
+    "outline": true,
+    "widthCSSPixels": 3,
+    "halftone": 0.65,
+    "dotSpacingCSSPixels": 7,
+    "shadowThreshold": 0.16
+  },
+  "camera": [
+    10.000000000000002,
+    8.3,
+    12.000000000000002
+  ],
+  "target": [
+    0,
+    1,
+    0
+  ],
+  "objects": [
+    {
+      "id": "modulo_sala",
+      "params": {
+        "largura": 9,
+        "profundidade": 8
+      },
+      "label": "Ambiente aberto modular",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "quadro_escolar",
+      "params": {},
+      "label": "Quadro escolar",
+      "origin": "novo",
+      "pos": [
+        0,
+        1,
+        -3.9
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "relogio",
+      "params": {},
+      "label": "Relógio de parede",
+      "origin": "novo",
+      "pos": [
+        3.4,
+        2.1,
+        -3.89
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "estante",
+      "params": {},
+      "label": "Estante com livros",
+      "origin": "novo",
+      "pos": [
+        3.45,
+        0,
+        -3
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "escrivaninha",
+      "params": {},
+      "label": "Escrivaninha",
+      "origin": "novo",
+      "pos": [
+        -2.7,
+        0,
+        -2.9
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "janela",
+      "params": {},
+      "label": "Janela com peitoril",
+      "origin": "novo",
+      "pos": [
+        -4.4,
+        1.15,
+        -1.1
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1
+    },
+    {
+      "id": "janela",
+      "params": {},
+      "label": "Janela com peitoril",
+      "origin": "novo",
+      "pos": [
+        -4.4,
+        1.15,
+        1.6
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0,
+        -1.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0,
+        -0.7699999999999999
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0.78,
+        -1.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0,
+        0.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0,
+        1.03
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0.78,
+        0.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0,
+        2.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0,
+        2.83
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        -2,
+        0.78,
+        2.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        -1.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        -0.7699999999999999
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        0,
+        0.78,
+        -1.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        0.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        1.03
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        0,
+        0.78,
+        0.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        2.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        2.83
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        0,
+        0.78,
+        2.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        2,
+        0,
+        -1.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        2,
+        0,
+        -0.7699999999999999
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        2,
+        0.78,
+        -1.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        2,
+        0,
+        0.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        2,
+        0,
+        1.03
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        2,
+        0.78,
+        0.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "carteira_escolar",
+      "params": {},
+      "label": "Carteira escolar",
+      "origin": "novo",
+      "pos": [
+        2,
+        0,
+        2.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira_escolar",
+      "params": {},
+      "label": "Cadeira escolar",
+      "origin": "novo",
+      "pos": [
+        2,
+        0,
+        2.83
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        2,
+        0.78,
+        2.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "mochila",
+      "params": {},
+      "label": "Mochila escolar",
+      "origin": "novo",
+      "pos": [
+        -2.6,
+        0,
+        2.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    }
+  ]
+}

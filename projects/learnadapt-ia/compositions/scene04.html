@@ -1,0 +1,378 @@
+<template>
+<style>
+  #s4-root {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 15%, #ffffff 0%, #f0fdf4 40%, #f8fafc 100%);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #0f172a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 70px;
+  }
+  .s4-grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(to right, rgba(5, 150, 105, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(5, 150, 105, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .s4-badge-solution {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #ecfdf5;
+    border: 1.5px solid #a7f3d0;
+    color: #059669;
+    padding: 10px 24px;
+    border-radius: 9999px;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.08);
+    z-index: 2;
+  }
+  .s4-badge-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #059669;
+  }
+  .s4-main-title {
+    font-size: 64px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -1.2px;
+    text-align: center;
+    margin-bottom: 8px;
+    z-index: 2;
+  }
+  .s4-main-title span {
+    color: #059669;
+  }
+  .s4-subtitle {
+    font-size: 26px;
+    font-weight: 500;
+    color: #475569;
+    margin-bottom: 32px;
+    text-align: center;
+    z-index: 2;
+  }
+  .s4-interface-mockup {
+    width: 1540px;
+    height: 520px;
+    background: #ffffff;
+    border-radius: 24px;
+    border: 1.5px solid #e2e8f0;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    overflow: hidden;
+    z-index: 2;
+  }
+  .s4-sidebar-diag {
+    background: #f8fafc;
+    border-right: 1.5px solid #e2e8f0;
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+  }
+  .s4-diag-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 24px;
+  }
+  .s4-diag-header svg {
+    width: 26px;
+    height: 26px;
+    stroke: #0078d4;
+    stroke-width: 2.2;
+    fill: none;
+  }
+  .s4-diag-metric {
+    margin-bottom: 20px;
+  }
+  .s4-metric-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 8px;
+  }
+  .s4-metric-bar-bg {
+    width: 100%;
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .s4-metric-bar-fill {
+    height: 100%;
+    background: #0078d4;
+    border-radius: 4px;
+  }
+  .s4-explain-box {
+    margin-top: auto;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 14px;
+    padding: 16px;
+    font-size: 14px;
+    color: #1e40af;
+    line-height: 1.45;
+  }
+  .s4-explain-box strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 15px;
+    color: #1d4ed8;
+  }
+  .s4-main-paths-panel {
+    padding: 32px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .s4-panel-top-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  .s4-panel-top-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .s4-panel-top-badge {
+    background: #ecfdf5;
+    color: #059669;
+    padding: 6px 16px;
+    border-radius: 9999px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #a7f3d0;
+  }
+  .s4-adaptive-routes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+  }
+  .s4-route-card {
+    background: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+  }
+  .s4-route-card.selected {
+    border-color: #059669;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(5, 150, 105, 0.1);
+  }
+  .s4-route-tag {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    width: fit-content;
+    margin-bottom: 10px;
+  }
+  .s4-tag-green { background: #dcfce7; color: #15803d; }
+  .s4-tag-blue { background: #e0f2fe; color: #0369a1; }
+  .s4-tag-purple { background: #f3e8ff; color: #7e22ce; }
+
+  .s4-route-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 6px;
+  }
+  .s4-route-desc {
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.35;
+  }
+  .s4-actions-bar {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding-top: 18px;
+    border-top: 1.5px solid #f1f5f9;
+  }
+  .s4-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+  .s4-btn-accept {
+    background: #059669;
+    color: #ffffff;
+  }
+  .s4-btn-option {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1.5px solid #bfdbfe;
+  }
+  .s4-btn-edit {
+    background: #ffffff;
+    color: #334155;
+    border: 1.5px solid #cbd5e1;
+  }
+  .s4-btn-help {
+    background: #faf5ff;
+    color: #7c3aed;
+    border: 1.5px solid #ddd6fe;
+    margin-left: auto;
+  }
+  .s4-action-btn svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2.3;
+    fill: none;
+  }
+  .s4-btn-accept svg { stroke: #ffffff; }
+  .s4-btn-option svg { stroke: #1d4ed8; }
+  .s4-btn-edit svg { stroke: #334155; }
+  .s4-btn-help svg { stroke: #7c3aed; }
+</style>
+
+<div id="s4-root" data-composition-id="scene04" data-width="1920" data-height="1080" data-hold>
+  <div class="s4-grid-bg"></div>
+
+  <div class="s4-badge-solution" id="s4-badgeSolution" data-layout-ignore>
+    <span class="s4-badge-dot"></span>
+    A Solução
+  </div>
+
+  <h2 class="s4-main-title" id="s4-mainTitle">
+    Mentor <span>IA</span>
+  </h2>
+
+  <p class="s4-subtitle" id="s4-subTitle">
+    Um assistente de aprendizagem personalizado com autonomia e supervisão humana
+  </p>
+
+  <div class="s4-interface-mockup" id="s4-mockup">
+    <div class="s4-sidebar-diag" id="s4-sidebar">
+      <div class="s4-diag-header">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+        Diagnóstico Inicial
+      </div>
+
+      <div class="s4-diag-metric">
+        <div class="s4-metric-info" data-layout-ignore><span>Conhecimento Prévio</span><span>Nível Intermediário</span></div>
+        <div class="s4-metric-bar-bg"><div class="s4-metric-bar-fill" style="width: 65%;"></div></div>
+      </div>
+
+      <div class="s4-diag-metric">
+        <div class="s4-metric-info" data-layout-ignore><span>Ritmo Preferencial</span><span>Modular / Flexível</span></div>
+        <div class="s4-metric-bar-bg"><div class="s4-metric-bar-fill" style="width: 80%; background: #059669;"></div></div>
+      </div>
+
+      <div class="s4-diag-metric">
+        <div class="s4-metric-info" data-layout-ignore><span>Objetivo Declarado</span><span>Cloud & DevOps</span></div>
+        <div class="s4-metric-bar-bg"><div class="s4-metric-bar-fill" style="width: 90%; background: #7c3aed;"></div></div>
+      </div>
+
+      <div class="s4-explain-box" id="s4-explainBox" data-layout-ignore>
+        <strong>Por que esta recomendação?</strong>
+        "Sua bagagem prática permite acelerar conceitos básicos e focar diretamente em laboratórios práticos com mentoria."
+      </div>
+    </div>
+
+    <div class="s4-main-paths-panel">
+      <div class="s4-panel-top-info">
+        <div class="s4-panel-top-title">Trilhas Adaptáveis Sugeridas</div>
+        <div class="s4-panel-top-badge" data-layout-ignore>Mesmo Objetivo Final</div>
+      </div>
+
+      <div class="s4-adaptive-routes">
+        <div class="s4-route-card selected" id="s4-route1">
+          <span class="s4-route-tag s4-tag-green" data-layout-ignore>Recomendada</span>
+          <div class="s4-route-name">Trilha Prática Rápida</div>
+          <div class="s4-route-desc" data-layout-ignore>Foco em laboratórios práticos e projetos hands-on orientados a desafios reais.</div>
+        </div>
+
+        <div class="s4-route-card" id="s4-route2">
+          <span class="s4-route-tag s4-tag-blue" data-layout-ignore>Opção 2</span>
+          <div class="s4-route-name">Trilha Guiada Completa</div>
+          <div class="s4-route-desc" data-layout-ignore>Revisão detalhada de conceitos teóricos antes de cada exercício aplicado.</div>
+        </div>
+
+        <div class="s4-route-card" id="s4-route3">
+          <span class="s4-route-tag s4-tag-purple" data-layout-ignore>Opção 3</span>
+          <div class="s4-route-name">Trilha Microlearning</div>
+          <div class="s4-route-desc" data-layout-ignore>Pílulas curtas de 10 minutos diários para quem tem rotinas de alta demanda.</div>
+        </div>
+      </div>
+
+      <div class="s4-actions-bar" id="s4-actionsBar">
+        <div class="s4-action-btn s4-btn-accept" id="s4-btnAccept">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Aceitar recomendação
+        </div>
+        <div class="s4-action-btn s4-btn-option" id="s4-btnOption">
+          <svg viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+          Ver outra opção
+        </div>
+        <div class="s4-action-btn s4-btn-edit" id="s4-btnEdit">
+          <svg viewBox="0 0 24 24"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+          Editar minha trilha
+        </div>
+        <div class="s4-action-btn s4-btn-help" id="s4-btnHelp">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          Pedir ajuda
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline();
+
+  gsap.set(["#s4-badgeSolution", "#s4-mainTitle", "#s4-subTitle", "#s4-mockup"], { opacity: 0, y: 30 });
+  gsap.set(["#s4-route1", "#s4-route2", "#s4-route3"], { opacity: 0, scale: 0.95 });
+  gsap.set("#s4-explainBox", { opacity: 0, y: 15 });
+  gsap.set(["#s4-btnAccept", "#s4-btnOption", "#s4-btnEdit", "#s4-btnHelp"], { opacity: 0, y: 15 });
+
+  tl.to("#s4-badgeSolution", { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }, 0.3)
+    .to("#s4-mainTitle", { opacity: 1, y: 0, duration: 1.0, ease: "power3.out" }, 0.7)
+    .to("#s4-subTitle", { opacity: 1, y: 0, duration: 1.0, ease: "power2.out" }, 1.3)
+    .to("#s4-mockup", { opacity: 1, y: 0, duration: 1.2, ease: "power2.out" }, 2.5)
+    .from(".s4-metric-bar-fill", { width: 0, stagger: 0.3, duration: 1.0, ease: "power2.out" }, 4.5)
+    .to(["#s4-route1", "#s4-route2", "#s4-route3"], { opacity: 1, scale: 1, stagger: 0.35, duration: 0.9, ease: "back.out(1.4)" }, 8.0)
+    .to("#s4-explainBox", { opacity: 1, y: 0, duration: 0.9, ease: "power2.out" }, 13.0)
+    .to(["#s4-btnAccept", "#s4-btnOption", "#s4-btnEdit", "#s4-btnHelp"], { opacity: 1, y: 0, stagger: 0.25, duration: 0.7, ease: "back.out(1.6)" }, 17.5)
+    .to("#s4-btnAccept", { scale: 1.06, yoyo: true, repeat: 1, duration: 0.4 }, 21.0)
+    .to("#s4-mockup", { y: "-=5", yoyo: true, repeat: 3, duration: 2.0 }, 23.0);
+
+  window.__timelines["scene04"] = tl;
+</script>
+</template>

@@ -1,0 +1,72 @@
+pipeline_id: "hyperframes-motion-pipeline"
+name: "HyperFrames HTML/CSS/GSAP Kinetic Motion Pipeline"
+version: "1.0.0"
+description: "OpenMontage declarative blueprint leveraging HyperFrames headless Chrome seekable rendering for lightweight web-tech motion graphics."
+aspect_ratio: "9:16"
+resolution:
+  width: 1080
+  height: 1920
+target_fps: 60
+runtime_engine: "hyperframes"
+
+rules:
+  zero_emojis: true
+  zero_overlap_clearance: true
+  min_type_floor_px: 28
+  first_frame_visible: true
+  clip_data_attributes_required: true
+  paused_timeline_required: true
+
+stages:
+  - stage: 1
+    id: "html_composition_scaffolding"
+    name: "Composition Scaffolding & Design System"
+    skill: "hyperframes"
+    secondary_skill: "hyperframes-cli"
+    description: "Structure semantic HTML with clip elements (class='clip', data-start, data-duration), Plus Jakarta Sans typography, and root variables."
+    outputs:
+      - "index_html"
+
+  - stage: 2
+    id: "gsap_timeline_choreography"
+    name: "Paused GSAP Timeline Choreography"
+    skill: "gsap-timeline"
+    secondary_skill: "gsap-core"
+    description: "Build seeking GSAP timeline registered to window.__timelines['<id>']. Ensure non-overlapping tweens and smooth cubic easings."
+    outputs:
+      - "timeline_instance"
+
+  - stage: 3
+    id: "hyperframes_check_gate"
+    name: "HyperFrames Automated Quality & Craft Inspection"
+    skill: "hyperframes-cli"
+    runner: "npx hyperframes check"
+    validation_criteria:
+      - "0 lint errors"
+      - "0 runtime errors"
+      - "0 layout overlap issues"
+      - "100% WCAG AA contrast compliance"
+      - "First frame visibility confirmed"
+    outputs:
+      - "check_report"
+
+  - stage: 4
+    id: "hardware_gpu_render"
+    name: "Hardware-Accelerated Frame Capture & Encode"
+    skill: "hyperframes"
+    runner: "npx hyperframes render -o <output_file.mp4> --fps 60"
+    engine_flags:
+      - "--browser-gpu-mode=hardware"
+      - "--quality=standard"
+    outputs:
+      - "rendered_mp4"
+
+  - stage: 5
+    id: "ffprobe_validation"
+    name: "FFprobe Technical Compliance"
+    runner: "node scripts/validate-video.js <output_file.mp4>"
+    checks:
+      - "r_frame_rate == 60/1"
+      - "codec_name == h264"
+    outputs:
+      - "validation_summary"

@@ -1,0 +1,99 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "qwen image\\qwen_image_2.1_turbo_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen image\\qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "beto_regeneracao/beto_tpose_a.png"
+    }
+  },
+  "5": {
+    "class_type": "TextEncodeQwenImage21",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "prompt": "Edit the same stylized 3D cartoon office man in <image1> for an animation-ready character reference. Keep his exact recognizable silhouette, age, large round head, short stocky chubby proportions, black side-parted hair, small round nose and ears, blue knitted sweater vest, white long-sleeve collared shirt, navy tie, charcoal gray trousers, black leather shoes and brown crossbody messenger bag. Change the following: completely blank smooth face with NO eyes, NO eyebrows and NO mouth, but KEEP the modeled nose and ears. Arms extended horizontally in a symmetrical T pose, wrists straight. Rotate BOTH hands so their palms face the camera: show all five anatomically readable fingers on each hand, four slender tapered fingers with gently rounded tips and slightly different lengths, a compact flat palm and a slim wrist, thumb clearly separated below. Fingers softly spread with clear gaps, relaxed natural proportions, not inflated gloves or sausages. Keep hands small and proportionate to the arms, no giant hands. Legs straight with a clear open gap from crotch to ankles, feet apart. Clean collar, continuous neck surface. One single complete character, centered front view, orthographic camera, full body including both hands and both shoes, isolated plain light gray background. Neutral diffuse even studio lighting, matte clean base colors, very subtle fine knit detail, no dramatic shadows, no outlines, no text, no additional characters or views.",
+      "negative_prompt": "",
+      "resolution": 1024,
+      "images.image_1": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "5",
+        1
+      ],
+      "latent_image": [
+        "5",
+        2
+      ],
+      "seed": 93052,
+      "steps": 12,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "7": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "7",
+        0
+      ],
+      "filename_prefix": "Beto_regeneracao/referencia_93052"
+    }
+  }
+}

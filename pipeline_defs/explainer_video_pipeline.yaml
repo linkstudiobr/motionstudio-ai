@@ -1,0 +1,76 @@
+pipeline_id: "explainer-video-pipeline"
+name: "Product & SaaS Explainer Video Pipeline"
+version: "1.0.0"
+description: "OpenMontage declarative blueprint for multi-step product walkthroughs, architecture diagrams, and educational motion graphics."
+aspect_ratio: "16:9"
+resolution:
+  width: 1920
+  height: 1080
+target_fps: 60
+runtime_engine: "remotion"
+
+rules:
+  zero_emojis: true
+  zero_overlap_clearance: true
+  structured_three_act_narrative: true
+  smooth_transitions: true
+
+stages:
+  - stage: 1
+    id: "concept_and_scriptwriting"
+    name: "Educational Scriptwriting & Three-Act Structure"
+    skill: "motion-art-director"
+    description: "Structure into: Act 1 (Problem & Complexity), Act 2 (The Solution & Core Engine), Act 3 (Transformation & Call to Action)."
+    outputs:
+      - "three_act_script"
+      - "feature_list"
+
+  - stage: 2
+    id: "audio_narration_and_beats"
+    name: "Voiceover Alignment & Beat Markers"
+    skill: "audio-motion-sync"
+    description: "Align voice narration timestamps to visual transitions with millisecond precision at 60 FPS."
+    outputs:
+      - "narration_cues"
+
+  - stage: 3
+    id: "storyboard_and_diagrams"
+    name: "Storyboard & Vector UI Schematics"
+    skill: "storyboard-visual-planner"
+    description: "Design clean modular UI cards, vector diagrams, and camera flight paths."
+    outputs:
+      - "storyboard_assets"
+
+  - stage: 4
+    id: "procedural_motion_engine"
+    name: "Procedural Motion & Spring Physics"
+    skill: "frame-animation-engine"
+    secondary_skill: "organic-motion-physics"
+    utilities:
+      - "src/utilities/organicMotion.ts"
+    description: "Apply calibrated spring physics (SNAPPY_CLEAN profile) with natural overshoot, secondary decay, and anticipation."
+    outputs:
+      - "animated_diagrams"
+
+  - stage: 5
+    id: "scene_transitions"
+    name: "Intentional Scene Transitions"
+    skill: "scene-transition-choreographer"
+    description: "Connect scenes with cinematic transitions (split expansion, directional whip-pan, depth push) matching content pace."
+    outputs:
+      - "transitioned_scenes"
+
+  - stage: 6
+    id: "quality_assurance_check"
+    name: "Layout & Safety Audit"
+    runner: "node scripts/audit-motion-quality.js"
+    outputs:
+      - "audit_summary"
+
+  - stage: 7
+    id: "final_render_and_verification"
+    name: "Render & Video Quality Validation"
+    runner: "node scripts/render-video.js <CompositionName> <output_file.mp4>"
+    validator: "node scripts/validate-video.js <output_file.mp4>"
+    outputs:
+      - "final_explainer_mp4"

@@ -1,0 +1,55 @@
+{
+  "file": "C:\\Users\\WillianIA\\Documents\\Animação estilosa claude\\assets\\beto_estilo_simples\\beto_base_sem_rosto.glb",
+  "bytes": 22548332,
+  "sha256": "816a2f22aeba9de8dfbe26adb1fcad24fc83cc53b55ab1296eb18cf9bf29bc0f",
+  "vertices": 85474,
+  "triangles": 97632,
+  "bounds": [
+    [
+      -0.45395520329475403,
+      -0.5003432035446167,
+      -0.1683937907218933
+    ],
+    [
+      0.45398104190826416,
+      0.4997262954711914,
+      0.15759781002998352
+    ]
+  ],
+  "finite_attributes": {
+    "POSITION": true,
+    "TEXCOORD_0": true,
+    "NORMAL": true
+  },
+  "skins": 0,
+  "animations": 0,
+  "joints_attributes": false,
+  "uv": true,
+  "normals": true,
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.95,
+        "baseColorTexture": {
+          "index": 0,
+          "texCoord": 0
+        }
+      },
+      "doubleSided": true
+    }
+  ],
+  "images": 1,
+  "meshes": [
+    {
+      "name": null,
+      "primitives": 1
+    }
+  ],
+  "node_names": [
+    "mesh_0",
+    ""
+  ],
+  "index_range_valid": true,
+  "pass": true
+}

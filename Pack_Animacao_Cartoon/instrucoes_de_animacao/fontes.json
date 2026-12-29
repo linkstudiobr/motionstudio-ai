@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-06T18:26:39.255Z",
+  "method": "Síntese seletiva, sem importar motores ou regras operacionais dos projetos de origem",
+  "sources": [
+    {
+      "source": "pack_3d_explicativo",
+      "file": "AGENTE.md",
+      "sha256": "496029407106a4ee11bc3115fd4c6a77d57905fb969b0fb8cecca5080b7d360e"
+    },
+    {
+      "source": "pack_3d_explicativo",
+      "file": "docs/storyboard.md",
+      "sha256": "24c6eb3fb04d237958477ce0133f43b1ef373551b4e1a2931da596f38b438ff6"
+    },
+    {
+      "source": "pack_3d_explicativo",
+      "file": "docs/processos.md",
+      "sha256": "220cfd16775f7967c8949753cdc59633333ffe51bf58c155937deae089080322"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "AGENTS.md",
+      "sha256": "2277196bc6954099c3d633bbc3f28e74ec1330bda2a5c9326b60f7ccef131abe"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "README.md",
+      "sha256": "b23901155cc25cd33c87535615d61cbaf2cccda6900f2e9babcdbaec0523cd9e"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "docs/01-workflow.md",
+      "sha256": "59baec98453200d62ee5b3b5867691fff3023f9df66f3223198d7af0b3d1947c"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "docs/02-movimento.md",
+      "sha256": "33bba01dbbba23d68491e2507e0fc84bcbd5179110e12b319afead0398a9af11"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "docs/05-critica.md",
+      "sha256": "a03a36d4f10668c277597a92769e33e654c46b1eb3345ea0df372f36e05abf5b"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "docs/06-formatos.md",
+      "sha256": "0e330cfa70a5c8cc5707761e31d941239d141f3842f10db3b184c5eba67dd079"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "docs/07-pegadinhas.md",
+      "sha256": "8ef1b327339fbb29a7ae6c695a2f134c591495fef1cb8d64f16bf354f559fe15"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "presets/halftone-mascot.md",
+      "sha256": "5b666140633a72e0382e121108b23a19186969f94d7ee691b13ffacef3f3e966"
+    },
+    {
+      "source": "motion_studio_2d",
+      "file": "engine/runtime/motion.js",
+      "sha256": "fe31d022d2612271c2ab6f0cfbbb4eaf776792ed22311ff4484a14adf4a4d950"
+    }
+  ]
+}

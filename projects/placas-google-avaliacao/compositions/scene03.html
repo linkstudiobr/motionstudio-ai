@@ -1,0 +1,483 @@
+<template>
+<style>
+  #root {
+    position: absolute;
+    inset: 0;
+    background: #060b18;
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  /* ===== BACKGROUND ===== */
+  #s3-bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 100% 60% at 50% 100%, #0d2040 0%, #060b18 60%);
+  }
+
+  /* ===== COUNTER / TABLE ===== */
+  #s3-counter {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 480px;
+    background: linear-gradient(180deg, #0f1726 0%, #07090f 100%);
+    border-top: 2px solid #1e3a6e;
+  }
+
+  #s3-counter-surface {
+    position: absolute;
+    top: 0;
+    left: 60px;
+    right: 60px;
+    height: 20px;
+    background: linear-gradient(90deg, #1e293b, #334155, #1e293b);
+    border-radius: 4px;
+  }
+
+  /* ===== PLAQUE ON COUNTER (3D ACRYLIC) ===== */
+  #s3-plaque-wrap {
+    position: absolute;
+    bottom: 300px;
+    left: 50%;
+    transform: translateX(-50%);
+    perspective: 1200px;
+  }
+
+  #s3-plaque {
+    width: 320px;
+    height: 480px;
+    position: relative;
+    transform-style: preserve-3d;
+    transform: rotateX(8deg) rotateY(-12deg);
+  }
+
+  .s3-acrylic-edge {
+    position: absolute;
+    inset: 0;
+    border-radius: 28px;
+    background: rgba(255,255,255,0.9);
+    border: 2px solid rgba(255,255,255,0.7);
+  }
+
+  .s3-plaque-print {
+    position: absolute;
+    inset: 0;
+    transform: translateZ(4px);
+    border-radius: 28px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.7), 0 0 40px rgba(26,115,232,0.35);
+  }
+
+  .s3-plaque-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .s3-plaque-sheen {
+    position: absolute;
+    inset: 0;
+    transform: translateZ(6px);
+    background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.1) 30%, transparent 60%);
+    border-radius: 28px;
+    border: 2px solid rgba(255,255,255,0.8);
+    pointer-events: none;
+  }
+
+  /* Base stand */
+  .s3-plaque-stand {
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%) translateZ(-2px) rotateX(85deg);
+    width: 220px;
+    height: 70px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.6);
+    border: 2px solid rgba(255,255,255,0.8);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    pointer-events: none;
+  }
+
+  /* ===== PHONE ===== */
+  #s3-phone {
+    position: absolute;
+    bottom: 400px;
+    right: 60px;
+    width: 180px;
+  }
+
+  .s3-phone-frame {
+    width: 180px;
+    height: 340px;
+    border-radius: 28px;
+    background: linear-gradient(145deg, #1a1a2e 0%, #0d0d1a 100%);
+    border: 3px solid #2d3748;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6), 0 0 20px rgba(26,115,232,0.2);
+    position: relative;
+  }
+
+  .s3-phone-notch {
+    width: 70px;
+    height: 20px;
+    background: #0a0a1a;
+    border-radius: 0 0 12px 12px;
+    margin-top: 2px;
+  }
+
+  .s3-phone-screen {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    gap: 6px;
+  }
+
+  /* Google review page inside phone */
+  .s3-google-bar {
+    background: white;
+    border-radius: 8px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    gap: 4px;
+  }
+
+  .s3-review-page {
+    background: white;
+    border-radius: 8px;
+    flex: 1;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* ===== NFC WAVE ANIMATION ===== */
+  .s3-nfc-wave {
+    position: absolute;
+    border-radius: 50%;
+    border: 3px solid rgba(26,115,232,0.7);
+    pointer-events: none;
+  }
+
+  /* ===== STEP LABELS ===== */
+  #s3-title {
+    position: absolute;
+    top: 168px;
+    left: 60px;
+    right: 60px;
+    text-align: center;
+  }
+  #s3-title h2 {
+    font-size: 52px;
+    font-weight: 900;
+    color: #ffffff;
+    text-transform: uppercase;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+  }
+  #s3-title h2 span { color: #4285f4; }
+
+  #s3-step-nfc {
+    position: absolute;
+    top: 380px;
+    left: 60px;
+    right: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .s3-step-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 26px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  #s3-nfc-badge {
+    background: linear-gradient(135deg, #1a73e8, #0d47a1);
+    color: white;
+    box-shadow: 0 8px 24px rgba(26,115,232,0.5);
+  }
+
+  #s3-qr-badge {
+    background: linear-gradient(135deg, #34a853, #1b7a3e);
+    color: white;
+    box-shadow: 0 8px 24px rgba(52,168,83,0.5);
+  }
+
+  .s3-step-desc {
+    color: rgba(255,255,255,0.8);
+    font-size: 26px;
+    font-weight: 500;
+    padding-left: 8px;
+    line-height: 1.3;
+  }
+
+  /* Step indicators */
+  #s3-steps-row {
+    position: absolute;
+    bottom: 500px;
+    left: 60px;
+    right: 60px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .s3-step-pill {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50px;
+    padding: 10px 20px;
+  }
+
+  .s3-step-num {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #1a73e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+  }
+
+  .s3-step-text {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+  }
+</style>
+
+<div id="root" data-composition-id="scene03" data-width="1080" data-height="1920">
+
+  <div id="s3-bg"></div>
+
+  <!-- TITLE -->
+  <div id="s3-title" class="clip" data-start="0.2" data-duration="9.8">
+    <div id="s3-title-inner">
+      <h2>COMO<br/><span>FUNCIONA?</span></h2>
+    </div>
+  </div>
+
+  <!-- NFC STEP EXPLANATION -->
+  <div id="s3-step-nfc" class="clip" data-start="1.0" data-duration="4.5">
+    <div id="s3-step-nfc-inner">
+      <div class="s3-step-badge" id="s3-nfc-badge">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <path d="M18 14 Q22 14 22 18 Q22 22 18 22" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M18 10 Q26 10 26 18 Q26 26 18 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+          <circle cx="11" cy="18" r="4" fill="white" opacity="0.9"/>
+          <rect x="6" y="4" width="12" height="20" rx="2" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+        </svg>
+        NFC: Aproximou, Acessou.
+      </div>
+      <div class="s3-step-desc">
+        O cliente aproxima<br/>o celular da plaquinha.
+      </div>
+    </div>
+  </div>
+
+  <!-- QR STEP EXPLANATION -->
+  <div id="s3-step-qr" class="clip" data-start="5.5" data-duration="4.5" style="position:absolute;top:380px;left:60px;right:60px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;">
+    <div id="s3-step-qr-inner">
+      <div class="s3-step-badge" id="s3-qr-badge">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect x="2" y="2" width="11" height="11" rx="1.5" fill="none" stroke="white" stroke-width="2"/>
+          <rect x="5" y="5" width="5" height="5" fill="white"/>
+          <rect x="15" y="2" width="11" height="11" rx="1.5" fill="none" stroke="white" stroke-width="2"/>
+          <rect x="18" y="5" width="5" height="5" fill="white"/>
+          <rect x="2" y="15" width="11" height="11" rx="1.5" fill="none" stroke="white" stroke-width="2"/>
+          <rect x="5" y="18" width="5" height="5" fill="white"/>
+          <rect x="15" y="15" width="4" height="4" fill="white"/>
+          <rect x="21" y="15" width="4" height="4" fill="white"/>
+          <rect x="15" y="21" width="4" height="4" fill="white"/>
+          <rect x="21" y="21" width="4" height="4" fill="white"/>
+        </svg>
+        QR Code: Escaneou, Acessou.
+      </div>
+      <div class="s3-step-desc">
+        O cliente escaneia o código<br/>com a câmera do celular.
+      </div>
+    </div>
+  </div>
+
+  <!-- COUNTER SCENE -->
+  <div id="s3-counter">
+    <div id="s3-counter-surface"></div>
+  </div>
+
+  <!-- PLAQUE ON COUNTER (3D Model) -->
+  <div id="s3-plaque-wrap" data-layout-ignore>
+    <div id="s3-plaque">
+      <div class="s3-plaque-stand"></div>
+      <div class="s3-acrylic-edge" style="transform:translateZ(-4px);"></div>
+      <div class="s3-acrylic-edge" style="transform:translateZ(0px);"></div>
+      <div class="s3-plaque-print">
+        <img src="assets/images/placa_azul_clean.png" class="s3-plaque-img" alt="Plaquinha Google Avaliação" />
+      </div>
+      <div class="s3-plaque-sheen"></div>
+    </div>
+  </div>
+
+  <!-- NFC WAVES (animated rings) -->
+  <div id="s3-nfc-wave1" class="s3-nfc-wave" style="width:60px;height:60px;top:1234px;left:664px;margin:-30px;" data-layout-ignore></div>
+  <div id="s3-nfc-wave2" class="s3-nfc-wave" style="width:120px;height:120px;top:1234px;left:664px;margin:-60px;" data-layout-ignore></div>
+  <div id="s3-nfc-wave3" class="s3-nfc-wave" style="width:180px;height:180px;top:1234px;left:664px;margin:-90px;" data-layout-ignore></div>
+
+  <!-- PHONE -->
+  <div id="s3-phone" class="clip" data-start="1.5" data-duration="8.5" data-layout-ignore>
+    <div class="s3-phone-frame">
+      <div class="s3-phone-notch"></div>
+      <div class="s3-phone-screen">
+        <div class="s3-google-bar">
+          <svg width="14" height="14" viewBox="0 0 72 72" fill="none"><circle cx="36" cy="36" r="36" fill="white"/><path d="M55.6 36.5c0-1.3-.1-2.6-.3-3.8H36v7.1h11c-.5 2.5-1.9 4.6-3.9 6l6.1 4.7c3.6-3.3 5.4-8.1 5.4-14z" fill="#4285F4"/><path d="M36 56c5.4 0 9.9-1.8 13.2-4.8l-6.1-4.7c-1.8 1.2-4.1 1.9-7.1 1.9-5.5 0-10.1-3.7-11.8-8.7H12.8v4.9C16.1 51.5 25.4 56 36 56z" fill="#34A853"/><path d="M24.2 39.7c-.4-1.2-.7-2.5-.7-3.7 0-1.3.3-2.5.7-3.7v-4.9H12.8C11 30.5 10 33.1 10 36c0 2.9 1 5.5 2.8 7.6l11.4-3.9z" fill="#FBBC04"/><path d="M36 23.6c3.1 0 5.9 1.1 8.1 3.1l5.9-5.9C46.1 17.5 41.6 16 36 16c-10.6 0-19.9 4.5-23.2 11.1l11.4 3.9C25.9 27.3 30.5 23.6 36 23.6z" fill="#EA4335"/></svg>
+          <div style="flex:1;height:10px;background:#f1f3f4;border-radius:4px;"></div>
+        </div>
+        <!-- Review page on phone -->
+        <div class="s3-review-page" id="s3-phone-review">
+          <div style="font-size:9px;color:#1a73e8;font-weight:700;text-align:center;line-height:1.2;">Avalie este estabelecimento</div>
+          <div style="font-size:7px;color:#374151;text-align:center;line-height:1.3;">Sua avaliação ajuda outras<br/>pessoas a descobrir o negócio</div>
+          <div style="color:#fbbc04;font-size:18px;letter-spacing:2px;line-height:1;">★★★★★</div>
+          <div style="font-size:8px;color:#9ca3af;text-align:center;">Toque nas estrelas para avaliar</div>
+          <div style="width:100%;height:1px;background:#e5e7eb;margin:4px 0;"></div>
+          <div style="width:100%;height:30px;background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;"></div>
+          <div style="margin-top:4px;background:#4285f4;border-radius:4px;width:80%;height:16px;display:flex;align-items:center;justify-content:center;">
+            <span style="color:white;font-size:7px;font-weight:700;">PUBLICAR</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const tl = gsap.timeline({ paused: true });
+
+  // Background
+  tl.fromTo("#s3-bg", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0);
+
+  // Counter builds up
+  tl.fromTo("#s3-counter",
+    { y: 100, opacity: 0 },
+    { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" },
+    0.1
+  );
+
+  // Plaque drops onto counter
+  tl.fromTo("#s3-plaque-wrap",
+    { y: -150, opacity: 0, rotation: -5 },
+    { y: 0, opacity: 1, rotation: 0, duration: 0.7, ease: "bounce.out" },
+    0.5
+  );
+
+  // Title
+  tl.fromTo("#s3-title-inner",
+    { opacity: 0, filter: "blur(10px)" },
+    { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power4.out" },
+    0.2
+  );
+
+  // NFC step label
+  tl.fromTo("#s3-step-nfc-inner",
+    { opacity: 0, x: -40 },
+    { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" },
+    1.0
+  );
+
+  // Phone slides in
+  tl.fromTo("#s3-phone",
+    { x: 160, opacity: 0, rotation: 15 },
+    { x: 0, opacity: 1, rotation: 0, duration: 0.7, ease: "power3.out" },
+    1.5
+  );
+
+  // Phone approaches plaque (NFC demo)
+  tl.to("#s3-phone",
+    { x: -80, y: -60, duration: 1.0, ease: "power2.inOut" },
+    2.5
+  );
+
+  // NFC waves emanate
+  const waveDelay = [3.2, 3.5, 3.8];
+  waveDelay.forEach((d, i) => {
+    const el = `#s3-nfc-wave${i+1}`;
+    tl.fromTo(el,
+      { scale: 0.3, opacity: 0.9 },
+      { scale: 1.6, opacity: 0, duration: 1.0, ease: "power1.out" },
+      d
+    );
+  });
+
+  // Phone bounces back after NFC
+  tl.to("#s3-phone",
+    { x: 0, y: 0, duration: 0.5, ease: "back.out(1.3)" },
+    4.2
+  );
+
+  // Review page appears on phone
+  tl.fromTo("#s3-phone-review",
+    { opacity: 0, scale: 0.9 },
+    { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" },
+    4.5
+  );
+
+  // NFC step exits
+  tl.to("#s3-step-nfc-inner",
+    { opacity: 0, x: -30, duration: 0.3, ease: "power2.in" },
+    5.0
+  );
+
+  // QR step appears
+  tl.fromTo("#s3-step-qr-inner",
+    { opacity: 0, x: -40 },
+    { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" },
+    5.5
+  );
+
+  // Phone swings to QR position
+  tl.to("#s3-phone",
+    { x: -120, y: 30, rotation: -5, duration: 0.6, ease: "power2.inOut" },
+    5.8
+  );
+  tl.to("#s3-phone",
+    { x: 0, y: 0, rotation: 0, duration: 0.4, ease: "back.out(1.2)" },
+    6.8
+  );
+
+  // Exit: everything slides left
+  tl.to("#root",
+    { x: 60, opacity: 0, filter: "blur(8px)", duration: 0.3, ease: "power3.in" },
+    9.7
+  );
+
+  window.__timelines["scene03"] = tl;
+</script>
+</template>
+

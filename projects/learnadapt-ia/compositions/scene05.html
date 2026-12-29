@@ -1,0 +1,303 @@
+<template>
+<style>
+  #s5-root {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 20%, #ffffff 0%, #f1f5f9 60%, #e2e8f0 100%);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #0f172a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 80px;
+  }
+  .s5-grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(to right, rgba(0, 120, 212, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 120, 212, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .s5-badge-flow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #eff6ff;
+    border: 1.5px solid #bfdbfe;
+    color: #1d4ed8;
+    padding: 10px 24px;
+    border-radius: 9999px;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 12px rgba(29, 78, 216, 0.08);
+    z-index: 2;
+  }
+  .s5-badge-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #2563eb;
+  }
+  .s5-main-title {
+    font-size: 68px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -1.5px;
+    text-align: center;
+    margin-bottom: 12px;
+    z-index: 2;
+  }
+  .s5-subtitle {
+    font-size: 26px;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 50px;
+    text-align: center;
+    z-index: 2;
+  }
+  .s5-flowchart-wrapper {
+    position: relative;
+    width: 1680px;
+    height: 400px;
+    background: #ffffff;
+    border-radius: 28px;
+    border: 1.5px solid #e2e8f0;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.07);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    z-index: 2;
+  }
+  svg.s5-connectors-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .s5-flow-step {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 250px;
+  }
+  .s5-flow-icon-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 3px solid #0078d4;
+    box-shadow: 0 10px 25px rgba(0, 120, 212, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+  }
+  .s5-flow-icon-circle svg {
+    width: 50px;
+    height: 50px;
+    stroke: #0078d4;
+    stroke-width: 2.2;
+    fill: none;
+  }
+  .s5-step-1 .s5-flow-icon-circle { border-color: #0078d4; }
+  .s5-step-1 .s5-flow-icon-circle svg { stroke: #0078d4; }
+
+  .s5-step-2 .s5-flow-icon-circle { border-color: #0284c7; }
+  .s5-step-2 .s5-flow-icon-circle svg { stroke: #0284c7; }
+
+  .s5-step-3 .s5-flow-icon-circle { border-color: #7c3aed; }
+  .s5-step-3 .s5-flow-icon-circle svg { stroke: #7c3aed; }
+
+  .s5-step-4 .s5-flow-icon-circle { border-color: #059669; }
+  .s5-step-4 .s5-flow-icon-circle svg { stroke: #059669; }
+
+  .s5-step-5 .s5-flow-icon-circle { border-color: #107c41; }
+  .s5-step-5 .s5-flow-icon-circle svg { stroke: #107c41; }
+
+  .s5-step-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 8px;
+  }
+  .s5-step-desc {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.4;
+  }
+  .s5-dynamic-narrative-bar {
+    margin-top: 36px;
+    width: 1400px;
+    background: #ffffff;
+    border: 1.5px solid #bfdbfe;
+    border-radius: 18px;
+    padding: 16px 36px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e3a8a;
+    box-shadow: 0 6px 18px rgba(0, 120, 212, 0.08);
+    z-index: 2;
+  }
+  .s5-narrative-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #0078d4;
+    flex-shrink: 0;
+  }
+</style>
+
+<div id="s5-root" data-composition-id="scene05" data-width="1920" data-height="1080" data-hold>
+  <div class="s5-grid-bg"></div>
+
+  <div class="s5-badge-flow" id="s5-badgeFlow" data-layout-ignore>
+    <span class="s5-badge-dot"></span>
+    Fluxo Operacional
+  </div>
+
+  <h2 class="s5-main-title" id="s5-mainTitle">
+    Como funciona?
+  </h2>
+
+  <p class="s5-subtitle" id="s5-subTitle">
+    Fluxo horizontal: da declaração de objetivos à escolha soberana do estudante
+  </p>
+
+  <div class="s5-flowchart-wrapper" id="s5-flowWrapper">
+    <svg class="s5-connectors-canvas" viewBox="0 0 1680 400">
+      <defs>
+        <linearGradient id="s5-flowGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#0078d4" />
+          <stop offset="100%" stop-color="#0284c7" />
+        </linearGradient>
+        <linearGradient id="s5-flowGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#0284c7" />
+          <stop offset="100%" stop-color="#7c3aed" />
+        </linearGradient>
+        <linearGradient id="s5-flowGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#7c3aed" />
+          <stop offset="100%" stop-color="#059669" />
+        </linearGradient>
+        <linearGradient id="s5-flowGrad4" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#059669" />
+          <stop offset="100%" stop-color="#107c41" />
+        </linearGradient>
+      </defs>
+
+      <line id="s5-line1" x1="280" y1="160" x2="430" y2="160" stroke="url(#s5-flowGrad1)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 6" />
+      <line id="s5-line2" x1="620" y1="160" x2="770" y2="160" stroke="url(#s5-flowGrad2)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 6" />
+      <line id="s5-line3" x1="960" y1="160" x2="1110" y2="160" stroke="url(#s5-flowGrad3)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 6" />
+      <line id="s5-line4" x1="1300" y1="160" x2="1450" y2="160" stroke="url(#s5-flowGrad4)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 6" />
+    </svg>
+
+    <div class="s5-flow-step s5-step-1" id="s5-step1">
+      <div class="s5-flow-icon-circle">
+        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      </div>
+      <div class="s5-step-title">1. Perfil</div>
+      <div class="s5-step-desc" data-layout-ignore>Objetivos, nível e preferências declarados</div>
+    </div>
+
+    <div class="s5-flow-step s5-step-2" id="s5-step2">
+      <div class="s5-flow-icon-circle">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+      </div>
+      <div class="s5-step-title">2. Desempenho</div>
+      <div class="s5-step-desc" data-layout-ignore>Exercícios concluídos e dados necessários</div>
+    </div>
+
+    <div class="s5-flow-step s5-step-3" id="s5-step3">
+      <div class="s5-flow-icon-circle">
+        <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><circle cx="9" cy="9" r="1.5"></circle><circle cx="15" cy="9" r="1.5"></circle><path d="M9 15h6"></path><path d="M12 2v2m0 16v2M2 12h2m16 0h2"></path></svg>
+      </div>
+      <div class="s5-step-title">3. Análise IA</div>
+      <div class="s5-step-desc" data-layout-ignore>Identificação ética de lacunas de aprendizado</div>
+    </div>
+
+    <div class="s5-flow-step s5-step-4" id="s5-step4">
+      <div class="s5-flow-icon-circle">
+        <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path><polyline points="10 10 12 12 16 8"></polyline></svg>
+      </div>
+      <div class="s5-step-title">4. Recomendação</div>
+      <div class="s5-step-desc" data-layout-ignore>Sugestões de revisão e conteúdos sob medida</div>
+    </div>
+
+    <div class="s5-flow-step s5-step-5" id="s5-step5">
+      <div class="s5-flow-icon-circle">
+        <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      </div>
+      <div class="s5-step-title">5. Escolha</div>
+      <div class="s5-step-desc" data-layout-ignore>Autonomia total para aceitar, trocar ou pedir ajuda</div>
+    </div>
+  </div>
+
+  <div class="s5-dynamic-narrative-bar" id="s5-narrativeBar">
+    <span class="s5-narrative-dot"></span>
+    <span id="s5-narrativeText">O estudante informa seus objetivos, nível e preferências de estudo.</span>
+  </div>
+</div>
+
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline();
+
+  gsap.set(["#s5-badgeFlow", "#s5-mainTitle", "#s5-subTitle", "#s5-flowWrapper", "#s5-narrativeBar"], { opacity: 0, y: 30 });
+  gsap.set(["#s5-step1", "#s5-step2", "#s5-step3", "#s5-step4", "#s5-step5"], { opacity: 0, scale: 0.8 });
+  gsap.set(["#s5-line1", "#s5-line2", "#s5-line3", "#s5-line4"], { opacity: 0 });
+
+  tl.to("#s5-badgeFlow", { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }, 0.3)
+    .to("#s5-mainTitle", { opacity: 1, y: 0, duration: 1.0, ease: "power3.out" }, 0.7)
+    .to("#s5-subTitle", { opacity: 1, y: 0, duration: 1.0, ease: "power2.out" }, 1.2)
+    .to("#s5-flowWrapper", { opacity: 1, y: 0, duration: 1.1, ease: "power2.out" }, 2.0)
+    .to("#s5-narrativeBar", { opacity: 1, y: 0, duration: 0.8 }, 2.5)
+
+    .to("#s5-step1", { opacity: 1, scale: 1, duration: 0.8, ease: "back.out(1.6)" }, 3.5)
+    .to("#s5-step1 .s5-flow-icon-circle", { scale: 1.12, yoyo: true, repeat: 1, duration: 0.4 }, 5.5)
+
+    .to("#s5-line1", { opacity: 1, duration: 0.6 }, 6.5)
+    .to("#s5-step2", { opacity: 1, scale: 1, duration: 0.8, ease: "back.out(1.6)" }, 7.5)
+    .call(() => {
+      document.getElementById("s5-narrativeText").textContent = "A IA analisa somente dados necessários de desempenho e exercícios concluídos.";
+    }, null, 7.5)
+
+    .to("#s5-line2", { opacity: 1, duration: 0.6 }, 12.0)
+    .to("#s5-step3", { opacity: 1, scale: 1, duration: 0.8, ease: "back.out(1.6)" }, 13.0)
+    .call(() => {
+      document.getElementById("s5-narrativeText").textContent = "O sistema identifica lacunas conceituais sem pré-julgamentos ou rótulos.";
+    }, null, 13.0)
+
+    .to("#s5-line3", { opacity: 1, duration: 0.6 }, 17.5)
+    .to("#s5-step4", { opacity: 1, scale: 1, duration: 0.8, ease: "back.out(1.6)" }, 18.5)
+    .call(() => {
+      document.getElementById("s5-narrativeText").textContent = "Recomenda revisões, conteúdos complementares e exercícios adaptados.";
+    }, null, 18.5)
+
+    .to("#s5-line4", { opacity: 1, duration: 0.6 }, 23.0)
+    .to("#s5-step5", { opacity: 1, scale: 1, duration: 0.8, ease: "back.out(1.6)" }, 24.0)
+    .call(() => {
+      document.getElementById("s5-narrativeText").textContent = "O estudante pode escolher outra opção ou solicitar apoio humano com tutor.";
+    }, null, 24.0)
+    .to("#s5-step5 .s5-flow-icon-circle", { scale: 1.15, yoyo: true, repeat: 2, duration: 0.5 }, 26.0)
+    .to([".s5-flow-step"], { y: "-=4", yoyo: true, repeat: 2, duration: 1.5 }, 28.0);
+
+  window.__timelines["scene05"] = tl;
+</script>
+</template>

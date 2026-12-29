@@ -1,0 +1,124 @@
+pipeline_id: "character-story-pipeline"
+name: "Narrative Character Animation & Storytelling Pipeline"
+version: "1.0.0"
+description: "OpenMontage declarative blueprint for realistic 2D character animation, perspective environments, IK limbs, and spatial continuity."
+aspect_ratio: "9:16"
+resolution:
+  width: 1080
+  height: 1920
+target_fps: 60
+runtime_engine: "remotion"
+
+rules:
+  zero_emojis: true
+  zero_cards_or_slides: true
+  zero_foot_sliding: true
+  biomechanical_ik_required: true
+  perspective_environment_required: true
+  spatial_continuity_required: true
+
+stages:
+  - stage: 1
+    id: "brief_analysis"
+    name: "Interactive Briefing & World-Building"
+    skill: "motion-art-director"
+    description: "Define character traits, setting, perspective angles, color palette, and dramatic arc."
+    outputs:
+      - "character_profile"
+      - "environment_spec"
+      - "dramatic_arc"
+
+  - stage: 2
+    id: "script_and_beat_matrix"
+    name: "Beat Matrix & Audio Synchronization"
+    skill: "audio-motion-sync"
+    description: "Map timing in deterministic frames (frames = seconds * 60). Map dialogue, sound effects, footsteps, and door actions."
+    outputs:
+      - "beat_matrix_60fps"
+      - "sfx_cue_list"
+
+  - stage: 3
+    id: "storyboard_and_layout"
+    name: "Storyboard & Continuous Camera Blocking"
+    skill: "storyboard-visual-planner"
+    description: "Design key narrative poses, vanishing point perspective, camera pan/zoom anchors, and character trajectories."
+    outputs:
+      - "storyboard_key_frames"
+      - "camera_choreography"
+
+  - stage: 4
+    id: "environment_construction"
+    name: "Perspective Environment Architecture"
+    skill: "professional-motion-design"
+    component: "CommercialStreetEnvironment"
+    description: "Build full-screen perspective architectural set (facade, sidewalk, roadway, interior store, 3D rotating door)."
+    outputs:
+      - "environment_component"
+
+  - stage: 5
+    id: "character_ik_and_gait"
+    name: "Biomechanical IK & Stride Kinematics"
+    skill: "character-animation-pro"
+    secondary_skill: "walk-cycle-motion-physics"
+    utilities:
+      - "src/utilities/characterIK.ts"
+      - "src/utilities/walkCycleKinematics.ts"
+    components:
+      - "src/components/character/ProStickFigureRig.tsx"
+    description: "Solve two-bone inverse kinematics analytically. Couple horizontal velocity with stride frequency to guarantee zero moonwalking."
+    outputs:
+      - "character_motion_rig"
+
+  - stage: 6
+    id: "spatial_continuity_action"
+    name: "Continuous Action & Threshold Crossing"
+    skill: "scene-continuity-storytelling"
+    utility: "src/utilities/sceneContinuity.ts"
+    description: "Ensure complete action cycles: approach -> grasp handle -> 3D door swing -> step through threshold -> interior presence."
+    outputs:
+      - "continuity_sequence"
+
+  - stage: 7
+    id: "pre_render_qa_gate"
+    name: "Automated Biomechanical & Quality Audit"
+    skill: "animation-quality-assurance"
+    runner: "node scripts/test-animation-quality.js"
+    audit_runner: "node scripts/audit-motion-quality.js"
+    validation_criteria:
+      - "IK foot reach <= maximum leg length"
+      - "Stride velocity coupled to ground speed"
+      - "Zero Unicode emojis"
+      - "60.00 FPS target"
+    outputs:
+      - "qa_audit_report"
+
+  - stage: 8
+    id: "deterministic_rendering"
+    name: "Deterministic Frame-by-Frame Rendering"
+    skill: "render-performance-engineer"
+    runner: "node scripts/render-video.js <CompositionName> <output_file.mp4>"
+    engine_flags:
+      - "--gl=angle"
+      - "-fps_mode vfr"
+    outputs:
+      - "output_mp4"
+
+  - stage: 9
+    id: "technical_integrity_verification"
+    name: "Post-Render FFprobe Validation"
+    skill: "motion-quality-auditor"
+    runner: "node scripts/validate-video.js <output_file.mp4>"
+    checks:
+      - "r_frame_rate == 60/1"
+      - "codec_name == h264"
+      - "duration_seconds >= expected_duration"
+    outputs:
+      - "ffprobe_metadata"
+
+  - stage: 10
+    id: "evidence_and_delivery"
+    name: "Preview Extraction & Customer Delivery"
+    runner: "node scripts/generate-previews.js <output_file.mp4>"
+    outputs:
+      - "preview_thumbnails"
+      - "delivery_summary"

@@ -1,0 +1,76 @@
+{
+  "file": "C:\\Users\\WillianIA\\Documents\\Animação estilosa claude\\assets\\beto_estilo_simples\\beto_com_sorriso.glb",
+  "bytes": 23079832,
+  "sha256": "5745d0d5fb60e9c44c264603d61222903d3e5676fe8f10ca6397fe3e6bd6f0f1",
+  "vertices": 85474,
+  "triangles": 97632,
+  "bounds": [
+    [
+      -0.45395520329475403,
+      -0.5003432035446167,
+      -0.1683937907218933
+    ],
+    [
+      0.45398104190826416,
+      0.4997262954711914,
+      0.15759781002998352
+    ]
+  ],
+  "finite_attributes": {
+    "POSITION": true,
+    "TEXCOORD_0": true,
+    "NORMAL": true
+  },
+  "skins": 0,
+  "animations": 0,
+  "joints_attributes": false,
+  "uv": true,
+  "normals": true,
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.95,
+        "baseColorTexture": {
+          "index": 0,
+          "texCoord": 0
+        }
+      },
+      "doubleSided": true
+    },
+    {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.9,
+        "baseColorTexture": {
+          "index": 1,
+          "texCoord": 0
+        }
+      },
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_unlit": {}
+      }
+    }
+  ],
+  "images": 2,
+  "meshes": [
+    {
+      "name": null,
+      "primitives": 1
+    },
+    {
+      "name": null,
+      "primitives": 1
+    }
+  ],
+  "node_names": [
+    "mesh_0",
+    "",
+    "Expressao_Sorriso_Textura_Separada",
+    "Beto_Estilo_Simples_Sorriso"
+  ],
+  "index_range_valid": true,
+  "pass": true
+}

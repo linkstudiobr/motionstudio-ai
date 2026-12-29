@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "units": "meters",
+  "title": "Praça e encontro",
+  "presetId": "praca",
+  "sky": "nublado",
+  "reference": "rafa",
+  "referencePosition": [
+    0.65,
+    0,
+    1.5
+  ],
+  "style": {
+    "mode": "comic",
+    "outline": true,
+    "widthCSSPixels": 3,
+    "halftone": 0.65,
+    "dotSpacingCSSPixels": 7,
+    "shadowThreshold": 0.16
+  },
+  "camera": [
+    10.999999999999998,
+    7.5,
+    12.999999999999998
+  ],
+  "target": [
+    0,
+    0.8,
+    0
+  ],
+  "objects": [
+    {
+      "id": "chao",
+      "params": {
+        "type": "grama",
+        "size": 24
+      },
+      "label": "Chão (terreno)",
+      "origin": "reaproveitado",
+      "pos": [
+        0,
+        -0.02,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "chao",
+      "params": {
+        "type": "concreto",
+        "size": 9
+      },
+      "label": "Chão (terreno)",
+      "origin": "reaproveitado",
+      "pos": [
+        0,
+        -0.005,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "banco",
+      "params": {},
+      "label": "Banco de praça",
+      "origin": "reaproveitado",
+      "pos": [
+        -2.7,
+        0,
+        -1.1
+      ],
+      "yaw": 0.35,
+      "scale": 1
+    },
+    {
+      "id": "banco",
+      "params": {},
+      "label": "Banco de praça",
+      "origin": "reaproveitado",
+      "pos": [
+        2.7,
+        0,
+        -1.1
+      ],
+      "yaw": -0.35,
+      "scale": 1
+    },
+    {
+      "id": "arvore_redonda",
+      "params": {
+        "height": 5,
+        "leaf": "#7c9c6c"
+      },
+      "label": "Árvore de copa redonda",
+      "origin": "reaproveitado",
+      "pos": [
+        -5,
+        0,
+        -3
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arvore_frutifera",
+      "params": {},
+      "label": "Árvore frutífera",
+      "origin": "reaproveitado",
+      "pos": [
+        5,
+        0,
+        -3
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arvore_pinheiro",
+      "params": {},
+      "label": "Pinheiro",
+      "origin": "reaproveitado",
+      "pos": [
+        -7,
+        0,
+        4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arbusto",
+      "params": {},
+      "label": "Arbusto",
+      "origin": "reaproveitado",
+      "pos": [
+        -4,
+        0,
+        2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arbusto",
+      "params": {},
+      "label": "Arbusto",
+      "origin": "reaproveitado",
+      "pos": [
+        4,
+        0,
+        2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "poste_luz",
+      "params": {},
+      "label": "Poste de luz",
+      "origin": "reaproveitado",
+      "pos": [
+        0,
+        0,
+        -3
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "lixeira",
+      "params": {},
+      "label": "Lixeira",
+      "origin": "reaproveitado",
+      "pos": [
+        3.9,
+        0,
+        -1.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "casa_colonial",
+      "params": {},
+      "label": "Casa colonial",
+      "origin": "reaproveitado",
+      "pos": [
+        0,
+        0,
+        -12
+      ],
+      "yaw": 0,
+      "scale": 1
+    }
+  ]
+}

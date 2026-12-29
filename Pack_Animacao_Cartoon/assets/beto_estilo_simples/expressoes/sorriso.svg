@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1200" viewBox="0 0 512 300">
+  <title>Beto — expressão sorridente, sem cabeça ou fundo</title>
+  <defs>
+    <radialGradient id="blush"><stop offset="0" stop-color="#d87143" stop-opacity=".63"/><stop offset=".75" stop-color="#df7949" stop-opacity=".45"/><stop offset="1" stop-color="#e18351" stop-opacity="0"/></radialGradient>
+    <clipPath id="leftEye"><path d="M88 94 Q94 75 143 77 Q194 74 207 95 L208 153 Q200 175 146 175 Q95 174 87 154Z"/></clipPath>
+    <clipPath id="rightEye"><path d="M304 94 Q313 76 365 77 Q414 76 425 96 L426 153 Q417 175 365 175 Q311 176 304 154Z"/></clipPath>
+  </defs>
+  <g id="bochechas"><ellipse cx="75" cy="207" rx="46" ry="32" fill="url(#blush)"/><ellipse cx="438" cy="207" rx="44" ry="32" fill="url(#blush)"/></g>
+  <g id="sobrancelhas" fill="#4c2c22">
+    <path d="M89 57 Q98 42 137 40 Q183 36 206 52 Q210 57 205 62 Q198 67 187 62 Q146 52 105 65 Q92 69 89 63Z"/>
+    <path d="M305 54 Q324 39 364 41 Q407 42 424 58 Q431 67 420 70 Q414 71 405 65 Q364 52 325 62 Q310 67 305 61Z"/>
+  </g>
+  <g id="olhos" stroke="#4b2b22" stroke-width="6.5" stroke-linejoin="round">
+    <path d="M88 94 Q94 75 143 77 Q194 74 207 95 L208 153 Q200 175 146 175 Q95 174 87 154Z" fill="#fff1d5"/>
+    <path d="M304 94 Q313 76 365 77 Q414 76 425 96 L426 153 Q417 175 365 175 Q311 176 304 154Z" fill="#fff1d5"/>
+  </g>
+  <g id="pupilas" clip-path="url(#leftEye)">
+    <ellipse cx="136" cy="128" rx="36" ry="50" fill="#4d2c1c"/>
+    <ellipse cx="134" cy="122" rx="27" ry="40" fill="#302019"/>
+    <path d="M112 156 Q135 173 159 155 Q145 180 123 172Z" fill="#886042" opacity=".58"/>
+    <ellipse cx="150" cy="105" rx="7" ry="9" fill="#fff7e3"/>
+    <circle cx="118" cy="144" r="3" fill="#f7dcb5" opacity=".62"/>
+  </g>
+  <g clip-path="url(#rightEye)">
+    <ellipse cx="354" cy="129" rx="36" ry="50" fill="#4d2c1c"/>
+    <ellipse cx="352" cy="123" rx="27" ry="40" fill="#302019"/>
+    <path d="M330 157 Q353 174 377 157 Q364 181 341 173Z" fill="#886042" opacity=".58"/>
+    <ellipse cx="369" cy="106" rx="7" ry="9" fill="#fff7e3"/>
+    <circle cx="336" cy="145" r="3" fill="#f7dcb5" opacity=".62"/>
+  </g>
+  <g id="palpebras" fill="none" stroke="#4b2b22" stroke-linecap="round">
+    <path d="M87 94 Q103 76 144 78 Q191 76 207 95" stroke-width="9"/>
+    <path d="M304 94 Q320 77 366 79 Q409 76 426 96" stroke-width="9"/>
+    <path d="M89 152 Q101 175 146 174 Q196 175 207 155" stroke-width="5"/>
+    <path d="M305 154 Q316 176 365 175 Q413 176 425 155" stroke-width="5"/>
+  </g>
+  <g id="sorriso" fill="none" stroke="#573025" stroke-linecap="round">
+    <path d="M200 233 Q211 251 251 252 Q292 254 310 231" stroke-width="8"/>
+    <path d="M195 234 Q199 228 205 228 M306 227 Q313 226 316 233" stroke-width="6"/>
+  </g>
+</svg>

@@ -1,0 +1,410 @@
+<template>
+<style>
+  #root {
+    position: absolute;
+    inset: 0;
+    background: #080c1a;
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  /* ===== STUDIO 3D ENVIRONMENT ===== */
+  #s2-bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 110% 85% at 50% 45%, #0e2766 0%, #060914 70%);
+  }
+
+  /* Studio Spotlight Beams */
+  .s2-beam {
+    position: absolute;
+    top: 0;
+    width: 4px;
+    height: 900px;
+    background: linear-gradient(180deg, rgba(66, 133, 244, 0.45) 0%, transparent 100%);
+    transform-origin: top center;
+    filter: blur(2px);
+  }
+
+  /* ===== 3D STAGE ===== */
+  #s2-stage {
+    position: absolute;
+    top: 240px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 680px;
+    height: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    perspective: 1400px;
+  }
+
+  /* Volumetric glow ring */
+  #s2-glow-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(26,115,232,0.35) 0%, transparent 70%);
+    filter: blur(30px);
+  }
+
+  /* 3D Contact floor shadow */
+  #s2-floor-shadow {
+    position: absolute;
+    bottom: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 420px;
+    height: 48px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(0,0,0,0.85) 0%, transparent 72%);
+    filter: blur(12px);
+  }
+
+  /* ===== 3D PLAQUE OBJECT (PHYSICAL ACRYLIC) ===== */
+  #s2-plaque-3d-box {
+    position: relative;
+    width: 420px;
+    height: 630px;
+    transform-style: preserve-3d;
+    transform-origin: 50% 60%;
+  }
+
+  /* Card Container for model flipping/transitions */
+  .s2-model-container {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+  }
+
+  /* Extruded acrylic layers (physical depth 16px) */
+  .acrylic-layer {
+    position: absolute;
+    inset: 0;
+    border-radius: 36px;
+    pointer-events: none;
+  }
+
+  .acrylic-back {
+    transform: translateZ(-8px);
+    background: #f0f4f8;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.8), 0 0 50px rgba(26,115,232,0.4);
+    border: 1px solid rgba(255,255,255,0.4);
+  }
+
+  .acrylic-edge-1 { transform: translateZ(-6px); background: rgba(220,230,245,0.8); border: 2px solid rgba(255,255,255,0.3); }
+  .acrylic-edge-2 { transform: translateZ(-4px); background: rgba(230,238,250,0.85); border: 2px solid rgba(255,255,255,0.4); }
+  .acrylic-edge-3 { transform: translateZ(-2px); background: rgba(240,245,255,0.9); border: 2px solid rgba(255,255,255,0.5); }
+  .acrylic-edge-4 { transform: translateZ(0px);  background: rgba(245,248,255,0.95); border: 2px solid rgba(255,255,255,0.6); }
+  .acrylic-edge-5 { transform: translateZ(2px);  background: rgba(250,252,255,0.98); border: 2px solid rgba(255,255,255,0.7); }
+  .acrylic-edge-6 { transform: translateZ(4px);  background: rgba(255,255,255,1.0);  border: 2px solid rgba(255,255,255,0.8); }
+
+  /* Printed Graphic Face */
+  .acrylic-print-face {
+    position: absolute;
+    inset: 0;
+    transform: translateZ(6px);
+    border-radius: 36px;
+    overflow: hidden;
+    background: #ffffff;
+  }
+
+  .acrylic-print-face img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Clear Front Acrylic Glass with Bevel and Specular Light */
+  .acrylic-glass-front {
+    position: absolute;
+    inset: 0;
+    transform: translateZ(10px);
+    border-radius: 36px;
+    border: 2px solid rgba(255,255,255,0.8);
+    box-shadow:
+      inset 0 2px 4px rgba(255,255,255,0.9),
+      inset 0 -2px 4px rgba(0,0,0,0.15),
+      0 0 20px rgba(255,255,255,0.3);
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  /* Specular Glare traversing the surface */
+  .acrylic-glare {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(130deg, 
+      rgba(255,255,255,0.5) 0%, 
+      rgba(255,255,255,0.15) 25%, 
+      transparent 55%
+    );
+  }
+
+  /* Acrylic Desk Stand (L-bracket support at bottom) */
+  .acrylic-base-stand {
+    position: absolute;
+    bottom: -18px;
+    left: 50%;
+    transform: translateX(-50%) translateZ(0px) rotateX(80deg);
+    width: 280px;
+    height: 100px;
+    border-radius: 16px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.65) 0%, rgba(200,225,255,0.2) 100%);
+    border: 2px solid rgba(255,255,255,0.7);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    backdrop-filter: blur(4px);
+    pointer-events: none;
+  }
+
+  /* ===== HEADLINE ===== */
+  #s2-headline {
+    position: absolute;
+    top: 130px;
+    left: 60px;
+    right: 60px;
+    text-align: center;
+  }
+  #s2-headline h2 {
+    font-size: 50px;
+    font-weight: 900;
+    color: #ffffff;
+    text-transform: uppercase;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+  }
+  #s2-headline h2 span { color: #4285f4; }
+
+  /* Color variants strip at bottom */
+  #s2-variants {
+    position: absolute;
+    bottom: 140px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .s2-variant-dot {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: white;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+  }
+
+  #s2-cta-label {
+    position: absolute;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255,255,255,0.85);
+    font-size: 28px;
+    font-weight: 700;
+    white-space: nowrap;
+    text-align: center;
+    letter-spacing: 0.5px;
+  }
+</style>
+
+<div id="root" data-composition-id="scene02" data-width="1080" data-height="1920">
+
+  <!-- Background -->
+  <div id="s2-bg"></div>
+
+  <!-- Light beams -->
+  <div class="s2-beam" id="s2-beam1" style="left:30%;transform:rotate(-8deg);" data-layout-ignore></div>
+  <div class="s2-beam" id="s2-beam2" style="left:50%;transform:rotate(0deg);" data-layout-ignore></div>
+  <div class="s2-beam" id="s2-beam3" style="left:70%;transform:rotate(8deg);" data-layout-ignore></div>
+
+  <!-- HEADLINE -->
+  <div id="s2-headline" class="clip" data-start="0.3" data-duration="5.7">
+    <div id="s2-headline-inner">
+      <h2>CONHEÇA A<br/><span>PLAQUINHA</span><br/>DE AVALIAÇÃO GOOGLE</h2>
+    </div>
+  </div>
+
+  <!-- 3D PRODUCT STAGE -->
+  <div id="s2-stage">
+    <div id="s2-glow-ring" data-layout-ignore></div>
+    <div id="s2-floor-shadow" data-layout-ignore></div>
+
+    <!-- PHYSICAL 3D PLAQUE OBJECT -->
+    <div id="s2-plaque-3d-box" data-layout-ignore>
+      <!-- Base Stand -->
+      <div class="acrylic-base-stand"></div>
+
+      <!-- BLUE 3D MODEL -->
+      <div id="s2-model-blue" class="s2-model-container">
+        <div class="acrylic-layer acrylic-back"></div>
+        <div class="acrylic-layer acrylic-edge-1"></div>
+        <div class="acrylic-layer acrylic-edge-2"></div>
+        <div class="acrylic-layer acrylic-edge-3"></div>
+        <div class="acrylic-layer acrylic-edge-4"></div>
+        <div class="acrylic-layer acrylic-edge-5"></div>
+        <div class="acrylic-layer acrylic-edge-6"></div>
+        <div class="acrylic-print-face">
+          <img src="assets/images/placa_azul_clean.png" alt="Plaquinha Google Azul 3D" />
+        </div>
+        <div class="acrylic-glass-front">
+          <div class="acrylic-glare"></div>
+        </div>
+      </div>
+
+      <!-- BLACK 3D MODEL -->
+      <div id="s2-model-black" class="s2-model-container" style="opacity:0;">
+        <div class="acrylic-layer acrylic-back"></div>
+        <div class="acrylic-layer acrylic-edge-1"></div>
+        <div class="acrylic-layer acrylic-edge-2"></div>
+        <div class="acrylic-layer acrylic-edge-3"></div>
+        <div class="acrylic-layer acrylic-edge-4"></div>
+        <div class="acrylic-layer acrylic-edge-5"></div>
+        <div class="acrylic-layer acrylic-edge-6"></div>
+        <div class="acrylic-print-face">
+          <img src="assets/images/placa_preta_clean.png" alt="Plaquinha Google Preta 3D" />
+        </div>
+        <div class="acrylic-glass-front">
+          <div class="acrylic-glare"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Variant color indicators -->
+  <div id="s2-variants" class="clip" data-start="2.5" data-duration="3.5">
+    <div id="s2-vars-inner" style="display:flex;gap:16px;align-items:center;">
+      <div class="s2-variant-dot" style="background:#0e4eb5;border-color:#4285f4;box-shadow:0 0 16px rgba(66,133,244,0.6);">AZUL</div>
+      <div style="color:rgba(255,255,255,0.4);font-size:28px;">•</div>
+      <div class="s2-variant-dot" style="background:#111827;border-color:#4b5563;box-shadow:0 0 16px rgba(255,255,255,0.2);">PRETO</div>
+      <div style="color:rgba(255,255,255,0.85);font-size:28px;margin-left:8px;font-weight:700;">2 modelos disponíveis</div>
+    </div>
+  </div>
+
+  <div id="s2-cta-label" class="clip" data-start="3.5" data-duration="2.5">
+    <div id="s2-cta-inner">NFC + QR Code integrados</div>
+  </div>
+
+</div>
+
+<script>
+  const tl = gsap.timeline({ paused: true });
+
+  // Background
+  tl.fromTo("#s2-bg",
+    { opacity: 0 },
+    { opacity: 1, duration: 0.5, ease: "power2.out" },
+    0
+  );
+
+  // Light beams sweep in
+  tl.fromTo("#s2-beam1",
+    { opacity: 0, scaleY: 0, transformOrigin: "top" },
+    { opacity: 0.6, scaleY: 1, duration: 1.2, ease: "power3.out" },
+    0.1
+  );
+  tl.fromTo("#s2-beam2",
+    { opacity: 0, scaleY: 0, transformOrigin: "top" },
+    { opacity: 0.9, scaleY: 1, duration: 1.0, ease: "power3.out" },
+    0.2
+  );
+  tl.fromTo("#s2-beam3",
+    { opacity: 0, scaleY: 0, transformOrigin: "top" },
+    { opacity: 0.6, scaleY: 1, duration: 1.2, ease: "power3.out" },
+    0.15
+  );
+
+  // Glow ring expands
+  tl.fromTo("#s2-glow-ring",
+    { scale: 0, opacity: 0 },
+    { scale: 1, opacity: 1, duration: 1.0, ease: "power2.out" },
+    0.2
+  );
+
+  // 3D Plaque: Orbit entrance in 3D perspective
+  tl.fromTo("#s2-plaque-3d-box",
+    { scale: 0.35, rotationY: -45, rotationX: 15, opacity: 0 },
+    { scale: 1, rotationY: -8, rotationX: 5, opacity: 1, duration: 0.9, ease: "power3.out" },
+    0.3
+  );
+
+  // Floor shadow follows with realistic scaling
+  tl.fromTo("#s2-floor-shadow",
+    { scale: 0.3, opacity: 0 },
+    { scale: 1, opacity: 0.85, duration: 0.9, ease: "power3.out" },
+    0.3
+  );
+
+  // Gentle 3D floating and orbital rotation (cinematic showcase)
+  tl.to("#s2-plaque-3d-box",
+    { y: -16, rotationY: 14, rotationX: -3, duration: 1.8, ease: "sine.inOut", overwrite: "auto" },
+    1.2
+  );
+  tl.to("#s2-plaque-3d-box",
+    { y: 0, rotationY: -10, rotationX: 4, duration: 1.8, ease: "sine.inOut" },
+    3.0
+  );
+
+  // Crossfade into Black model showing the second color variant
+  tl.to("#s2-model-black",
+    { opacity: 1, duration: 0.5, ease: "power2.inOut" },
+    3.1
+  );
+
+  // Glow pulse sync with 3D turn
+  tl.to("#s2-glow-ring",
+    { scale: 1.15, opacity: 0.9, duration: 1.5, ease: "sine.inOut", overwrite: "auto" },
+    1.1
+  );
+  tl.to("#s2-glow-ring",
+    { scale: 1.0, opacity: 0.8, duration: 1.5, ease: "sine.inOut" },
+    2.6
+  );
+
+  // Headline blurs in
+  tl.fromTo("#s2-headline-inner",
+    { opacity: 0, filter: "blur(12px)", y: -30 },
+    { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.5, ease: "power4.out" },
+    0.3
+  );
+
+  // Variants appear
+  tl.fromTo("#s2-vars-inner",
+    { opacity: 0, y: 20 },
+    { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.5)" },
+    2.5
+  );
+
+  // CTA label
+  tl.fromTo("#s2-cta-inner",
+    { opacity: 0, filter: "blur(4px)" },
+    { opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "power2.out" },
+    3.5
+  );
+
+  // Exit: zoom forward through plaque
+  tl.to("#s2-plaque-3d-box",
+    { scale: 2.5, opacity: 0, duration: 0.4, ease: "power3.in" },
+    5.6
+  );
+  tl.to("#root",
+    { opacity: 0, duration: 0.3, ease: "power2.in" },
+    5.7
+  );
+
+  window.__timelines["scene02"] = tl;
+</script>
+</template>

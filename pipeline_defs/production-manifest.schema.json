@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motionstudio.ai/schemas/production-manifest.schema.json",
+  "title": "MotionStudio AI Production Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "brief",
+    "art_direction",
+    "assets",
+    "entities",
+    "shots",
+    "runtime",
+    "output_target",
+    "quality_gates"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "project_id": { "type": "string" },
+    "project_name": { "type": "string" },
+    "brief": {
+      "type": "object",
+      "required": ["objective", "target_audience", "platform", "language", "duration_seconds", "aspect_ratio", "target_fps"],
+      "properties": {
+        "objective": { "type": "string" },
+        "target_audience": { "type": "string" },
+        "platform": { "type": "string" },
+        "language": { "type": "string" },
+        "duration_seconds": { "type": "number" },
+        "aspect_ratio": { "type": "string" },
+        "target_fps": { "type": "number" },
+        "requires_voiceover": { "type": "boolean" },
+        "requires_music": { "type": "boolean" },
+        "requires_sfx": { "type": "boolean" },
+        "call_to_action": { "type": "string" },
+        "creative_restrictions": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "art_direction": {
+      "type": "object",
+      "required": ["palette", "typography", "lighting_mood", "camera_language"],
+      "properties": {
+        "palette": {
+          "type": "object",
+          "properties": {
+            "primary": { "type": "string" },
+            "accent_gold": { "type": "string" },
+            "background": { "type": "string" },
+            "text": { "type": "string" }
+          }
+        },
+        "typography": {
+          "type": "object",
+          "properties": {
+            "title_font": { "type": "string" },
+            "min_font_size_px": { "type": "number" },
+            "kinetic_style": { "type": "string" }
+          }
+        },
+        "lighting_mood": { "type": "string" },
+        "depth_layers": { "type": "number" },
+        "camera_language": { "type": "string" }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "path", "role", "allow_modification"],
+        "properties": {
+          "id": { "type": "string" },
+          "path": { "type": "string" },
+          "role": { "type": "string" },
+          "sha256": { "type": "string" },
+          "allow_modification": { "type": "boolean" }
+        }
+      }
+    },
+    "entities": {
+      "type": "object",
+      "properties": {
+        "characters": { "type": "array" },
+        "furniture": { "type": "array" },
+        "environments": { "type": "array" }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["shot_id", "in_seconds", "out_seconds", "in_frame", "out_frame", "action_description", "camera"],
+        "properties": {
+          "shot_id": { "type": "string" },
+          "name": { "type": "string" },
+          "in_seconds": { "type": "number" },
+          "out_seconds": { "type": "number" },
+          "in_frame": { "type": "number" },
+          "out_frame": { "type": "number" },
+          "action_description": { "type": "string" },
+          "camera": { "type": "string" },
+          "characters_present": { "type": "array", "items": { "type": "string" } },
+          "voiceover_text": { "type": "string" },
+          "sfx_cues": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": ["engine", "justification"],
+      "properties": {
+        "engine": { "type": "string", "enum": ["remotion", "hyperframes", "hybrid"] },
+        "justification": { "type": "string" },
+        "composition_name": { "type": "string" }
+      }
+    },
+    "output_target": {
+      "type": "object",
+      "required": ["width", "height", "fps", "codec"],
+      "properties": {
+        "width": { "type": "number" },
+        "height": { "type": "number" },
+        "fps": { "type": "number" },
+        "codec": { "type": "string" },
+        "output_path": { "type": "string" }
+      }
+    },
+    "quality_gates": {
+      "type": "object",
+      "properties": {
+        "gate_a_art_direction": { "type": "string" },
+        "gate_b_storyboard": { "type": "string" },
+        "gate_c_reference_stills": { "type": "string" },
+        "gate_d_rough_cut": { "type": "string" },
+        "gate_e_pre_render_score": { "type": "number" },
+        "gate_f_human_approval": { "type": "string" }
+      }
+    }
+  }
+}
+

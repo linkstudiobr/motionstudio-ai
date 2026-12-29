@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html
+  lang="pt-BR"
+  data-composition-variables='[
+    {"id":"theme_bg","type":"color","label":"Fundo Claro","default":"#f8fafc"},
+    {"id":"brand_navy","type":"color","label":"Azul Títulos","default":"#0f172a"},
+    {"id":"brand_green","type":"color","label":"Verde Solução","default":"#059669"},
+    {"id":"brand_purple","type":"color","label":"Roxo Acessibilidade","default":"#7c3aed"},
+    {"id":"brand_orange","type":"color","label":"Laranja Resultados","default":"#ea580c"}
+  ]'
+>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080" />
+  <title>Mentor IA — Caso 3 Microsoft Learn</title>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #f8fafc;
+    }
+  </style>
+</head>
+<body>
+  <div
+    id="root"
+    data-composition-id="main"
+    data-start="0"
+    data-duration="220"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- SCENE 01: Abertura (0:00–0:19 / 19s) - Audio Matilda: 17.55s -->
+    <div
+      id="scene01"
+      data-composition-id="scene01"
+      data-composition-src="compositions/scene01.html"
+      data-start="0"
+      data-duration="19"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+    <audio
+      id="audio01"
+      data-composition-id="audio01"
+      data-start="0.5"
+      data-duration="17.55"
+      data-track-index="2"
+      data-track-kind="audio"
+      src="assets/audio/cena01.mp3"
+      preload="auto"
+    ></audio>
+
+    <!-- SCENE 02: O Problema (0:19–0:46 / 27s) - Audio Matilda: 25.36s -->
+    <div
+      id="scene02"
+      data-composition-id="scene02"
+      data-composition-src="compositions/scene02.html"
+      data-start="19"
+      data-duration="27"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+    <audio
+      id="audio02"
+      data-composition-id="audio02"
+      data-start="19.5"
+      data-duration="25.36"
+      data-track-index="2"
+      data-track-kind="audio"
+      src="assets/audio/cena02.mp3"
+      preload="auto"
+    ></audio>
+
+    <!-- SCENE 03: Quem é Afetado (0:46–1:07 / 21s) - Audio Matilda: 20.02s -->
+    <div
+      id="scene03"
+      data-composition-id="scene03"
+      data-composition-src="compositions/scene03.html"
+      data-start="46"
+      data-duration="21"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+    <audio
+      id="audio03"
+      data-composition-id="audio03"
+      data-start="46.5"
+      data-duration="20.02"
+      data-track-index="2"
+      data-track-kind="audio"
+      src="assets/audio/cena03.mp3"
+      preload="auto"
+    ></audio>
+
+    <!-- SCENE 04: A Solução Proposta (1:07–1:37 / 30s) - Audio Matilda: 28.79s -->
+    <div
+      id="scene04"
+      data-composition-id="scene04"
+      data-composition-src="compositions/scene04.html"
+      data-start="67"
+      data-duration="30"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+    <audio
+      id="audio04"
+      data-composition-id="audio04"
+      data-start="67.5"
+      data-duration="28.79"
+      data-track-index="2"
+      data-track-kind="audio"
+      src="assets/audio/cena04.mp3"
+      preload="auto"
+    ></audio>
+
+    <!-- SCENE 05: Como Funciona (1:37–2:09 / 32s) - Audio Matilda: 30.51s -->
+    <div
+      id="scene05"
+      data-composition-id="scene05"
+      data-composition-src="compositions/scene05.html"
+      data-start="97"
+      data-duration="32"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+    <audio
+      id="audio05"
+      data-composition-id="audio05"
+      data-start="97.5"
+      data-duration="30.51"
+      data-track-index="2"
+      data-track-kind="audio"
+      src="assets/audio/cena05.mp3"
+      preload="auto"
+    ></audio>
+
+    <!-- SCENE 06: Inclusão e Ética (2:09–2:43 / 34s) - Audio Matilda: 32.46s -->
+    <div
+      id="scene06"
+      data-composition-id="scene06"
+      data-composition-src="compositions/scene06.html"
+      data-start="129"
+      data-duration="34"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+    <audio
+      id="audio06"
+      data-composition-id="audio06"
+      data-start="129.5"
+      data-duration="32.46"
+      data-track-index="2"
+      data-track-kind="audio"
+      src="assets/audio/cena06.mp3"
+      preload="auto"
+    ></audio>
+
+    <!-- SCENE 07: Resultados e ODS (2:43–3:08 / 25s) - Audio Matilda: 23.13s -->
+    <div
+      id="scene07"
+      data-composition-id="scene07"
+      data-composition-src="compositions/scene07.html"
+      data-start="163"
+      data-duration="25"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+    <audio
+      id="audio07"
+      data-composition-id="audio07"
+      data-start="163.5"
+      data-duration="23.13"
+      data-track-index="2"
+      data-track-kind="audio"
+      src="assets/audio/cena07.mp3"
+      preload="auto"
+    ></audio>
+
+    <!-- SCENE 08: Conclusão (3:08–3:40 / 32s) - Audio Matilda: 32.60s -->
+    <div
+      id="scene08"
+      data-composition-id="scene08"
+      data-composition-src="compositions/scene08.html"
+      data-start="188"
+      data-duration="32"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+    <audio
+      id="audio08"
+      data-composition-id="audio08"
+      data-start="188.5"
+      data-duration="31.5"
+      data-track-index="2"
+      data-track-kind="audio"
+      src="assets/audio/cena08.mp3"
+      preload="auto"
+    ></audio>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tlMain = gsap.timeline();
+    // Transições sutis de dissolução entre cenas na timeline mestre
+    tlMain.to("#scene01", { opacity: 0, duration: 0.5 }, 18.5);
+    tlMain.fromTo("#scene02", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 19.0);
+    tlMain.to("#scene02", { opacity: 0, duration: 0.5 }, 45.5);
+    tlMain.fromTo("#scene03", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 46.0);
+    tlMain.to("#scene03", { opacity: 0, duration: 0.5 }, 66.5);
+    tlMain.fromTo("#scene04", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 67.0);
+    tlMain.to("#scene04", { opacity: 0, duration: 0.5 }, 96.5);
+    tlMain.fromTo("#scene05", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 97.0);
+    tlMain.to("#scene05", { opacity: 0, duration: 0.5 }, 128.5);
+    tlMain.fromTo("#scene06", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 129.0);
+    tlMain.to("#scene06", { opacity: 0, duration: 0.5 }, 162.5);
+    tlMain.fromTo("#scene07", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 163.0);
+    tlMain.to("#scene07", { opacity: 0, duration: 0.5 }, 187.5);
+    tlMain.fromTo("#scene08", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 188.0);
+
+    window.__timelines["main"] = tlMain;
+  </script>
+</body>
+</html>

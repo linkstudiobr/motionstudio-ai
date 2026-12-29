@@ -1,0 +1,14 @@
+{
+  "version": "simple",
+  "path": "assets/beto_estilo_simples/beto_base_sem_rosto.glb",
+  "static": true,
+  "meshes": [
+    {
+      "vertices": 85474,
+      "triangles": 97632,
+      "uv": true,
+      "material": "MeshStandardMaterial",
+      "map": true
+    }
+  ]
+}

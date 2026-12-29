@@ -1,0 +1,150 @@
+{
+  "inputs": {
+    "assets/Modelos refeitos no Pixal/Rafa.glb": "c5cd07619cb576df044e69af3c71d3ff7c9a8098b8cd3324952574f7ba23e8ea",
+    "assets/Modelos refeitos no Pixal/Lua.glb": "e3a2c849a0a997f0e3a296c038a434c49f210291f7216f7919876a67d1a0dfb3",
+    "assets/Modelos refeitos no Pixal/Beto.glb": "8f45f4c649c86a136e99f39a85471f0fd4a1e767d99e89c5353bc579f75e876d",
+    "assets/Modelos refeitos no Pixal/Cida.glb": "12bcba43e59d6c2b107015208020cf32ff7855bb91036418765f6b28cf5244c3",
+    "assets/Modelos refeitos no Pixal/Kai.glb": "314f6e93cb77271e9c47041d54ee06c258e9d5d7ad16feafb92495da00de566c"
+  },
+  "sources": [
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\buildings.js",
+      "copied": "assets/cenarios/importados/scenery/buildings.js",
+      "sha256": "533d012c23003f2e8b7a201a27e1f3a7ac389956511a13f3af69be17feebc0a8",
+      "copiedSHA256": "533d012c23003f2e8b7a201a27e1f3a7ac389956511a13f3af69be17feebc0a8"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\construction.js",
+      "copied": "assets/cenarios/importados/scenery/construction.js",
+      "sha256": "74e54441eec744ddb06ef77fa205177e6459328824bf2c746f1dd7e8cd2e8fd3",
+      "copiedSHA256": "74e54441eec744ddb06ef77fa205177e6459328824bf2c746f1dd7e8cd2e8fd3"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\generico.js",
+      "copied": "assets/cenarios/importados/scenery/generico.js",
+      "sha256": "040b30485c2fe8ccea47e2b1ec53ff3cffe6dcdf481dd1bd59c0756dfeeed203",
+      "copiedSHA256": "040b30485c2fe8ccea47e2b1ec53ff3cffe6dcdf481dd1bd59c0756dfeeed203"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\houses.js",
+      "copied": "assets/cenarios/importados/scenery/houses.js",
+      "sha256": "c3c88194207f13f1e94a393a956b9c4d6c5a29f0c4b6d898a241e7aeaa3fcfae",
+      "copiedSHA256": "c3c88194207f13f1e94a393a956b9c4d6c5a29f0c4b6d898a241e7aeaa3fcfae"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\index.js",
+      "copied": "assets/cenarios/importados/scenery/index.js",
+      "sha256": "6418596bbb0be14e8b9ab7976fb7f41b42bfe5e955fb2c6417d8acef01bc3b4b",
+      "copiedSHA256": "6418596bbb0be14e8b9ab7976fb7f41b42bfe5e955fb2c6417d8acef01bc3b4b"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\kit.js",
+      "copied": "assets/cenarios/importados/scenery/kit.js",
+      "sha256": "a13e42f8b02df15a7fc3eca7154f6e08f635437602e440a2a239fe99246f6129",
+      "copiedSHA256": "a13e42f8b02df15a7fc3eca7154f6e08f635437602e440a2a239fe99246f6129"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\props.js",
+      "copied": "assets/cenarios/importados/scenery/props.js",
+      "sha256": "b7b1acc14813599afb8f7248195d536aafb9f5d09fd0ba8697b03a15345e4305",
+      "copiedSHA256": "b7b1acc14813599afb8f7248195d536aafb9f5d09fd0ba8697b03a15345e4305"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\roads.js",
+      "copied": "assets/cenarios/importados/scenery/roads.js",
+      "sha256": "4a5ba13b03de666e56ee71ad36db642418c32c01d4b1f9ee95fde4d64559379a",
+      "copiedSHA256": "4a5ba13b03de666e56ee71ad36db642418c32c01d4b1f9ee95fde4d64559379a"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\trees.js",
+      "copied": "assets/cenarios/importados/scenery/trees.js",
+      "sha256": "be8406e00eabce8edbd4c977738a258513dc1ada6a650aa42eec7e57cc9e7474",
+      "copiedSHA256": "be8406e00eabce8edbd4c977738a258513dc1ada6a650aa42eec7e57cc9e7474"
+    },
+    {
+      "original": "C:\\Users\\WillianIA\\Documents\\video estilo 3d simples de explicacao\\assets\\scenery\\vehicles.js",
+      "copied": "assets/cenarios/importados/scenery/vehicles.js",
+      "sha256": "7be5cfc25882456614dc79f28a0e6eb7d30ab2087399afe3227ac824c1d0d6d9",
+      "copiedSHA256": "7be5cfc25882456614dc79f28a0e6eb7d30ab2087399afe3227ac824c1d0d6d9"
+    },
+    {
+      "original": "C:/Users/WillianIA/Documents/video estilo 3d simples de explicacao/assets/characters/helpers.js",
+      "copied": "assets/cenarios/importados/characters/helpers.js",
+      "sha256": "9086b3448cad5f6ac064a588de02045e7153a934045a74f9a1ad55e19eca8020",
+      "copiedSHA256": "9086b3448cad5f6ac064a588de02045e7153a934045a74f9a1ad55e19eca8020"
+    }
+  ],
+  "selection": {
+    "included": [
+      "casa_simples",
+      "casa_colonial",
+      "sobrado",
+      "casa_moderna",
+      "predio_apartamentos",
+      "arranha_ceu",
+      "loja",
+      "galpao",
+      "ponte_viga",
+      "arvore_redonda",
+      "arvore_frutifera",
+      "arvore_pinheiro",
+      "palmeira",
+      "arbusto",
+      "rua_reta",
+      "cruzamento",
+      "chao",
+      "campo_futebol",
+      "carro_sedan",
+      "carro_hatch",
+      "onibus",
+      "cone",
+      "barreira",
+      "escada",
+      "poste_luz",
+      "semaforo",
+      "placa_pare",
+      "banco",
+      "cerca",
+      "muro",
+      "hidrante",
+      "lixeira",
+      "caixa_madeira",
+      "bueiro"
+    ],
+    "new": [
+      "sofa",
+      "poltrona",
+      "mesa_centro",
+      "mesa_jantar",
+      "cadeira",
+      "tapete",
+      "estante",
+      "luminaria_piso",
+      "vaso_planta",
+      "quadro_parede",
+      "janela",
+      "porta",
+      "cama",
+      "criado_mudo",
+      "armario",
+      "escrivaninha",
+      "carteira_escolar",
+      "cadeira_escolar",
+      "quadro_escolar",
+      "relogio",
+      "livros",
+      "mochila",
+      "tv_console",
+      "cerca_escola",
+      "ponto_onibus",
+      "escola",
+      "modulo_sala"
+    ],
+    "excluded": "Construções em etapas, formas técnicas, máquinas de processamento e veículos especializados em obra. Os módulos compartilhados permanecem copiados como dependências; só os IDs incluídos são expostos no catálogo."
+  },
+  "frozenStudio": {
+    "path": "versoes/v3_pixal_original/index.html",
+    "sourceCode": "versoes/v3_pixal_original/src/",
+    "note": "Cópia do estúdio aprovado, com caminhos do importmap ajustados para sua nova pasta."
+  }
+}

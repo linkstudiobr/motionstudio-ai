@@ -1,0 +1,21 @@
+{
+  "version": "conjunto",
+  "path": "assets/beto_estilo_simples/beto_com_sorriso.glb",
+  "static": true,
+  "meshes": [
+    {
+      "vertices": 85474,
+      "triangles": 97632,
+      "uv": true,
+      "material": "MeshStandardMaterial",
+      "map": true
+    },
+    {
+      "vertices": 3126,
+      "triangles": 1042,
+      "uv": true,
+      "material": "MeshBasicMaterial",
+      "map": true
+    }
+  ]
+}

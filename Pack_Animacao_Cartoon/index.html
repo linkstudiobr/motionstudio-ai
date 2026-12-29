@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio de Personagens</title>
+<link rel="stylesheet" href="src/preview/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <aside id="left">
+    <h1>Estúdio<span>de personagens</span></h1>
+    <div class="sec" style="margin-top:0;border-top:0;padding-top:0">
+      <h2>Versão</h2>
+      <div class="row wrap" id="versions">
+        <button data-ver="v1" class="on" title="Modelado 100% em código, sem IA 3D">V1 procedural</button>
+        <button data-ver="v2" title="Trellis 2 revisado: cores limpas, mãos articuladas e rig calibrado">V2 revisada</button>
+        <button data-ver="compare" title="V1 e V2 lado a lado">V1 × V2</button>
+      </div>
+    </div>
+    <div id="chars"></div>
+    <div class="sec">
+      <h2>Visualização</h2>
+      <div class="row" id="views">
+        <button data-view="single" class="on">Individual</button>
+        <button data-view="lineup">Elenco</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="optOutline" checked> Contorno</label>
+      <label class="chk"><input type="checkbox" id="optSkel"> Mostrar ossos</label>
+      <label class="chk"><input type="checkbox" id="optWire"> Wireframe</label>
+      <label class="chk"><input type="checkbox" id="optTurn"> Girar (turntable)</label>
+      <label class="chk"><input type="checkbox" id="optGrain" checked> Grão de papel</label>
+      <label class="rng">Espessura do traço <input type="range" id="optLine" min="0" max="0.016" step="0.0005" value="0.0065"></label>
+    </div>
+    <div class="sec">
+      <h2>Luz da cena</h2>
+      <div class="row wrap" id="moods"></div>
+    </div>
+    <div class="sec">
+      <h2>Cenário</h2>
+      <div class="row wrap" id="bgs"></div>
+    </div>
+  </aside>
+  <main id="stage">
+    <div id="grain"></div>
+    <div id="hud"><b id="hudName"></b><span id="hudClip"></span></div>
+  </main>
+  <aside id="right">
+    <div class="sec">
+      <h2>Animações <small>(rig universal)</small></h2>
+      <div id="clips" class="grid2"></div>
+    </div>
+    <div class="sec">
+      <h2>Olhos</h2>
+      <div id="eyes" class="grid4"></div>
+    </div>
+    <div class="sec">
+      <h2>Boca</h2>
+      <div id="mouths" class="grid4"></div>
+      <label class="chk"><input type="checkbox" id="optTalk"> Falando (lip flap)</label>
+    </div>
+    <div class="sec">
+      <h2>Exportar</h2>
+      <div class="row wrap">
+        <button id="btnGLB">GLB do personagem</button>
+        <button id="btnAllGLB">GLB de todos</button>
+        <button id="btnShot">Print → processo</button>
+      </div>
+      <p id="status"></p>
+      <p><a href="revisao.html?fase=depois" style="color:#e7b77b">Comparações e validação da revisão</a></p>
+    </div>
+  </aside>
+</div>
+<script type="module" src="src/preview/main.js"></script>
+</body>
+</html>

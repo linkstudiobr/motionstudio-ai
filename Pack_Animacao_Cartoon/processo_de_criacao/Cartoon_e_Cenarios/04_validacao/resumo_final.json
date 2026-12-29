@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-06T18:11:23.646Z",
+  "preservation": true,
+  "syntaxFiles": 11,
+  "missing": [],
+  "http": [
+    {
+      "route": "/v3.html",
+      "status": 200
+    },
+    {
+      "route": "/cenarios.html",
+      "status": 200
+    },
+    {
+      "route": "/versoes/v3_pixal_original/",
+      "status": 200
+    },
+    {
+      "route": "/index.html",
+      "status": 200
+    },
+    {
+      "route": "/versoes/v2_trellis_original/index.html",
+      "status": 200
+    },
+    {
+      "route": "/versoes/v1_procedural/index.html",
+      "status": 200
+    }
+  ],
+  "scenery": {
+    "assets": 61,
+    "imported": 34,
+    "new": 27,
+    "presets": 6,
+    "skyBackdrops": 3,
+    "pass": true
+  },
+  "cartoon": {
+    "characters": 5,
+    "actions": 90,
+    "pass": true
+  },
+  "pass": true
+}

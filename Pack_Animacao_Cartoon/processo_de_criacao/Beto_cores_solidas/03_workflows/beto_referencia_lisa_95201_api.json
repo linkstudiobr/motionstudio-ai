@@ -1,0 +1,99 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "qwen image\\qwen_image_2.1_turbo_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen image\\qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "beto_regeneracao/beto_base_sem_rosto_94102.png"
+    }
+  },
+  "5": {
+    "class_type": "TextEncodeQwenImage21",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "prompt": "Use the EXACT same character, pose, framing and proportions as <image1>. Prepare a flat base-color reference for 3D reconstruction, as if viewing an unlit material ID pass. One single full-body adult cartoon office man Beto, black side-parted hair, a large round peach head, blue sleeveless sweater vest over a warm ivory-white collared shirt, dark navy tie, medium gray trousers, black shoes and brown leather crossbody messenger bag. Small compact rounded hands with no fingers. Keep the arms stretched sideways and the legs and feet clearly separate. Keep the same collar, bag, strap, hair silhouette and body design.\nReplace ALL painterly textures and lighting with perfectly smooth SOLID flat colors. Each garment and material is filled with ONE completely uniform color, identical at every point across its surface. Hair solid dark warm brown-black. Skin solid warm peach. Vest solid medium blue. Shirt solid warm ivory. Tie solid navy. Trousers solid medium gray. Shoes solid charcoal black. Bag and strap solid medium brown. Absolutely NO shading, NO shadows, NO ambient occlusion, NO gradients, NO reflections, NO highlights, NO specular light, NO texture grain, NO knit stitches, NO fine fabric, NO mottling, NO outlines and NO painted fold lines. The silhouette and material boundaries alone define the form. No black lines or border strokes. Treat this as an albedo-only render, not a shaded beauty render.\nThe face is entirely blank smooth peach: NO eyes, NO eyebrows, NO mouth, NO cheek blush and NO darker colored nose circle or patch. Keep the ears. A small round button nose, if modeled, has exactly the same flat peach color as the face and no painted shadow or outline. The final nose will be actual 3D geometry. Do not put any facial expression in this image. No text, no panels, no props, no pedestal, no floor shadow. Exact front orthographic view on a pure white background, character completely visible including both hands and shoes. Preserve the identity and silhouette of image1.",
+      "negative_prompt": "",
+      "resolution": 1024,
+      "images.image_1": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "5",
+        1
+      ],
+      "latent_image": [
+        "5",
+        2
+      ],
+      "seed": 95201,
+      "steps": 12,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "7": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "7",
+        0
+      ],
+      "filename_prefix": "Beto_cores_solidas/albedo_95201"
+    }
+  }
+}

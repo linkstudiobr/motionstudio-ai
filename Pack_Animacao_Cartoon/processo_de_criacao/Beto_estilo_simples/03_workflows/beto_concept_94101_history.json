@@ -1,0 +1,175 @@
+{
+  "prompt": [
+    69,
+    "ab23a654-7c39-4448-a021-6e6674929be7",
+    {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "qwen image\\qwen_image_2.1_turbo_int8_convrot.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "2": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen image\\qwen3vl_8b_int8_convrot.safetensors",
+          "type": "qwen_image",
+          "device": "default"
+        }
+      },
+      "3": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+        }
+      },
+      "4": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "beto_regeneracao/beto_tpose_a.png"
+        }
+      },
+      "5": {
+        "class_type": "TextEncodeQwenImage21",
+        "inputs": {
+          "clip": [
+            "2",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ],
+          "prompt": "Redesign ONLY the office man Beto from <image1> in the appealing simplified stylized 3D character art style of <image2>. Image1 is the character identity and outfit reference; image2 is ONLY the art style, rounded hand shape and expressive painted face reference. Keep Beto recognizable as a short stocky adult office man with a large broad round head, peach skin, black side-parted hair, blue sweater vest, white collared long sleeve shirt, navy tie, gray trousers, black shoes and a small brown messenger bag on a diagonal shoulder strap. Do not give him the reference child's hat, shorts, bandage, boots or clothes.\nUse simple clean low-poly volumes with broad softly faceted surfaces and flat hand-painted colors, warm peach skin, warm dark brown thin contours, a few deliberately placed geometric highlights on the hair and clothes, slight paper paint texture. No realistic knit, pores or noisy photorealistic texture, no glossy toy plastic. Make both hands small simple rounded peach-colored polygonal balls, like the stylized hand in image2, with a narrower wrist and a compact blunt oval silhouette. Absolutely no separated fingers, no thumb lobes, no glove seams, no inflated rubber glove shapes. The rounded hands are an intentional coherent character design.\nGive Beto ONE beautiful friendly amused smiling facial expression. The eyes are large painted cream-white rounded rectangular almond shapes, very dark warm brown pupils with a tiny cream catchlight, expressive dark brown upper eyelids and curved eyebrows. Both eyes look slightly to the viewer's left. The eyes must have visible white areas around the pupils, not black dot eyes. Add soft muted terracotta round cheek blush, a small modeled rounded peach nose, and a neat curved dark smiling mouth with expressive lifted corners. Keep the face clean, charming and readable like image2, age appropriate for an adult office man.\nSingle complete character only, exact front orthographic view, arms angled slightly down and away from the body in a symmetrical A pose, hands clearly separate from the hips and sleeves. Legs straight and feet separated by a clear gap. Both feet point forward. Full body fits inside the image including hands and shoes, centered, isolated on a pure warm white background. Gentle even diffuse light, no dramatic directional shadows, no floor shadow, no pedestal, no text, no panels, no turnaround sheet, no extra objects or characters. This should look like a polished low-poly game character with an illustrated expressive face.",
+          "negative_prompt": "",
+          "resolution": 1024,
+          "images.image_1": [
+            "4",
+            0
+          ],
+          "images.image_2": [
+            "20",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "5",
+            1
+          ],
+          "latent_image": [
+            "5",
+            2
+          ],
+          "seed": 94101,
+          "steps": 12,
+          "cfg": 1.0,
+          "sampler_name": "euler",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "Beto_estilo_simples/concept_94101"
+        }
+      },
+      "20": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "beto_regeneracao/codex-clipboard-66193679-2596-4208-a83d-fcbcffd6a791.png"
+        }
+      }
+    },
+    {
+      "client_id": "beto-regeneracao",
+      "create_time": 1793926822181
+    },
+    [
+      "8"
+    ]
+  ],
+  "outputs": {
+    "8": {
+      "images": [
+        {
+          "filename": "concept_94101_00001_.png",
+          "subfolder": "Beto_estilo_simples",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "96191905-350b-4c07-97cd-37f69a2f70f6"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "ab23a654-7c39-4448-a021-6e6674929be7",
+          "timestamp": 1793926825567
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "ab23a654-7c39-4448-a021-6e6674929be7",
+          "timestamp": 1793926825599
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "ab23a654-7c39-4448-a021-6e6674929be7",
+          "timestamp": 1793926879301
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "8": {
+      "node_id": "8",
+      "display_node": "8",
+      "parent_node": null,
+      "real_node_id": "8"
+    }
+  }
+}

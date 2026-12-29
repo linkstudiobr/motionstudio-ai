@@ -1,0 +1,2420 @@
+{
+  "unit": "m",
+  "adultReference": 1.85,
+  "tallestCharacter": 1.98,
+  "imported": 34,
+  "new": 27,
+  "assets": [
+    {
+      "id": "casa_simples",
+      "label": "Casa simples",
+      "category": "casas",
+      "description": "Casa térrea de telhado de duas águas, porta central, duas janelas na frente e chaminé. 6 × 7 m.",
+      "params": {
+        "wall": [
+          "#f2e2bf",
+          "cor da parede"
+        ],
+        "roof": [
+          "#d2693a",
+          "cor das telhas"
+        ],
+        "door": [
+          "#7a4a2b",
+          "cor da porta"
+        ],
+        "trim": [
+          "#ffffff",
+          "cor de portas e janelas (molduras)"
+        ],
+        "chimney": [
+          true,
+          "mostrar chaminé"
+        ]
+      },
+      "variants": {
+        "verde": {
+          "wall": "#bfe3c0",
+          "roof": "#b8553a"
+        },
+        "azul": {
+          "wall": "#c5dff2",
+          "roof": "#7b8794"
+        },
+        "amarela": {
+          "wall": "#f7d98b",
+          "roof": "#a8402c",
+          "door": "#3f7f5a"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/casa_simples.png",
+      "dimensions": [
+        6.8,
+        5.2,
+        8.3274
+      ],
+      "bounds": [
+        [
+          -3.4000000953674316,
+          0,
+          -3.927440893846023
+        ],
+        [
+          3.4000000953674316,
+          5.199999994039535,
+          4.399999988079071
+        ]
+      ],
+      "meshes": 40,
+      "triangles": 11182
+    },
+    {
+      "id": "casa_colonial",
+      "label": "Casa colonial",
+      "category": "casas",
+      "description": "Casa grande de telhado de quatro águas com varanda de colunas, portas duplas e janelas com venezianas. 9 × 7 m (+2 m de varanda).",
+      "params": {
+        "wall": [
+          "#f6edd2",
+          "cor da parede"
+        ],
+        "roof": [
+          "#c8593a",
+          "cor das telhas"
+        ],
+        "shutter": [
+          "#3f7f5a",
+          "cor das venezianas"
+        ],
+        "trim": [
+          "#ffffff",
+          "cor das colunas e molduras"
+        ]
+      },
+      "variants": {
+        "rosa": {
+          "wall": "#f4cdd0",
+          "roof": "#a8402c",
+          "shutter": "#ffffff"
+        },
+        "azul": {
+          "wall": "#cfe3f4",
+          "roof": "#7b4a3a",
+          "shutter": "#2f4f7f"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/casa_colonial.png",
+      "dimensions": [
+        10,
+        5.29,
+        9.8
+      ],
+      "bounds": [
+        [
+          -5,
+          0,
+          -4
+        ],
+        [
+          5,
+          5.290000004619359,
+          5.799999952316284
+        ]
+      ],
+      "meshes": 59,
+      "triangles": 16146
+    },
+    {
+      "id": "sobrado",
+      "label": "Sobrado",
+      "category": "casas",
+      "description": "Casa de dois andares com garagem, porta de entrada, sacada sobre a garagem e telhado de duas águas. 6,5 × 8 m, 5,6 m de parede.",
+      "params": {
+        "wall": [
+          "#e6dcc8",
+          "cor da parede"
+        ],
+        "roof": [
+          "#a8402c",
+          "cor das telhas"
+        ],
+        "garage": [
+          "#9aa3ad",
+          "cor do portão da garagem"
+        ],
+        "trim": [
+          "#ffffff",
+          "cor das molduras"
+        ]
+      },
+      "variants": {
+        "cinza": {
+          "wall": "#cfd3d8",
+          "roof": "#4f5a66",
+          "garage": "#6d7783"
+        },
+        "salmao": {
+          "wall": "#f4cfb4",
+          "roof": "#8a3b2a",
+          "garage": "#b0764a"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/sobrado.png",
+      "dimensions": [
+        7.3,
+        7.82,
+        9.5379
+      ],
+      "bounds": [
+        [
+          -3.6500000953674316,
+          0,
+          -4.4278901005327045
+        ],
+        [
+          3.6500000953674316,
+          7.820000006258487,
+          5.109999999329448
+        ]
+      ],
+      "meshes": 61,
+      "triangles": 17482
+    },
+    {
+      "id": "casa_moderna",
+      "label": "Casa moderna",
+      "category": "casas",
+      "description": "Casa de linhas retas: dois volumes, laje plana, janelas grandes e garagem. 9 × 7 m, 6 m de altura.",
+      "params": {
+        "wall": [
+          "#f1f1ee",
+          "cor do volume de baixo"
+        ],
+        "accent": [
+          "#8f9aa5",
+          "cor do volume de cima"
+        ],
+        "wood": [
+          "#a9743f",
+          "cor do portão e detalhes de madeira"
+        ]
+      },
+      "variants": {
+        "escura": {
+          "wall": "#4f565e",
+          "accent": "#e8e8e4",
+          "wood": "#7a4a2b"
+        },
+        "quente": {
+          "wall": "#efe0c8",
+          "accent": "#c98a5a",
+          "wood": "#7a4a2b"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/casa_moderna.png",
+      "dimensions": [
+        9.5,
+        6.3,
+        7.65
+      ],
+      "bounds": [
+        [
+          -4.75,
+          0,
+          -3.75
+        ],
+        [
+          4.75,
+          6.3000000476837155,
+          3.9
+        ]
+      ],
+      "meshes": 29,
+      "triangles": 8480
+    },
+    {
+      "id": "predio_apartamentos",
+      "label": "Prédio de apartamentos",
+      "category": "predios",
+      "description": "Prédio residencial com térreo de entrada, janelas e sacadas em cada andar, platibanda e caixa d'água. 14 × 10 m; cada andar 3 m.",
+      "params": {
+        "floors": [
+          6,
+          "número de andares (incluindo o térreo)"
+        ],
+        "wall": [
+          "#e9d8b4",
+          "cor da parede"
+        ],
+        "accent": [
+          "#b9855a",
+          "cor do térreo, sacadas e detalhes"
+        ],
+        "balconies": [
+          true,
+          "sacadas na frente"
+        ]
+      },
+      "variants": {
+        "azul": {
+          "wall": "#cfe0ee",
+          "accent": "#5f7fa0"
+        },
+        "rosa": {
+          "wall": "#f1d3d0",
+          "accent": "#b0605a"
+        },
+        "alto": {
+          "floors": 10,
+          "wall": "#e6e1d8",
+          "accent": "#7b8794"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/predio_apartamentos.png",
+      "dimensions": [
+        14.35,
+        20.4,
+        11.375
+      ],
+      "bounds": [
+        [
+          -7.174999997019768,
+          0,
+          -5.174999997019768
+        ],
+        [
+          7.174999997019768,
+          20.400000166893005,
+          6.2000000238418576
+        ]
+      ],
+      "meshes": 188,
+      "triangles": 55928
+    },
+    {
+      "id": "arranha_ceu",
+      "label": "Arranha-céu",
+      "category": "predios",
+      "description": "Torre de escritórios com fachada de vidro, faixas de laje a cada andar, base (pódio), coroa e antena. 16 × 16 m; cada andar 4 m.",
+      "params": {
+        "floors": [
+          14,
+          "número de andares (cada um tem 4 m)"
+        ],
+        "glass": [
+          "#5b8fb9",
+          "cor do vidro"
+        ],
+        "band": [
+          "#dfe7ee",
+          "cor das faixas de laje"
+        ]
+      },
+      "variants": {
+        "verde": {
+          "glass": "#5fa59a"
+        },
+        "escuro": {
+          "glass": "#2f4458",
+          "band": "#9aa7b3"
+        },
+        "alto": {
+          "floors": 30
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/arranha_ceu.png",
+      "dimensions": [
+        22.1,
+        71.75,
+        22.17
+      ],
+      "bounds": [
+        [
+          -11.050000190734863,
+          0,
+          -11
+        ],
+        [
+          11.050000190734863,
+          71.75000004768371,
+          11.170000000745057
+        ]
+      ],
+      "meshes": 35,
+      "triangles": 9740
+    },
+    {
+      "id": "loja",
+      "label": "Loja",
+      "category": "predios",
+      "description": "Loja de rua com vitrine grande, porta de vidro, toldo listrado e letreiro. 8 × 8 m, 4 m de altura.",
+      "params": {
+        "wall": [
+          "#f0e6d2",
+          "cor da parede"
+        ],
+        "awning": [
+          "#d9473a",
+          "cor do toldo (alterna com branco)"
+        ],
+        "sign": [
+          "#3d6fb6",
+          "cor do letreiro"
+        ]
+      },
+      "variants": {
+        "padaria": {
+          "awning": "#f28c28",
+          "sign": "#8a4b2a",
+          "wall": "#f7e7c4"
+        },
+        "mercado": {
+          "awning": "#4f9d5a",
+          "sign": "#2f6b3a"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/loja.png",
+      "dimensions": [
+        8.36,
+        4.3,
+        9.6318
+      ],
+      "bounds": [
+        [
+          -4.1800000035762785,
+          0,
+          -4.150000095367432
+        ],
+        [
+          4.1800000035762785,
+          4.300000011920929,
+          5.481845804428562
+        ]
+      ],
+      "meshes": 26,
+      "triangles": 7580
+    },
+    {
+      "id": "galpao",
+      "label": "Galpão / fábrica",
+      "category": "predios",
+      "description": "Galpão industrial de telhado metálico, portão de enrolar, janelas altas e chaminé. 24 × 14 m, 6 m de parede.",
+      "params": {
+        "wall": [
+          "#c9cdd2",
+          "cor das paredes"
+        ],
+        "roof": [
+          "#6d7783",
+          "cor do telhado"
+        ],
+        "door": [
+          "#d9473a",
+          "cor do portão"
+        ]
+      },
+      "variants": {
+        "azul": {
+          "wall": "#b5c8da",
+          "roof": "#4f6b8a",
+          "door": "#f2c94c"
+        },
+        "verde": {
+          "wall": "#c8d8c0",
+          "roof": "#5a6b5a",
+          "door": "#7b8794"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/galpao.png",
+      "dimensions": [
+        25,
+        15.5,
+        15.036
+      ],
+      "bounds": [
+        [
+          -12.5,
+          0,
+          -7.517989683996209
+        ],
+        [
+          12.5,
+          15.500000002980233,
+          7.517989683996209
+        ]
+      ],
+      "meshes": 30,
+      "triangles": 7882
+    },
+    {
+      "id": "ponte_viga",
+      "label": "Ponte de vigas",
+      "category": "predios",
+      "description": "Ponte de concreto sobre um rio: tabuleiro com pista, guarda-corpo, dois pilares com travessa e encontros nas pontas. Vão de 24 m ao longo de X, 8 m de largura.",
+      "params": {
+        "length": [
+          24,
+          "comprimento do vão em metros (ao longo de X)"
+        ],
+        "height": [
+          4.5,
+          "altura do tabuleiro acima da água"
+        ],
+        "river": [
+          true,
+          "mostrar o rio embaixo"
+        ]
+      },
+      "variants": {
+        "longa": {
+          "length": 36,
+          "height": 6
+        },
+        "baixa": {
+          "length": 16,
+          "height": 3
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/ponte_viga.png",
+      "dimensions": [
+        40.5,
+        5.6,
+        14
+      ],
+      "bounds": [
+        [
+          -20.25,
+          0,
+          -7
+        ],
+        [
+          20.25,
+          5.600000026822091,
+          7
+        ]
+      ],
+      "meshes": 74,
+      "triangles": 21160
+    },
+    {
+      "id": "arvore_redonda",
+      "label": "Árvore de copa redonda",
+      "category": "arvores",
+      "description": "Árvore clássica de tronco marrom e copa arredondada de várias bolas. Altura padrão 5 m.",
+      "params": {
+        "height": [
+          5,
+          "altura total em metros"
+        ],
+        "leaf": [
+          "#5fae4e",
+          "cor da copa"
+        ],
+        "trunk": [
+          "#8a5a34",
+          "cor do tronco"
+        ],
+        "seed": [
+          1,
+          "número que varia o formato da copa"
+        ]
+      },
+      "variants": {
+        "clara": {
+          "leaf": "#86c95a",
+          "seed": 2
+        },
+        "escura": {
+          "leaf": "#3f8f46",
+          "seed": 3
+        },
+        "grande": {
+          "height": 8,
+          "seed": 4
+        },
+        "outono": {
+          "leaf": "#e08a3a",
+          "seed": 5
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/arvore_redonda.png",
+      "dimensions": [
+        3.7763,
+        4.4354,
+        3.2193
+      ],
+      "bounds": [
+        [
+          -2.0457149198306435,
+          0,
+          -1.719302771978413
+        ],
+        [
+          1.730602404466257,
+          4.435405634467024,
+          1.5
+        ]
+      ],
+      "meshes": 6,
+      "triangles": 428
+    },
+    {
+      "id": "arvore_frutifera",
+      "label": "Árvore frutífera",
+      "category": "arvores",
+      "description": "Árvore de copa redonda com frutas (bolinhas coloridas), tipo laranjeira ou macieira. 4 m.",
+      "params": {
+        "fruit": [
+          "#e8452c",
+          "cor das frutas"
+        ],
+        "leaf": [
+          "#4f9d4a",
+          "cor da copa"
+        ],
+        "seed": [
+          2,
+          "varia o formato"
+        ]
+      },
+      "variants": {
+        "laranja": {
+          "fruit": "#f28c28"
+        },
+        "limao": {
+          "fruit": "#d7e34a"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/arvore_frutifera.png",
+      "dimensions": [
+        3.7,
+        4.1,
+        2.8087
+      ],
+      "bounds": [
+        [
+          -1.8,
+          0,
+          -1.40865788857462
+        ],
+        [
+          1.9,
+          4.10000001192093,
+          1.4
+        ]
+      ],
+      "meshes": 14,
+      "triangles": 468
+    },
+    {
+      "id": "arvore_pinheiro",
+      "label": "Pinheiro",
+      "category": "arvores",
+      "description": "Árvore em forma de cone, feita de camadas empilhadas. Altura padrão 6 m.",
+      "params": {
+        "height": [
+          6,
+          "altura total"
+        ],
+        "leaf": [
+          "#2f7d4a",
+          "cor da folhagem"
+        ],
+        "layers": [
+          4,
+          "número de camadas (3 a 6)"
+        ]
+      },
+      "variants": {
+        "clara": {
+          "leaf": "#4fa35a"
+        },
+        "alta": {
+          "height": 10,
+          "layers": 5
+        },
+        "nevada": {
+          "leaf": "#dfeee8"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/arvore_pinheiro.png",
+      "dimensions": [
+        3,
+        6.1845,
+        3
+      ],
+      "bounds": [
+        [
+          -1.5,
+          0,
+          -1.5
+        ],
+        [
+          1.5,
+          6.184500024795532,
+          1.5
+        ]
+      ],
+      "meshes": 5,
+      "triangles": 156
+    },
+    {
+      "id": "palmeira",
+      "label": "Palmeira",
+      "category": "arvores",
+      "description": "Palmeira de tronco levemente curvo em gomos e folhas compridas. 7 m.",
+      "params": {
+        "height": [
+          7,
+          "altura total"
+        ],
+        "leaf": [
+          "#4faa52",
+          "cor das folhas"
+        ],
+        "seed": [
+          1,
+          "varia a curvatura"
+        ]
+      },
+      "variants": {
+        "baixa": {
+          "height": 4.5,
+          "seed": 3
+        },
+        "alta": {
+          "height": 10,
+          "seed": 2
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/palmeira.png",
+      "dimensions": [
+        4.5479,
+        7.8051,
+        4.5479
+      ],
+      "bounds": [
+        [
+          -2.2112467522954455,
+          0,
+          -2.273962454543251
+        ],
+        [
+          2.336678156791057,
+          7.805069123670883,
+          2.273962454543251
+        ]
+      ],
+      "meshes": 15,
+      "triangles": 2612
+    },
+    {
+      "id": "arbusto",
+      "label": "Arbusto",
+      "category": "arvores",
+      "description": "Moita baixa de bolas verdes, para cercas vivas e jardins. 1,2 m.",
+      "params": {
+        "leaf": [
+          "#4f9d4a",
+          "cor"
+        ],
+        "flowers": [
+          false,
+          "com florzinhas"
+        ],
+        "seed": [
+          1,
+          "varia o formato"
+        ]
+      },
+      "variants": {
+        "florido": {
+          "flowers": true
+        },
+        "claro": {
+          "leaf": "#7dbd55",
+          "seed": 2
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/arbusto.png",
+      "dimensions": [
+        1.8099,
+        1.4593,
+        1.623
+      ],
+      "bounds": [
+        [
+          -0.7,
+          0,
+          -0.8369536875048653
+        ],
+        [
+          1.1099349323892966,
+          1.459291215147823,
+          0.7860576004954055
+        ]
+      ],
+      "meshes": 4,
+      "triangles": 320
+    },
+    {
+      "id": "rua_reta",
+      "label": "Rua reta",
+      "category": "ruas",
+      "description": "Trecho de rua com asfalto, faixa central, meio-fio e calçadas dos dois lados. Corre ao longo de Z.",
+      "params": {
+        "length": [
+          20,
+          "comprimento em metros (ao longo de Z)"
+        ],
+        "lanes": [
+          2,
+          "número de faixas (2 ou 4)"
+        ],
+        "laneWidth": [
+          3.4,
+          "largura de cada faixa"
+        ],
+        "sidewalk": [
+          2.2,
+          "largura da calçada (0 = sem calçada)"
+        ],
+        "crosswalk": [
+          false,
+          "faixa de pedestre no meio"
+        ]
+      },
+      "variants": {
+        "larga": {
+          "lanes": 4
+        },
+        "sem_calcada": {
+          "sidewalk": 0
+        },
+        "com_faixa": {
+          "crosswalk": true
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/rua_reta.png",
+      "dimensions": [
+        11.7,
+        0.2,
+        20
+      ],
+      "bounds": [
+        [
+          -5.850000023841858,
+          -1.4901161138336505e-9,
+          -10
+        ],
+        [
+          5.850000023841858,
+          0.20000000149011612,
+          10
+        ]
+      ],
+      "meshes": 12,
+      "triangles": 3600
+    },
+    {
+      "id": "cruzamento",
+      "label": "Cruzamento",
+      "category": "ruas",
+      "description": "Encontro de duas ruas em cruz, com faixas de pedestre nas quatro pontas e quarteirões de calçada nos cantos. 7 m de pista, braços de 8 m.",
+      "params": {
+        "arm": [
+          8,
+          "comprimento de cada braço a partir do centro do cruzamento"
+        ],
+        "lanes": [
+          2,
+          "faixas por rua"
+        ]
+      },
+      "variants": {
+        "longo": {
+          "arm": 14
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/cruzamento.png",
+      "dimensions": [
+        27,
+        0.2,
+        27
+      ],
+      "bounds": [
+        [
+          -13.5,
+          -1.4901161138336505e-9,
+          -13.5
+        ],
+        [
+          13.5,
+          0.20000000149011612,
+          13.5
+        ]
+      ],
+      "meshes": 50,
+      "triangles": 15000
+    },
+    {
+      "id": "chao",
+      "label": "Chão (terreno)",
+      "category": "ruas",
+      "description": "Placa de chão quadrada com manchas de cor: grama, terra, areia, concreto ou asfalto.",
+      "params": {
+        "type": [
+          "grama",
+          "'grama' | 'terra' | 'areia' | 'concreto' | 'asfalto'"
+        ],
+        "size": [
+          20,
+          "lado da placa em metros"
+        ],
+        "seed": [
+          1,
+          "varia as manchas"
+        ]
+      },
+      "variants": {
+        "terra": {
+          "type": "terra"
+        },
+        "areia": {
+          "type": "areia"
+        },
+        "concreto": {
+          "type": "concreto"
+        },
+        "asfalto": {
+          "type": "asfalto"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/chao.png",
+      "dimensions": [
+        20,
+        0.316,
+        20
+      ],
+      "bounds": [
+        [
+          -10,
+          -0.3000000059604645,
+          -10
+        ],
+        [
+          10,
+          0.01600000037997961,
+          10
+        ]
+      ],
+      "meshes": 17,
+      "triangles": 5100
+    },
+    {
+      "id": "campo_futebol",
+      "label": "Campo de futebol",
+      "category": "ruas",
+      "description": "Gramado listrado com linhas brancas (área, círculo central) e duas traves. 40 × 26 m (reduzido).",
+      "params": {
+        "length": [
+          40,
+          "comprimento (ao longo de Z)"
+        ],
+        "width": [
+          26,
+          "largura (ao longo de X)"
+        ]
+      },
+      "variants": {
+        "pequeno": {
+          "length": 28,
+          "width": 18
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/campo_futebol.png",
+      "dimensions": [
+        30,
+        2.84,
+        44
+      ],
+      "bounds": [
+        [
+          -15,
+          -0.3000000059604645,
+          -22
+        ],
+        [
+          15,
+          2.540000000298023,
+          22
+        ]
+      ],
+      "meshes": 29,
+      "triangles": 7488
+    },
+    {
+      "id": "carro_sedan",
+      "label": "Carro sedã",
+      "category": "veiculos",
+      "description": "Carro de passeio com porta-malas. 1,8 × 4,4 m. Rodas giram com rollWheels().",
+      "params": {
+        "color": [
+          "#d9473a",
+          "cor da carroceria"
+        ],
+        "taxi": [
+          false,
+          "luminoso de táxi no teto"
+        ]
+      },
+      "variants": {
+        "azul": {
+          "color": "#3d6fb6"
+        },
+        "branco": {
+          "color": "#f2f2f2"
+        },
+        "taxi": {
+          "color": "#f2c94c",
+          "taxi": true
+        },
+        "verde": {
+          "color": "#4f9d5a"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/carro_sedan.png",
+      "dimensions": [
+        2.08,
+        1.54,
+        4.52
+      ],
+      "bounds": [
+        [
+          -1.0400000005960464,
+          0,
+          -2.259999990463257
+        ],
+        [
+          1.0400000005960464,
+          1.5400000154972076,
+          2.259999990463257
+        ]
+      ],
+      "meshes": 23,
+      "triangles": 4820
+    },
+    {
+      "id": "carro_hatch",
+      "label": "Carro hatch",
+      "category": "veiculos",
+      "description": "Carro compacto de traseira alta. 1,8 × 3,8 m.",
+      "params": {
+        "color": [
+          "#3d6fb6",
+          "cor da carroceria"
+        ]
+      },
+      "variants": {
+        "vermelho": {
+          "color": "#d9473a"
+        },
+        "amarelo": {
+          "color": "#f2c94c"
+        },
+        "preto": {
+          "color": "#2f3338"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/carro_hatch.png",
+      "dimensions": [
+        2.08,
+        1.54,
+        3.92
+      ],
+      "bounds": [
+        [
+          -1.0400000005960464,
+          0,
+          -1.9600000381469727
+        ],
+        [
+          1.0400000005960464,
+          1.5400000154972076,
+          1.9600000381469727
+        ]
+      ],
+      "meshes": 23,
+      "triangles": 4820
+    },
+    {
+      "id": "onibus",
+      "label": "Ônibus",
+      "category": "veiculos",
+      "description": "Ônibus urbano com janelões, letreiro e portas. 2,5 × 10 m, 3,1 m de altura.",
+      "params": {
+        "color": [
+          "#f2c94c",
+          "cor da carroceria"
+        ],
+        "stripe": [
+          "#3d6fb6",
+          "cor da faixa"
+        ]
+      },
+      "variants": {
+        "vermelho": {
+          "color": "#d9473a",
+          "stripe": "#ffffff"
+        },
+        "azul": {
+          "color": "#3d6fb6",
+          "stripe": "#f2c94c"
+        },
+        "verde": {
+          "color": "#4f9d5a",
+          "stripe": "#ffffff"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/onibus.png",
+      "dimensions": [
+        2.64,
+        3.25,
+        10.105
+      ],
+      "bounds": [
+        [
+          -1.3200000017881393,
+          0,
+          -5.050000190734863
+        ],
+        [
+          1.3200000017881393,
+          3.250000001490116,
+          5.055000000372529
+        ]
+      ],
+      "meshes": 36,
+      "triangles": 8720
+    },
+    {
+      "id": "cone",
+      "label": "Cone de trânsito",
+      "category": "objetos",
+      "description": "Cone laranja com faixa branca e base quadrada. 0,6 m.",
+      "params": {
+        "color": [
+          "#f28c28",
+          "cor do cone"
+        ]
+      },
+      "variants": {
+        "amarelo": {
+          "color": "#f2c94c"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/cone.png",
+      "dimensions": [
+        0.42,
+        0.65,
+        0.42
+      ],
+      "bounds": [
+        [
+          -0.20999999344348907,
+          0,
+          -0.20999999344348907
+        ],
+        [
+          0.20999999344348907,
+          0.6500000122934579,
+          0.20999999344348907
+        ]
+      ],
+      "meshes": 3,
+      "triangles": 364
+    },
+    {
+      "id": "barreira",
+      "label": "Barreira de obra",
+      "category": "objetos",
+      "description": "Cavalete com tábuas listradas vermelho/branco para isolar uma área. 2 × 1 m.",
+      "params": {
+        "length": [
+          2,
+          "comprimento"
+        ]
+      },
+      "variants": {
+        "longa": {
+          "length": 3.5
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/barreira.png",
+      "dimensions": [
+        2,
+        1.09,
+        0.7
+      ],
+      "bounds": [
+        [
+          -1.0000000029802323,
+          0,
+          -0.3499999940395355
+        ],
+        [
+          1.0000000029802323,
+          1.090000001490116,
+          0.3499999940395355
+        ]
+      ],
+      "meshes": 19,
+      "triangles": 5700
+    },
+    {
+      "id": "escada",
+      "label": "Escada de mão",
+      "category": "objetos",
+      "description": "Escada de madeira inclinada (encostada). 2,4 m.",
+      "params": {
+        "height": [
+          2.4,
+          "altura"
+        ]
+      },
+      "variants": {
+        "alta": {
+          "height": 3.6
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/escada.png",
+      "dimensions": [
+        0.57,
+        2.4139,
+        0.7032
+      ],
+      "bounds": [
+        [
+          -0.2850000001490116,
+          0,
+          -0.42569107389766003
+        ],
+        [
+          0.2850000001490116,
+          2.4139068259083314,
+          0.2775543702132378
+        ]
+      ],
+      "meshes": 8,
+      "triangles": 2400
+    },
+    {
+      "id": "poste_luz",
+      "label": "Poste de luz",
+      "category": "objetos",
+      "description": "Poste de rua com braço e lâmpada acesa. 6 m.",
+      "params": {
+        "height": [
+          6,
+          "altura"
+        ],
+        "color": [
+          "#7b8794",
+          "cor do poste"
+        ]
+      },
+      "variants": {
+        "baixo": {
+          "height": 4
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/poste_luz.png",
+      "dimensions": [
+        0.35,
+        6,
+        1.54
+      ],
+      "bounds": [
+        [
+          -0.17499999701976776,
+          0,
+          -0.14000000059604645
+        ],
+        [
+          0.17499999701976776,
+          6.000000000745058,
+          1.400000011920929
+        ]
+      ],
+      "meshes": 4,
+      "triangles": 644
+    },
+    {
+      "id": "semaforo",
+      "label": "Semáforo",
+      "category": "objetos",
+      "description": "Semáforo de poste com três luzes; escolha qual está acesa.",
+      "params": {
+        "state": [
+          "vermelho",
+          "'vermelho' | 'amarelo' | 'verde'"
+        ]
+      },
+      "variants": {
+        "amarelo": {
+          "state": "amarelo"
+        },
+        "verde": {
+          "state": "verde"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/semaforo.png",
+      "dimensions": [
+        0.45,
+        3.9,
+        0.495
+      ],
+      "bounds": [
+        [
+          -0.22499999403953552,
+          0,
+          -0.17499999701976776
+        ],
+        [
+          0.22499999403953552,
+          3.9000000715255743,
+          0.3199999952316284
+        ]
+      ],
+      "meshes": 5,
+      "triangles": 572
+    },
+    {
+      "id": "placa_pare",
+      "label": "Placa PARE",
+      "category": "objetos",
+      "description": "Placa octogonal vermelha em poste. 2,4 m.",
+      "params": {},
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/placa_pare.png",
+      "dimensions": [
+        1.1759,
+        2.888,
+        0.15
+      ],
+      "bounds": [
+        [
+          -0.5879533186189251,
+          0,
+          -0.03999999910593033
+        ],
+        [
+          0.5879533186189251,
+          2.8879533663026407,
+          0.10999999977648259
+        ]
+      ],
+      "meshes": 3,
+      "triangles": 356
+    },
+    {
+      "id": "banco",
+      "label": "Banco de praça",
+      "category": "objetos",
+      "description": "Banco de madeira com pés de ferro. 1,6 × 0,6 m.",
+      "params": {
+        "color": [
+          "#a9743f",
+          "cor da madeira"
+        ]
+      },
+      "variants": {
+        "verde": {
+          "color": "#4f9d5a"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/banco.png",
+      "dimensions": [
+        1.6,
+        1.01,
+        0.56
+      ],
+      "bounds": [
+        [
+          -0.800000011920929,
+          0,
+          -0.28999999932944776
+        ],
+        [
+          0.800000011920929,
+          1.0099999943375586,
+          0.27000000029802323
+        ]
+      ],
+      "meshes": 9,
+      "triangles": 2700
+    },
+    {
+      "id": "cerca",
+      "label": "Cerca de madeira",
+      "category": "objetos",
+      "description": "Trecho de cerca de madeira com mourões e duas travas. 4 m (ajustável).",
+      "params": {
+        "length": [
+          4,
+          "comprimento"
+        ],
+        "color": [
+          "#a9743f",
+          "cor"
+        ]
+      },
+      "variants": {
+        "branca": {
+          "color": "#f4f4f1"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/cerca.png",
+      "dimensions": [
+        4.1,
+        1.05,
+        0.135
+      ],
+      "bounds": [
+        [
+          -2.050000000745058,
+          0,
+          -0.03999999910593033
+        ],
+        [
+          2.050000000745058,
+          1.0499999523162842,
+          0.09500000037252904
+        ]
+      ],
+      "meshes": 11,
+      "triangles": 3300
+    },
+    {
+      "id": "muro",
+      "label": "Muro",
+      "category": "objetos",
+      "description": "Trecho de muro de alvenaria com capeamento. 4 m de comprimento, 2,2 m de altura.",
+      "params": {
+        "length": [
+          4,
+          "comprimento"
+        ],
+        "height": [
+          2.2,
+          "altura"
+        ],
+        "color": [
+          "#e8dcc4",
+          "cor do reboco"
+        ]
+      },
+      "variants": {
+        "tijolo": {
+          "color": "#b8573b"
+        },
+        "cinza": {
+          "color": "#b4b4ae"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/muro.png",
+      "dimensions": [
+        4.1,
+        2.3,
+        0.35
+      ],
+      "bounds": [
+        [
+          -2.049999952316284,
+          0,
+          -0.17499999701976776
+        ],
+        [
+          2.049999952316284,
+          2.300000024586916,
+          0.17499999701976776
+        ]
+      ],
+      "meshes": 3,
+      "triangles": 900
+    },
+    {
+      "id": "hidrante",
+      "label": "Hidrante",
+      "category": "objetos",
+      "description": "Hidrante vermelho de calçada. 0,7 m.",
+      "params": {},
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/hidrante.png",
+      "dimensions": [
+        0.4439,
+        0.8,
+        0.34
+      ],
+      "bounds": [
+        [
+          -0.2219615225493908,
+          0,
+          -0.17000000178813934
+        ],
+        [
+          0.2219615225493908,
+          0.8000000092387201,
+          0.17000000178813934
+        ]
+      ],
+      "meshes": 5,
+      "triangles": 192
+    },
+    {
+      "id": "lixeira",
+      "label": "Lixeira",
+      "category": "objetos",
+      "description": "Lixeira de rua com tampa. 0,9 m.",
+      "params": {
+        "color": [
+          "#4f9d5a",
+          "cor"
+        ]
+      },
+      "variants": {
+        "azul": {
+          "color": "#3d6fb6"
+        },
+        "amarela": {
+          "color": "#f2c94c"
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/lixeira.png",
+      "dimensions": [
+        0.6277,
+        0.88,
+        0.66
+      ],
+      "bounds": [
+        [
+          -0.3138486444950104,
+          0,
+          -0.33000001311302185
+        ],
+        [
+          0.3138486444950104,
+          0.8800000050663949,
+          0.33000001311302185
+        ]
+      ],
+      "meshes": 2,
+      "triangles": 80
+    },
+    {
+      "id": "caixa_madeira",
+      "label": "Caixote de madeira",
+      "category": "objetos",
+      "description": "Caixote de madeira com travessas em X. 0,8 m.",
+      "params": {
+        "size": [
+          0.8,
+          "lado"
+        ]
+      },
+      "variants": {
+        "grande": {
+          "size": 1.2
+        }
+      },
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/caixa_madeira.png",
+      "dimensions": [
+        0.88,
+        0.8266,
+        0.88
+      ],
+      "bounds": [
+        [
+          -0.43999999910593035,
+          0,
+          -0.43999999910593035
+        ],
+        [
+          0.43999999910593035,
+          0.8265864108842187,
+          0.43999999910593035
+        ]
+      ],
+      "meshes": 7,
+      "triangles": 2100
+    },
+    {
+      "id": "bueiro",
+      "label": "Bueiro (boca de lobo)",
+      "category": "objetos",
+      "description": "Grade de escoamento de água da chuva, ao nível do asfalto junto ao meio-fio. 0,9 × 0,5 m.",
+      "params": {},
+      "origin": "reaproveitado",
+      "thumbnail": "/assets/cenarios/miniaturas/bueiro.png",
+      "dimensions": [
+        0.95,
+        0.05,
+        0.55
+      ],
+      "bounds": [
+        [
+          -0.4749999940395355,
+          0,
+          -0.2750000059604645
+        ],
+        [
+          0.4749999940395355,
+          0.050000001266598704,
+          0.2750000059604645
+        ]
+      ],
+      "meshes": 9,
+      "triangles": 2700
+    },
+    {
+      "id": "sofa",
+      "label": "Sofá de dois lugares",
+      "category": "interiores",
+      "description": "Sofá de dois lugares modular, preparado para o estúdio cartoon.",
+      "params": {
+        "cor": [
+          "#648f91",
+          "cor do tecido"
+        ]
+      },
+      "variants": {
+        "azul": {
+          "cor": "#6d87aa"
+        },
+        "terracota": {
+          "cor": "#c77767"
+        }
+      },
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/sofa.png",
+      "dimensions": [
+        2.26,
+        0.86,
+        0.88
+      ],
+      "bounds": [
+        [
+          -1.1300000035762787,
+          0,
+          -0.44000000357627866
+        ],
+        [
+          1.1300000035762787,
+          0.8600000026822091,
+          0.4399999976158142
+        ]
+      ],
+      "meshes": 13,
+      "triangles": 3900
+    },
+    {
+      "id": "poltrona",
+      "label": "Poltrona",
+      "category": "interiores",
+      "description": "Poltrona modular, preparado para o estúdio cartoon.",
+      "params": {
+        "cor": [
+          "#c77767",
+          "cor do tecido"
+        ]
+      },
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/poltrona.png",
+      "dimensions": [
+        1.02,
+        0.92,
+        0.85
+      ],
+      "bounds": [
+        [
+          -0.5099999982118606,
+          0,
+          -0.42500001192092896
+        ],
+        [
+          0.5099999982118606,
+          0.9199999955296516,
+          0.42500001192092896
+        ]
+      ],
+      "meshes": 8,
+      "triangles": 2400
+    },
+    {
+      "id": "mesa_centro",
+      "label": "Mesa de centro",
+      "category": "interiores",
+      "description": "Mesa de centro modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/mesa_centro.png",
+      "dimensions": [
+        1.23,
+        0.455,
+        0.73
+      ],
+      "bounds": [
+        [
+          -0.6150000095367432,
+          0,
+          -0.36500000953674316
+        ],
+        [
+          0.6150000095367432,
+          0.4549999916553497,
+          0.36500000953674316
+        ]
+      ],
+      "meshes": 6,
+      "triangles": 1800
+    },
+    {
+      "id": "mesa_jantar",
+      "label": "Mesa de jantar",
+      "category": "interiores",
+      "description": "Mesa de jantar modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/mesa_jantar.png",
+      "dimensions": [
+        1.7,
+        0.79,
+        0.98
+      ],
+      "bounds": [
+        [
+          -0.8500000238418579,
+          0,
+          -0.49000000953674316
+        ],
+        [
+          0.8500000238418579,
+          0.7900000144541264,
+          0.49000000953674316
+        ]
+      ],
+      "meshes": 6,
+      "triangles": 1800
+    },
+    {
+      "id": "cadeira",
+      "label": "Cadeira de madeira",
+      "category": "interiores",
+      "description": "Cadeira de madeira modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/cadeira.png",
+      "dimensions": [
+        0.49,
+        0.94,
+        0.5
+      ],
+      "bounds": [
+        [
+          -0.24500000476837158,
+          0,
+          -0.25
+        ],
+        [
+          0.24500000476837158,
+          0.939999989271164,
+          0.25
+        ]
+      ],
+      "meshes": 8,
+      "triangles": 2400
+    },
+    {
+      "id": "tapete",
+      "label": "Tapete listrado",
+      "category": "decoracao",
+      "description": "Tapete listrado modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/tapete.png",
+      "dimensions": [
+        2.5,
+        0.021,
+        1.65
+      ],
+      "bounds": [
+        [
+          -1.25,
+          0,
+          -0.824999988079071
+        ],
+        [
+          1.25,
+          0.020999999625608327,
+          0.824999988079071
+        ]
+      ],
+      "meshes": 7,
+      "triangles": 2100
+    },
+    {
+      "id": "estante",
+      "label": "Estante com livros",
+      "category": "interiores",
+      "description": "Estante com livros modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/estante.png",
+      "dimensions": [
+        1.33,
+        1.965,
+        0.37
+      ],
+      "bounds": [
+        [
+          -0.6650000001490116,
+          0,
+          -0.1850000023841858
+        ],
+        [
+          0.6650000001490116,
+          1.9650000236928462,
+          0.1850000023841858
+        ]
+      ],
+      "meshes": 85,
+      "triangles": 25500
+    },
+    {
+      "id": "luminaria_piso",
+      "label": "Luminária de piso",
+      "category": "decoracao",
+      "description": "Luminária de piso modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/luminaria_piso.png",
+      "dimensions": [
+        0.6,
+        1.66,
+        0.6
+      ],
+      "bounds": [
+        [
+          -0.30000001192092896,
+          0,
+          -0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          1.6600000075250865,
+          0.30000001192092896
+        ]
+      ],
+      "meshes": 4,
+      "triangles": 208
+    },
+    {
+      "id": "vaso_planta",
+      "label": "Planta em vaso",
+      "category": "decoracao",
+      "description": "Planta em vaso modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/vaso_planta.png",
+      "dimensions": [
+        0.695,
+        1.225,
+        0.5322
+      ],
+      "bounds": [
+        [
+          -0.34748414068000116,
+          0,
+          -0.25717439622243543
+        ],
+        [
+          0.34748414068000116,
+          1.2250000017881393,
+          0.275
+        ]
+      ],
+      "meshes": 16,
+      "triangles": 824
+    },
+    {
+      "id": "quadro_parede",
+      "label": "Quadro decorativo",
+      "category": "decoracao",
+      "description": "Quadro decorativo modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/quadro_parede.png",
+      "dimensions": [
+        0.88,
+        0.64,
+        0.0705
+      ],
+      "bounds": [
+        [
+          -0.4399999976158142,
+          0,
+          -0.027499999850988388
+        ],
+        [
+          0.4399999976158142,
+          0.6399999856948853,
+          0.043
+        ]
+      ],
+      "meshes": 3,
+      "triangles": 602
+    },
+    {
+      "id": "janela",
+      "label": "Janela com peitoril",
+      "category": "arquitetura",
+      "description": "Janela com peitoril modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/janela.png",
+      "dimensions": [
+        1.69,
+        1.34,
+        0.26
+      ],
+      "bounds": [
+        [
+          -0.8450000008940697,
+          0,
+          -0.06999999523162842
+        ],
+        [
+          0.8450000008940697,
+          1.340000033378601,
+          0.18999999523162842
+        ]
+      ],
+      "meshes": 7,
+      "triangles": 2100
+    },
+    {
+      "id": "porta",
+      "label": "Porta com batente",
+      "category": "arquitetura",
+      "description": "Porta com batente modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/porta.png",
+      "dimensions": [
+        1.09,
+        2.27,
+        0.1725
+      ],
+      "bounds": [
+        [
+          -0.5450000166893005,
+          0,
+          -0.07500000298023224
+        ],
+        [
+          0.5450000166893005,
+          2.2700000017881394,
+          0.09750000089406968
+        ]
+      ],
+      "meshes": 7,
+      "triangles": 1840
+    },
+    {
+      "id": "cama",
+      "label": "Cama com cobertor",
+      "category": "interiores",
+      "description": "Cama com cobertor modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/cama.png",
+      "dimensions": [
+        1.55,
+        0.95,
+        2.14
+      ],
+      "bounds": [
+        [
+          -0.7749999761581421,
+          0,
+          -1.100000000745058
+        ],
+        [
+          0.7749999761581421,
+          0.9499999934434891,
+          1.0399999618530273
+        ]
+      ],
+      "meshes": 15,
+      "triangles": 4500
+    },
+    {
+      "id": "criado_mudo",
+      "label": "Criado-mudo",
+      "category": "interiores",
+      "description": "Criado-mudo modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/criado_mudo.png",
+      "dimensions": [
+        0.53,
+        0.53,
+        0.5375
+      ],
+      "bounds": [
+        [
+          -0.26499998569488525,
+          0,
+          -0.24500000476837158
+        ],
+        [
+          0.26499998569488525,
+          0.5300000043213368,
+          0.29250000018626454
+        ]
+      ],
+      "meshes": 9,
+      "triangles": 2700
+    },
+    {
+      "id": "armario",
+      "label": "Armário de duas portas",
+      "category": "interiores",
+      "description": "Armário de duas portas modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/armario.png",
+      "dimensions": [
+        1.48,
+        2.1,
+        0.6925
+      ],
+      "bounds": [
+        [
+          -0.7400000095367432,
+          0,
+          -0.3149999976158142
+        ],
+        [
+          0.7400000095367432,
+          2.0999999046325684,
+          0.3775000000745058
+        ]
+      ],
+      "meshes": 6,
+      "triangles": 1800
+    },
+    {
+      "id": "escrivaninha",
+      "label": "Escrivaninha",
+      "category": "interiores",
+      "description": "Escrivaninha modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/escrivaninha.png",
+      "dimensions": [
+        1.45,
+        0.81,
+        0.6725
+      ],
+      "bounds": [
+        [
+          -0.7250000238418579,
+          0,
+          -0.33000001311302185
+        ],
+        [
+          0.7250000238418579,
+          0.8100000049173832,
+          0.34250000018626453
+        ]
+      ],
+      "meshes": 10,
+      "triangles": 3000
+    },
+    {
+      "id": "carteira_escolar",
+      "label": "Carteira escolar",
+      "category": "escola",
+      "description": "Carteira escolar modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/carteira_escolar.png",
+      "dimensions": [
+        0.8,
+        0.77,
+        0.56
+      ],
+      "bounds": [
+        [
+          -0.4000000059604645,
+          0,
+          -0.2800000011920929
+        ],
+        [
+          0.4000000059604645,
+          0.7699999886006117,
+          0.2800000011920929
+        ]
+      ],
+      "meshes": 8,
+      "triangles": 2400
+    },
+    {
+      "id": "cadeira_escolar",
+      "label": "Cadeira escolar",
+      "category": "escola",
+      "description": "Cadeira escolar modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/cadeira_escolar.png",
+      "dimensions": [
+        0.47,
+        0.88,
+        0.465
+      ],
+      "bounds": [
+        [
+          -0.23499999940395355,
+          0,
+          -0.23500000037252902
+        ],
+        [
+          0.23499999940395355,
+          0.8800000008940697,
+          0.23000000417232513
+        ]
+      ],
+      "meshes": 8,
+      "triangles": 2400
+    },
+    {
+      "id": "quadro_escolar",
+      "label": "Quadro escolar",
+      "category": "escola",
+      "description": "Quadro escolar modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/quadro_escolar.png",
+      "dimensions": [
+        2.73,
+        1.36,
+        0.2
+      ],
+      "bounds": [
+        [
+          -1.3650000095367432,
+          0,
+          -0.04000000149011612
+        ],
+        [
+          1.3650000095367432,
+          1.3600000128149987,
+          0.16000000149011612
+        ]
+      ],
+      "meshes": 6,
+      "triangles": 1204
+    },
+    {
+      "id": "relogio",
+      "label": "Relógio de parede",
+      "category": "decoracao",
+      "description": "Relógio de parede modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/relogio.png",
+      "dimensions": [
+        0.38,
+        0.38,
+        0.0895
+      ],
+      "bounds": [
+        [
+          -0.1899999976158142,
+          0,
+          -0.02749999985098843
+        ],
+        [
+          0.1899999976158142,
+          0.3799999952316284,
+          0.062000000052154065
+        ]
+      ],
+      "meshes": 16,
+      "triangles": 4392
+    },
+    {
+      "id": "livros",
+      "label": "Pilha de livros",
+      "category": "decoracao",
+      "description": "Pilha de livros modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/livros.png",
+      "dimensions": [
+        0.325,
+        0.179,
+        0.234
+      ],
+      "bounds": [
+        [
+          -0.15000000596046448,
+          0,
+          -0.11699999868869781
+        ],
+        [
+          0.17500000596046447,
+          0.17899999970197678,
+          0.11699999868869781
+        ]
+      ],
+      "meshes": 6,
+      "triangles": 1800
+    },
+    {
+      "id": "mochila",
+      "label": "Mochila escolar",
+      "category": "escola",
+      "description": "Mochila escolar modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/mochila.png",
+      "dimensions": [
+        0.3,
+        0.499,
+        0.2625
+      ],
+      "bounds": [
+        [
+          -0.15000000596046448,
+          0,
+          -0.11750000018626451
+        ],
+        [
+          0.15000000596046448,
+          0.49899999171495435,
+          0.14499999932944774
+        ]
+      ],
+      "meshes": 5,
+      "triangles": 1344
+    },
+    {
+      "id": "tv_console",
+      "label": "Rack com televisão",
+      "category": "interiores",
+      "description": "Rack com televisão modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/tv_console.png",
+      "dimensions": [
+        1.45,
+        1.44,
+        0.4925
+      ],
+      "bounds": [
+        [
+          -0.7250000238418579,
+          0,
+          -0.23000000417232513
+        ],
+        [
+          0.7250000238418579,
+          1.439999993890524,
+          0.2625000001862645
+        ]
+      ],
+      "meshes": 12,
+      "triangles": 3302
+    },
+    {
+      "id": "cerca_escola",
+      "label": "Grade escolar",
+      "category": "arquitetura",
+      "description": "Grade escolar modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/cerca_escola.png",
+      "dimensions": [
+        3.16,
+        1.5,
+        0.16
+      ],
+      "bounds": [
+        [
+          -1.5799999982118607,
+          0,
+          -0.07999999821186066
+        ],
+        [
+          1.5799999982118607,
+          1.5,
+          0.07999999821186066
+        ]
+      ],
+      "meshes": 17,
+      "triangles": 5100
+    },
+    {
+      "id": "ponto_onibus",
+      "label": "Abrigo de ônibus",
+      "category": "cidade",
+      "description": "Abrigo de ônibus modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/ponto_onibus.png",
+      "dimensions": [
+        3.05,
+        2.465,
+        1.445
+      ],
+      "bounds": [
+        [
+          -1.524999976158142,
+          0,
+          -0.7149999737739563
+        ],
+        [
+          1.524999976158142,
+          2.4649999940395353,
+          0.73
+        ]
+      ],
+      "meshes": 10,
+      "triangles": 2702
+    },
+    {
+      "id": "escola",
+      "label": "Escola de bairro",
+      "category": "arquitetura",
+      "description": "Escola de bairro modular, preparado para o estúdio cartoon.",
+      "params": {},
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/escola.png",
+      "dimensions": [
+        10,
+        4.77,
+        6.1777
+      ],
+      "bounds": [
+        [
+          -5,
+          0,
+          -2.8277161073734933
+        ],
+        [
+          5,
+          4.77000004798174,
+          3.350000023841858
+        ]
+      ],
+      "meshes": 32,
+      "triangles": 8704
+    },
+    {
+      "id": "modulo_sala",
+      "label": "Ambiente aberto modular",
+      "category": "arquitetura",
+      "description": "Ambiente aberto modular modular, preparado para o estúdio cartoon.",
+      "params": {
+        "largura": [
+          8,
+          "largura do cômodo"
+        ],
+        "profundidade": [
+          6,
+          "profundidade do cômodo"
+        ]
+      },
+      "variants": {},
+      "origin": "novo",
+      "thumbnail": "/assets/cenarios/miniaturas/modulo_sala.png",
+      "dimensions": [
+        8.06,
+        2.97,
+        6.146
+      ],
+      "bounds": [
+        [
+          -4.0599999986588955,
+          -0.11999999865889549,
+          -3.0599999986588955
+        ],
+        [
+          4,
+          2.849999952316284,
+          3.086000000052154
+        ]
+      ],
+      "meshes": 20,
+      "triangles": 6000
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+@echo off
+cd /d "%~dp0"
+powershell.exe -NoProfile -Command "$sceneryRoot=(Get-Location).Path; if(-not (Get-NetTCPConnection -LocalPort 5178 -State Listen -ErrorAction SilentlyContinue)){Start-Process -FilePath 'node' -ArgumentList 'server.mjs' -WorkingDirectory $sceneryRoot -WindowStyle Hidden}; for($sceneryAttempt=0;$sceneryAttempt -lt 40;$sceneryAttempt++){try{$sceneryResponse=Invoke-WebRequest -Uri 'http://localhost:5178/cenarios.html' -UseBasicParsing -TimeoutSec 1; if($sceneryResponse.StatusCode -eq 200){break}}catch{}; Start-Sleep -Milliseconds 150}; Start-Process 'http://localhost:5178/cenarios.html'"

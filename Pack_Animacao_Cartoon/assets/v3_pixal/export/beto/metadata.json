@@ -1,0 +1,571 @@
+{
+  "id": "beto",
+  "version": "V3 Pixal",
+  "source": "assets/Modelos refeitos no Pixal/Beto.glb",
+  "sourceSHA256": "8f45f4c649c86a136e99f39a85471f0fd4a1e767d99e89c5353bc579f75e876d",
+  "originalTexturesPreserved": true,
+  "calibration": {
+    "H": 1.48,
+    "hip": 0.341,
+    "knee": 0.196,
+    "ankle": 0.064,
+    "crotch": 0.271,
+    "chest": 0.58,
+    "neck": 0.666,
+    "head": 0.696,
+    "shoulderX": 0.167,
+    "elbowX": 0.318,
+    "wristX": 0.479,
+    "hand": 0.067,
+    "face": {
+      "eyeY": 0.837,
+      "mouthY": 0.755,
+      "browY": 0.864,
+      "width": 0.32
+    },
+    "preparedTriangles": 699908,
+    "separatedCentralBridgeTriangles": 0,
+    "joints": {
+      "Root": [
+        0,
+        0,
+        0
+      ],
+      "Hips": [
+        0,
+        0.341,
+        -0.04247032850980759
+      ],
+      "Spine": [
+        0,
+        0.45094,
+        -0.03305717743933201
+      ],
+      "Chest": [
+        0,
+        0.58,
+        -0.02364402636885643
+      ],
+      "Neck": [
+        0,
+        0.666,
+        -0.028332598507404327
+      ],
+      "Head": [
+        0,
+        0.696,
+        -0.007091432809829712
+      ],
+      "HeadTop": [
+        0,
+        1,
+        0
+      ],
+      "UpperArm_L": [
+        0.167,
+        0.5984705896377563,
+        -0.020932311192154884
+      ],
+      "LowerArm_L": [
+        0.318,
+        0.6014705896377563,
+        -0.020932311192154884
+      ],
+      "Hand_L": [
+        0.479,
+        0.5986628532409668,
+        -0.007952844724059105
+      ],
+      "Shoulder_L": [
+        0.05344,
+        0.5984705896377563,
+        -0.020932311192154884
+      ],
+      "UpperLeg_L": [
+        0.07970484346151352,
+        0.341,
+        -0.05989023298025131
+      ],
+      "LowerLeg_L": [
+        0.07970484346151352,
+        0.196,
+        -0.06924356520175934
+      ],
+      "Foot_L": [
+        0.07591810822486877,
+        0.064,
+        -0.07711789011955261
+      ],
+      "Toe_L": [
+        0.07591810822486877,
+        0.023039999999999998,
+        -0.022117890119552612
+      ],
+      "UpperArm_R": [
+        -0.167,
+        0.5984713048934936,
+        -0.023402178660035133
+      ],
+      "LowerArm_R": [
+        -0.318,
+        0.6014713048934937,
+        -0.023402178660035133
+      ],
+      "Hand_R": [
+        -0.479,
+        0.5980666875839233,
+        -0.012883316725492477
+      ],
+      "Shoulder_R": [
+        -0.05344,
+        0.5984713048934936,
+        -0.023402178660035133
+      ],
+      "UpperLeg_R": [
+        -0.0788184255361557,
+        0.341,
+        -0.060014836490154266
+      ],
+      "LowerLeg_R": [
+        -0.0788184255361557,
+        0.196,
+        -0.06946200877428055
+      ],
+      "Foot_R": [
+        -0.07559457421302795,
+        0.064,
+        -0.07712246477603912
+      ],
+      "Toe_R": [
+        -0.07559457421302795,
+        0.023039999999999998,
+        -0.022122464776039123
+      ]
+    },
+    "sourceSHA256": "8f45f4c649c86a136e99f39a85471f0fd4a1e767d99e89c5353bc579f75e876d",
+    "originRaw": [
+      0.0002361983060836792,
+      -0.41352495551109314,
+      0.016889236867427826
+    ],
+    "heightRaw": 0.8204555511474609,
+    "legX": 0.07926163449883461,
+    "vertices": 392179,
+    "triangles": 699908,
+    "boneNames": [
+      "Root",
+      "Hips",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "HeadTop",
+      "Shoulder_L",
+      "UpperArm_L",
+      "LowerArm_L",
+      "Hand_L",
+      "Shoulder_R",
+      "UpperArm_R",
+      "LowerArm_R",
+      "Hand_R",
+      "UpperLeg_L",
+      "LowerLeg_L",
+      "Foot_L",
+      "Toe_L",
+      "UpperLeg_R",
+      "LowerLeg_R",
+      "Foot_R",
+      "Toe_R"
+    ]
+  },
+  "atlas": {
+    "grid": 4,
+    "eyes": [
+      "neutral",
+      "blink",
+      "happy",
+      "sad",
+      "angry",
+      "surprised",
+      "sleepy",
+      "worried",
+      "wink",
+      "look_left",
+      "look_right",
+      "smug",
+      "shocked",
+      "love",
+      "dizzy",
+      "cry"
+    ],
+    "mouth": [
+      "neutral",
+      "smile",
+      "grin",
+      "laugh",
+      "frown",
+      "flat",
+      "smirk",
+      "o",
+      "A",
+      "E",
+      "U",
+      "M",
+      "surprised",
+      "grit",
+      "wavy",
+      "tongue"
+    ],
+    "defaultEyes": "neutral",
+    "defaultMouth": "smile",
+    "meshes": [
+      "rosto_olhos",
+      "rosto_boca"
+    ],
+    "note": "O estúdio controla a célula do atlas e as expressões ao vivo. GLB abre com olhos neutros e sorriso; JSON conserva os eventos faciais."
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "duration": 4,
+      "label": "Parado (respirando)",
+      "loop": true,
+      "face": null,
+      "meta": {}
+    },
+    {
+      "name": "walk",
+      "duration": 1,
+      "label": "Andar",
+      "loop": true,
+      "face": null,
+      "meta": {}
+    },
+    {
+      "name": "run",
+      "duration": 0.64,
+      "label": "Correr",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "neutral",
+          "mouth": "E"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "wave",
+      "duration": 2.4,
+      "label": "Acenar",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "happy",
+          "mouth": "grin"
+        },
+        {
+          "t": 1.2,
+          "eyes": "neutral",
+          "mouth": "smile"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "talk",
+      "duration": 4,
+      "label": "Conversar (gestos + fala)",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "neutral",
+          "talk": true
+        },
+        {
+          "t": 1.8,
+          "eyes": "happy",
+          "talk": true
+        },
+        {
+          "t": 2.4,
+          "eyes": "neutral",
+          "talk": true
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "jump",
+      "duration": 1.4,
+      "label": "Pular",
+      "loop": false,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "neutral",
+          "mouth": "M"
+        },
+        {
+          "t": 0.45,
+          "eyes": "happy",
+          "mouth": "laugh"
+        },
+        {
+          "t": 1.1,
+          "eyes": "happy",
+          "mouth": "grin"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "cheer",
+      "duration": 1.6,
+      "label": "Comemorar",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "happy",
+          "mouth": "laugh"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "sad",
+      "duration": 4,
+      "label": "Triste",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "sad",
+          "mouth": "frown"
+        },
+        {
+          "t": 2.6,
+          "eyes": "blink",
+          "mouth": "frown"
+        },
+        {
+          "t": 2.8,
+          "eyes": "sad",
+          "mouth": "frown"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "think",
+      "duration": 4,
+      "label": "Pensar (mão no queixo)",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "look_right",
+          "mouth": "flat"
+        },
+        {
+          "t": 1.6,
+          "eyes": "neutral",
+          "mouth": "M"
+        },
+        {
+          "t": 3,
+          "eyes": "look_right",
+          "mouth": "flat"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "point",
+      "duration": 2,
+      "label": "Apontar",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "neutral",
+          "mouth": "o"
+        },
+        {
+          "t": 0.4,
+          "eyes": "surprised",
+          "mouth": "grin"
+        },
+        {
+          "t": 1.6,
+          "eyes": "neutral",
+          "mouth": "smile"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "dance",
+      "duration": 1.6,
+      "label": "Dançar",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "happy",
+          "mouth": "grin"
+        },
+        {
+          "t": 0.8,
+          "eyes": "wink",
+          "mouth": "tongue"
+        },
+        {
+          "t": 1.2,
+          "eyes": "happy",
+          "mouth": "grin"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "nod_yes",
+      "duration": 1.4,
+      "label": "Sim (acenar com a cabeça)",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "happy",
+          "mouth": "smile"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "shake_no",
+      "duration": 1.4,
+      "label": "Não (balançar a cabeça)",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "sleepy",
+          "mouth": "frown"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "sit",
+      "duration": 4,
+      "label": "Sentado",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "neutral",
+          "mouth": "smile"
+        }
+      ],
+      "meta": {
+        "needsSeat": true
+      }
+    },
+    {
+      "name": "look_around",
+      "duration": 4,
+      "label": "Olhar em volta",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "neutral",
+          "mouth": "flat"
+        },
+        {
+          "t": 0.5,
+          "eyes": "look_left",
+          "mouth": "o"
+        },
+        {
+          "t": 2.2,
+          "eyes": "look_right",
+          "mouth": "flat"
+        },
+        {
+          "t": 3.6,
+          "eyes": "neutral",
+          "mouth": "flat"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "surprised",
+      "duration": 1.8,
+      "label": "Susto",
+      "loop": false,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "neutral",
+          "mouth": "neutral"
+        },
+        {
+          "t": 0.12,
+          "eyes": "shocked",
+          "mouth": "surprised"
+        },
+        {
+          "t": 1.2,
+          "eyes": "surprised",
+          "mouth": "o"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "angry",
+      "duration": 1.6,
+      "label": "Bravo (pisando forte)",
+      "loop": true,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "angry",
+          "mouth": "grit"
+        }
+      ],
+      "meta": {}
+    },
+    {
+      "name": "shrug",
+      "duration": 1.8,
+      "label": "Dar de ombros",
+      "loop": false,
+      "face": [
+        {
+          "t": 0,
+          "eyes": "neutral",
+          "mouth": "flat"
+        },
+        {
+          "t": 0.3,
+          "eyes": "smug",
+          "mouth": "smirk"
+        },
+        {
+          "t": 1.4,
+          "eyes": "neutral",
+          "mouth": "flat"
+        }
+      ],
+      "meta": {}
+    }
+  ]
+}

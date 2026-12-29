@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-06T00:32:42.499Z",
+  "files": [
+    {
+      "path": "assets/v2_trellis/export_revisado/rafa.glb",
+      "sha256": "477d837857d3d0e0120db50e9564273d4934779803759cacc796d123a589c944"
+    },
+    {
+      "path": "assets/v2_trellis/export_revisado/lua.glb",
+      "sha256": "1794ab2234dc260fa1481c7f66feda3b1ee4e7a8565d1f5518580b3c26668c64"
+    },
+    {
+      "path": "assets/v2_trellis/export_revisado/beto.glb",
+      "sha256": "076b1d0d144c3d084631ea8ad54c15e3b30ae4733b959c556c749b5eec06eaf5"
+    },
+    {
+      "path": "assets/v2_trellis/export_revisado/cida.glb",
+      "sha256": "abd1e5bc8c88cfc81f0caf744da105564daf9f84266b7a0bc6fce3cc1ae389c7"
+    },
+    {
+      "path": "assets/v2_trellis/export_revisado/kai.glb",
+      "sha256": "a0a1f2fa73697c6308a399b92e4ede4a94a4a1f34aa8d7f1cad8160553ee42e1"
+    },
+    {
+      "path": "src/v2/anatomicalSkin.js",
+      "sha256": "77a493dac793c9f90d47fe472d7db04347e1956558fb3fc3832100eb563d7294"
+    },
+    {
+      "path": "src/v2/cleanAlbedo.js",
+      "sha256": "7b5b58629d821bd41f25645411ad44e4a489526c86082c3b4fc2a7489fb64a97"
+    },
+    {
+      "path": "src/v2/conditionWeights.js",
+      "sha256": "5eabbe7a042f651128141a908166e3c3a65f74428f0c9220e3cec7850341b194"
+    },
+    {
+      "path": "src/v2/faceCalibration.js",
+      "sha256": "523beb366f5cab39aa33970373e734a802663c53b7698f785e822f009fd62915"
+    },
+    {
+      "path": "src/v2/projectTexture.js",
+      "sha256": "23f49faa0425bbaa92b2965081beb0bfed75d5c6506d51a0e3ab474811e3fd05"
+    },
+    {
+      "path": "src/v2/qualityProfiles.js",
+      "sha256": "e481021dc5f5e66bd0783be5411d90dd0a5b3dbcbed5db1c17332e43c940c7d9"
+    },
+    {
+      "path": "src/v2/refinedCharacter.js",
+      "sha256": "01b4056c150f16f6b2135920dc171e0aacd2b45d20728f0e33276154a0805b28"
+    },
+    {
+      "path": "src/v2/repairGeometry.js",
+      "sha256": "727edd811d2072706e4ead451eda51a70954922b58d765f97e34e5ea63a2df39"
+    },
+    {
+      "path": "src/v2/trellis.js",
+      "sha256": "cfc57ddb14b5a5c6117cc08d7e9da8c8f4935222ab1c291eed0a2c2540dce01d"
+    },
+    {
+      "path": "src/preview/main.js",
+      "sha256": "cbaf61034b323b76d00aae264c77516599c595dc870b9d633a5348d4320cc2e1"
+    },
+    {
+      "path": "src/preview/review.js",
+      "sha256": "e426e5ee127c08b0146da25574d7fde2a4f1d283cf105e8b12c6f3c2fda3dfd9"
+    },
+    {
+      "path": "src/preview/validateCharacters.js",
+      "sha256": "b76894b43d3466cab43828b63b2e39574565a3a7f3ff04a1a506ffc2230b807a"
+    },
+    {
+      "path": "src/anim/clips.js",
+      "sha256": "91639738750a368347da4a7add871048c5e03479d68e8d1a3ca6adef2c3c5e51"
+    }
+  ],
+  "models": [
+    {
+      "id": "rafa",
+      "bytes": 8027932,
+      "vertices": 76112,
+      "joints": 43,
+      "clips": 18,
+      "sha256": "477d837857d3d0e0120db50e9564273d4934779803759cacc796d123a589c944"
+    },
+    {
+      "id": "lua",
+      "bytes": 5762340,
+      "vertices": 55667,
+      "joints": 43,
+      "clips": 18,
+      "sha256": "1794ab2234dc260fa1481c7f66feda3b1ee4e7a8565d1f5518580b3c26668c64"
+    },
+    {
+      "id": "beto",
+      "bytes": 7039740,
+      "vertices": 73131,
+      "joints": 43,
+      "clips": 18,
+      "sha256": "076b1d0d144c3d084631ea8ad54c15e3b30ae4733b959c556c749b5eec06eaf5"
+    },
+    {
+      "id": "cida",
+      "bytes": 7493576,
+      "vertices": 79179,
+      "joints": 43,
+      "clips": 18,
+      "sha256": "abd1e5bc8c88cfc81f0caf744da105564daf9f84266b7a0bc6fce3cc1ae389c7"
+    },
+    {
+      "id": "kai",
+      "bytes": 8109844,
+      "vertices": 76878,
+      "joints": 43,
+      "clips": 18,
+      "sha256": "a0a1f2fa73697c6308a399b92e4ede4a94a4a1f34aa8d7f1cad8160553ee42e1"
+    }
+  ]
+}

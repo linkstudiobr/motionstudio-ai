@@ -1,0 +1,991 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 2,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "missing_gsap_script",
+        "severity": "error",
+        "message": "Composition uses GSAP but no GSAP script is loaded. The animation will not run.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\placas-google-avaliacao\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add <script src=\"https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js\"></script> before your animation script."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s1-star5\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s1-star5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\placas-google-avaliacao\\compositions\\scene01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 1.6s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s2-glow-ring\" for scale, opacity between 1.10s and 1.20s.",
+        "selector": "#s2-glow-ring",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\placas-google-avaliacao\\compositions\\scene02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s2-plaque\" for rotationY between 1.00s and 1.10s.",
+        "selector": "#s2-plaque",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\placas-google-avaliacao\\compositions\\scene02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_css_transform_conflict",
+        "severity": "error",
+        "message": "\"#s4-plaque-center\" has CSS `transform: translate(-50%, -50%)` and a GSAP tween animates y. GSAP will overwrite the full CSS transform, discarding any translateX(-50%) centering or CSS scale value.",
+        "selector": "#s4-plaque-center",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\placas-google-avaliacao\\compositions\\scene04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Remove `transform: translate(-50%, -50%)` from CSS and replace with GSAP properties: xPercent: -50, yPercent: -50. Example: tl.fromTo('#s4-plaque-center', { xPercent: -50, yPercent: -50 }, { xPercent: -50, yPercent: -50, ...yourAnimation }). tl.fromTo is exempt from this rule."
+      }
+    ],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 2,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "console_error",
+        "severity": "error",
+        "message": "Error: <path> attribute d: Expected path command, \"….7-11.8-8.7H12.8\\u003C/path\\u003E\\u003C/svg\\u003E\\n  …\".",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "42",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-motion-blur": "on"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:58395/",
+        "line": 2940
+      },
+      {
+        "code": "page_error",
+        "severity": "error",
+        "message": "Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "42",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-motion-blur": "on"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "motion_blur_no_movers",
+        "severity": "info",
+        "message": "data-motion-blur=\"on\" is set but nothing in the composition moves fast enough to blur, so it has no effect",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "42",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-motion-blur": "on"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "fixHint": "animate an element's transform or position by 2+ px per frame; if the motion is set from a timeline callback (onUpdate, render(t)), add data-motion-blur-events=\"on\"; otherwise drop data-motion-blur"
+      }
+    ]
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 39.888,
+        "selector": "#s6-cta-main",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 237.45,
+          "top": 1417.83,
+          "right": 842.53,
+          "bottom": 1602.61,
+          "width": 605.08,
+          "height": 184.78
+        },
+        "containerSelector": "#s6-wa-btn > span:nth-of-type(1)",
+        "text": "FALE COM A LINKSTUDIO E FAÇA SEU PEDIDO!",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene06.html",
+        "bbox": {
+          "x": 237.45,
+          "y": 1417.83,
+          "width": 605.08,
+          "height": 184.78
+        },
+        "firstSeen": 39.888,
+        "lastSeen": 42,
+        "occurrences": 10,
+        "heldMs": 2112.000000000002,
+        "times": [
+          39.888,
+          40.123,
+          40.358,
+          40.592,
+          40.827,
+          41.061,
+          41.296,
+          41.531,
+          41.765,
+          42
+        ]
+      }
+    ],
+    "duration": 42,
+    "samples": [
+      2.333,
+      7,
+      11.667,
+      16.333,
+      21,
+      25.667,
+      30.333,
+      35,
+      39.667
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.62:1; WCAG AA requires 4.5:1.",
+        "text": "★★★★★",
+        "fg": "rgb(251,188,4)",
+        "bg": "rgb(26,86,219)",
+        "ratio": 3.62,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(253,217,111)",
+        "large": false,
+        "selector": "div > div:nth-of-type(3) > div > div:nth-of-type(6) > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene03.html",
+        "bbox": {
+          "x": 494.171875,
+          "y": 1336.3125,
+          "width": 91.640625,
+          "height": 30
+        },
+        "time": 21,
+        "times": [
+          21
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.71:1; WCAG AA requires 4.5:1.",
+        "text": "★★★★★",
+        "fg": "rgb(251,188,4)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 1.71,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(150,112,2)",
+        "large": false,
+        "selector": "div > div:nth-of-type(3) > div > div:nth-of-type(10) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene03.html",
+        "bbox": {
+          "x": 887.5,
+          "y": 1287.984375,
+          "width": 84.984375,
+          "height": 18
+        },
+        "time": 21,
+        "times": [
+          21
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.54:1; WCAG AA requires 4.5:1.",
+        "text": "Toque nas estrelas para avaliar",
+        "fg": "rgb(156,163,175)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.54,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(114,119,128)",
+        "large": false,
+        "selector": "div > div:nth-of-type(3) > div > div:nth-of-type(10) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene03.html",
+        "bbox": {
+          "x": 869.296875,
+          "y": 1309.984375,
+          "width": 121.40625,
+          "height": 10
+        },
+        "time": 21,
+        "times": [
+          21
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.56:1; WCAG AA requires 4.5:1.",
+        "text": "PUBLICAR",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(66,133,244)",
+        "ratio": 3.56,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(33,33,33)",
+        "large": false,
+        "selector": "div > div:nth-of-type(3) > div > div:nth-of-type(10) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(7) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene03.html",
+        "bbox": {
+          "x": 911.046875,
+          "y": 1378.484375,
+          "width": 37.90625,
+          "height": 9
+        },
+        "time": 21,
+        "times": [
+          21
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.62:1; WCAG AA requires 4.5:1.",
+        "text": "★★★★★",
+        "fg": "rgb(251,188,4)",
+        "bg": "rgb(26,86,219)",
+        "ratio": 3.62,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(253,217,111)",
+        "large": false,
+        "selector": "div > div:nth-of-type(4) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene04.html",
+        "bbox": {
+          "x": 502.5,
+          "y": 893,
+          "width": 74.984375,
+          "height": 24
+        },
+        "time": 30.333,
+        "times": [
+          30.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.92:1; WCAG AA requires 4.5:1.",
+        "text": "2",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(234,67,53)",
+        "ratio": 3.92,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(24,24,24)",
+        "large": false,
+        "selector": "div > div:nth-of-type(4) > div > div:nth-of-type(5) > div > div > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene04.html",
+        "bbox": {
+          "x": 743,
+          "y": 175,
+          "width": 36,
+          "height": 36
+        },
+        "time": 30.333,
+        "times": [
+          30.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.71:1; WCAG AA requires 4.5:1.",
+        "text": "3",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(251,188,4)",
+        "ratio": 1.71,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(83,83,83)",
+        "large": false,
+        "selector": "div > div:nth-of-type(4) > div > div:nth-of-type(6) > div > div > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene04.html",
+        "bbox": {
+          "x": 103,
+          "y": 1487.328125,
+          "width": 36,
+          "height": 36
+        },
+        "time": 30.333,
+        "times": [
+          30.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.06:1; WCAG AA requires 4.5:1.",
+        "text": "4",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(52,168,83)",
+        "ratio": 3.06,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(45,45,45)",
+        "large": false,
+        "selector": "div > div:nth-of-type(4) > div > div:nth-of-type(7) > div > div > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene04.html",
+        "bbox": {
+          "x": 743,
+          "y": 1538.015625,
+          "width": 36,
+          "height": 36
+        },
+        "time": 30.333,
+        "times": [
+          30.333
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.62:1; WCAG AA requires 4.5:1.",
+        "text": "★★★★★",
+        "fg": "rgb(251,188,4)",
+        "bg": "rgb(26,86,219)",
+        "ratio": 3.62,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(253,217,111)",
+        "large": false,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(11) > div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene06.html",
+        "bbox": {
+          "x": 390.7293701171875,
+          "y": 545.1123046875,
+          "width": 59.495849609375,
+          "height": 23.02142333984375
+        },
+        "time": 39.667,
+        "times": [
+          39.667
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      2.333,
+      11.667,
+      21,
+      30.333,
+      39.667
+    ],
+    "checked": 53,
+    "passed": 44
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 6 text elements stay under it for 0.5 s or more, the smallest \"AZUL\" at 11 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "AZUL",
+        "selector": "#s2-vars-inner > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene02.html",
+        "bbox": {
+          "x": 360.77,
+          "y": 1728,
+          "width": 31.13,
+          "height": 14
+        },
+        "time": 9.5,
+        "times": [
+          7,
+          7,
+          7,
+          9.5,
+          9.5,
+          9.5
+        ],
+        "fontPx": 11,
+        "floorPx": 28,
+        "seconds": 3.5,
+        "elements": [
+          {
+            "selector": "#s2-vars-inner > div:nth-of-type(1)",
+            "text": "AZUL",
+            "fontPx": 11,
+            "time": 9.5,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s2-vars-inner > div:nth-of-type(3)",
+            "text": "PRETO",
+            "fontPx": 11,
+            "time": 9.5,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s2-nfc-label",
+            "text": "Aproxime ocelular (NFC)",
+            "fontPx": 13,
+            "time": 7,
+            "seconds": 6
+          },
+          {
+            "selector": "#s2-plaque-top > div:nth-of-type(3)",
+            "text": "Sua opinião é muitoimportante para nós",
+            "fontPx": 16,
+            "time": 7,
+            "seconds": 6
+          },
+          {
+            "selector": "#s2-plaque-top > div:nth-of-type(2)",
+            "text": "Avalie nossa empresano Google!",
+            "fontPx": 20,
+            "time": 7,
+            "seconds": 6
+          },
+          {
+            "selector": "#s2-vars-inner > div:nth-of-type(4)",
+            "text": "2 cores disponíveis",
+            "fontPx": 22,
+            "time": 9.5,
+            "seconds": 3.5
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.88 s (14.50–18.38 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 14.5,
+        "seconds": 3.875,
+        "floorSeconds": 3,
+        "until": 18.375
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"Sua avaliação ajuda outraspessoas a d...\" at 7 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Sua avaliação ajuda outraspessoas a descobrir o negócio",
+        "selector": "#s3-phone-review > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene03.html",
+        "bbox": {
+          "x": 877.63,
+          "y": 1265.8,
+          "width": 104.73,
+          "height": 18.09
+        },
+        "time": 14.5,
+        "times": [
+          13,
+          14,
+          14,
+          14.5,
+          14.5,
+          14.5,
+          14.5,
+          18.5,
+          18.5
+        ],
+        "fontPx": 7,
+        "floorPx": 28,
+        "seconds": 8.5,
+        "elements": [
+          {
+            "selector": "#s3-phone-review > div:nth-of-type(2)",
+            "text": "Sua avaliação ajuda outraspessoas a descobrir o negócio",
+            "fontPx": 7,
+            "time": 14.5,
+            "seconds": 8.5
+          },
+          {
+            "selector": "#s3-phone-review > div:nth-of-type(7) > span:nth-of-type(1)",
+            "text": "PUBLICAR",
+            "fontPx": 7,
+            "time": 14.5,
+            "seconds": 8.5
+          },
+          {
+            "selector": "#s3-phone-review > div:nth-of-type(4)",
+            "text": "Toque nas estrelas para avaliar",
+            "fontPx": 8,
+            "time": 14.5,
+            "seconds": 8.5
+          },
+          {
+            "selector": "#s3-phone-review > div:nth-of-type(1)",
+            "text": "Avalie este estabelecimento",
+            "fontPx": 9,
+            "time": 14.5,
+            "seconds": 8.5
+          },
+          {
+            "selector": "#s3-plaque-top-mini > div:nth-of-type(2)",
+            "text": "Avalie noGoogle!",
+            "fontPx": 14,
+            "time": 13,
+            "seconds": 10
+          },
+          {
+            "selector": "#s3-nfc-badge",
+            "text": "NFC: Aproximou, Acessou.",
+            "fontPx": 26,
+            "time": 14,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s3-step-nfc-inner > div:nth-of-type(2)",
+            "text": "O cliente aproximao celular da plaquinha.",
+            "fontPx": 26,
+            "time": 14,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s3-qr-badge",
+            "text": "QR Code: Escaneou, Acessou.",
+            "fontPx": 26,
+            "time": 18.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s3-step-qr-inner > div:nth-of-type(2)",
+            "text": "O cliente escaneia o códigocom a câmera do celular.",
+            "fontPx": 26,
+            "time": 18.5,
+            "seconds": 4.5
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.38 s (18.50–22.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 18.5,
+        "seconds": 4.375,
+        "floorSeconds": 3,
+        "until": 22.875
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 13 text elements stay under it for 0.5 s or more, the smallest \"Avalie noGoogle!\" at 12 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Avalie noGoogle!",
+        "selector": "#s4-pc-top > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene04.html",
+        "bbox": {
+          "x": 511.2,
+          "y": 923,
+          "width": 57.58,
+          "height": 30
+        },
+        "time": 24.5,
+        "times": [
+          24.5,
+          25,
+          25,
+          25,
+          26.25,
+          26.25,
+          26.25,
+          27.5,
+          27.5,
+          27.5,
+          28.625,
+          28.625,
+          28.625
+        ],
+        "fontPx": 12,
+        "floorPx": 28,
+        "seconds": 7.5,
+        "elements": [
+          {
+            "selector": "#s4-pc-top > div:nth-of-type(2)",
+            "text": "Avalie noGoogle!",
+            "fontPx": 12,
+            "time": 24.5,
+            "seconds": 7.5
+          },
+          {
+            "selector": "#s4-b1-inner > div:nth-of-type(1)",
+            "text": "1",
+            "fontPx": 18,
+            "time": 25,
+            "seconds": 7
+          },
+          {
+            "selector": "#s4-b1-inner > div:nth-of-type(4)",
+            "text": "O cliente acessa a avaliação sem precisar procurar o negócio.",
+            "fontPx": 18,
+            "time": 25,
+            "seconds": 7
+          },
+          {
+            "selector": "#s4-b2-inner > div:nth-of-type(1)",
+            "text": "2",
+            "fontPx": 18,
+            "time": 26.25,
+            "seconds": 5.75
+          },
+          {
+            "selector": "#s4-b2-inner > div:nth-of-type(4)",
+            "text": "Facilita o momento de pedir uma avaliação após um bom atendimento.",
+            "fontPx": 18,
+            "time": 26.25,
+            "seconds": 5.75
+          },
+          {
+            "selector": "#s4-b3-inner > div:nth-of-type(1)",
+            "text": "3",
+            "fontPx": 18,
+            "time": 27.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s4-b3-inner > div:nth-of-type(4)",
+            "text": "Avaliações reais ajudam novos clientes a confiar no seu negócio.",
+            "fontPx": 18,
+            "time": 27.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s4-b4-inner > div:nth-of-type(1)",
+            "text": "4",
+            "fontPx": 18,
+            "time": 28.625,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-b4-inner > div:nth-of-type(4)",
+            "text": "Coloque no balcão, recepção ou mesa. Pronto para usar.",
+            "fontPx": 18,
+            "time": 28.625,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-b1-inner > div:nth-of-type(3)",
+            "text": "MAIS FACILIDADE",
+            "fontPx": 24,
+            "time": 25,
+            "seconds": 7
+          },
+          {
+            "selector": "#s4-b2-inner > div:nth-of-type(3)",
+            "text": "MAIS OPORTUNIDADES",
+            "fontPx": 24,
+            "time": 26.25,
+            "seconds": 5.75
+          },
+          {
+            "selector": "#s4-b3-inner > div:nth-of-type(3)",
+            "text": "MAIS CREDIBILIDADE",
+            "fontPx": 24,
+            "time": 27.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s4-b4-inner > div:nth-of-type(3)",
+            "text": "MAIS PRATICIDADE",
+            "fontPx": 24,
+            "time": 28.625,
+            "seconds": 3.375
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.25 s (28.63–31.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 28.625,
+        "seconds": 3.25,
+        "floorSeconds": 3,
+        "until": 31.875
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 7 text elements stay under it for 0.5 s or more, the smallest \"Avalie noGoogle!\" at 11 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Avalie noGoogle!",
+        "selector": "#s5-p-top > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene05.html",
+        "bbox": {
+          "x": 513.61,
+          "y": 1358.7,
+          "width": 52.78,
+          "height": 28.3
+        },
+        "time": 32,
+        "times": [
+          32,
+          32.875,
+          32.875,
+          32.875,
+          32.875,
+          32.875,
+          32.875
+        ],
+        "fontPx": 11,
+        "floorPx": 28,
+        "seconds": 5,
+        "elements": [
+          {
+            "selector": "#s5-p-top > div:nth-of-type(2)",
+            "text": "Avalie noGoogle!",
+            "fontPx": 11,
+            "time": 32,
+            "seconds": 5
+          },
+          {
+            "selector": "#s5-tag1",
+            "text": "Barbearia",
+            "fontPx": 22,
+            "time": 32.875,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#s5-tag2",
+            "text": "Salão de Beleza",
+            "fontPx": 22,
+            "time": 32.875,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#s5-tag3",
+            "text": "Restaurante",
+            "fontPx": 22,
+            "time": 32.875,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#s5-tag4",
+            "text": "Clínica",
+            "fontPx": 22,
+            "time": 32.875,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#s5-tag5",
+            "text": "Loja",
+            "fontPx": 22,
+            "time": 32.875,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#s5-tag6",
+            "text": "Recepção",
+            "fontPx": 22,
+            "time": 32.875,
+            "seconds": 4.125
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"Avalie noGoogle!\" at 10 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Avalie noGoogle!",
+        "selector": "div.s6-pt.s6-pt-blue > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene06.html",
+        "bbox": {
+          "x": 397.62,
+          "y": 570.41,
+          "width": 48.77,
+          "height": 29.01
+        },
+        "time": 37.5,
+        "times": [
+          37.5,
+          37.5,
+          40.5
+        ],
+        "fontPx": 10,
+        "floorPx": 28,
+        "seconds": 4.5,
+        "elements": [
+          {
+            "selector": "div.s6-pt.s6-pt-blue > div:nth-of-type(2)",
+            "text": "Avalie noGoogle!",
+            "fontPx": 10,
+            "time": 37.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s6-pt.s6-pt-black > div:nth-of-type(2)",
+            "text": "Avalie noGoogle!",
+            "fontPx": 10,
+            "time": 37.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s6-logo-label",
+            "text": "linkstudio.com.br",
+            "fontPx": 22,
+            "time": 40.5,
+            "seconds": 1.5
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 336
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

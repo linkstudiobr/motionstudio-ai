@@ -1,0 +1,860 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "console_warning",
+        "severity": "warning",
+        "message": "GSAP target #s3-subtitle not found. https://gsap.com",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "220",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js",
+        "line": 9
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 2,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 36.667,
+        "selector": "div.s2-broken-marker",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1416.93,
+          "top": 797.04,
+          "right": 1445.45,
+          "bottom": 825.56,
+          "width": 28.52,
+          "height": 28.52
+        },
+        "containerSelector": "#s2-card3 > div:nth-of-type(5)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1261,
+          "top": 806.3,
+          "right": 1659,
+          "bottom": 816.3,
+          "width": 398,
+          "height": 10
+        },
+        "overflow": {
+          "top": 9.26,
+          "bottom": 9.26
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene02.html",
+        "bbox": {
+          "x": 1416.93,
+          "y": 797.04,
+          "width": 28.52,
+          "height": 28.52
+        },
+        "firstSeen": 36.667,
+        "lastSeen": 36.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          36.667
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 61.111,
+        "selector": "#s3-g3 > div:nth-of-type(1) > svg:nth-of-type(1) > path:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 941.67,
+          "top": 529.29,
+          "right": 986.47,
+          "bottom": 566.83,
+          "width": 44.81,
+          "height": 37.54
+        },
+        "containerSelector": "#s3-g3 > div:nth-of-type(1) > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 938,
+          "top": 526.5,
+          "right": 982,
+          "bottom": 570.5,
+          "width": 44,
+          "height": 44
+        },
+        "overflow": {
+          "right": 4.47
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene03.html",
+        "bbox": {
+          "x": 941.67,
+          "y": 529.29,
+          "width": 44.81,
+          "height": 37.54
+        },
+        "firstSeen": 61.111,
+        "lastSeen": 61.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          61.111
+        ]
+      }
+    ],
+    "duration": 220,
+    "samples": [
+      12.222,
+      36.667,
+      61.111,
+      85.556,
+      110,
+      134.444,
+      158.889,
+      183.333,
+      207.778
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      12.222,
+      61.111,
+      110,
+      158.889,
+      207.778
+    ],
+    "checked": 33,
+    "passed": 33
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"Caso 3 — Microsoft Learn\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Caso 3 — Microsoft Learn",
+        "selector": "#s1-badgeCase",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene01.html",
+        "bbox": {
+          "x": 827.92,
+          "y": 156.69,
+          "width": 284.16,
+          "height": 23
+        },
+        "time": 0.735,
+        "times": [
+          0.735,
+          13.222,
+          13.222,
+          13.222
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 17.996,
+        "elements": [
+          {
+            "selector": "#s1-badgeCase",
+            "text": "Caso 3 — Microsoft Learn",
+            "fontPx": 19,
+            "time": 0.735,
+            "seconds": 17.996
+          },
+          {
+            "selector": "#s1-pillarsBar > div:nth-of-type(1)",
+            "text": "Inclusão Real",
+            "fontPx": 21,
+            "time": 13.222,
+            "seconds": 5.509
+          },
+          {
+            "selector": "div.s1-pillar-item.purple",
+            "text": "Privacidade (LGPD)",
+            "fontPx": 21,
+            "time": 13.222,
+            "seconds": 5.509
+          },
+          {
+            "selector": "div.s1-pillar-item.blue",
+            "text": "Supervisão Humana",
+            "fontPx": 21,
+            "time": 13.222,
+            "seconds": 5.509
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.04 s (14.32–18.36 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 14.324,
+        "seconds": 4.04,
+        "floorSeconds": 3,
+        "until": 18.364
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 6 text elements stay under it for 0.5 s or more, the smallest \"Conteúdo denso sem nivelamento gera e...\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Conteúdo denso sem nivelamento gera excesso de carga cognitiva",
+        "selector": "#s2-card1 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene02.html",
+        "bbox": {
+          "x": 267.72,
+          "y": 689.38,
+          "width": 384.56,
+          "height": 43.8
+        },
+        "time": 24.975,
+        "times": [
+          24.975,
+          24.975,
+          29.382,
+          29.382,
+          34.524,
+          34.524
+        ],
+        "fontPx": 17,
+        "floorPx": 28,
+        "seconds": 20.935,
+        "elements": [
+          {
+            "selector": "#s2-card1 > div:nth-of-type(3)",
+            "text": "Conteúdo denso sem nivelamento gera excesso de carga cognitiva",
+            "fontPx": 17,
+            "time": 24.975,
+            "seconds": 20.935
+          },
+          {
+            "selector": "#s2-card2 > div:nth-of-type(3)",
+            "text": "Atividades básicas obrigatórias provocam sensação de estagnação",
+            "fontPx": 17,
+            "time": 29.382,
+            "seconds": 16.528
+          },
+          {
+            "selector": "#s2-card3 > div:nth-of-type(3)",
+            "text": "Falta de apoio e ritmo inflexível conduzem ao desengajamento precoce",
+            "fontPx": 17,
+            "time": 34.524,
+            "seconds": 11.386
+          },
+          {
+            "selector": "#s2-card1 > div:nth-of-type(2)",
+            "text": "Estudante Iniciante",
+            "fontPx": 22,
+            "time": 24.975,
+            "seconds": 20.935
+          },
+          {
+            "selector": "#s2-card2 > div:nth-of-type(2)",
+            "text": "Estudante com Experiência",
+            "fontPx": 22,
+            "time": 29.382,
+            "seconds": 16.528
+          },
+          {
+            "selector": "#s2-card3 > div:nth-of-type(2)",
+            "text": "Interrupção da Trilha",
+            "fontPx": 22,
+            "time": 34.524,
+            "seconds": 11.386
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 7 text elements stay under it for 0.5 s or more, the smallest \"Estudantes Universitários\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Estudantes Universitários",
+        "selector": "#s3-g1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene03.html",
+        "bbox": {
+          "x": 136.73,
+          "y": 612.65,
+          "width": 230.52,
+          "height": 24
+        },
+        "time": 48.848,
+        "times": [
+          48.848,
+          51.419,
+          53.99,
+          56.194,
+          58.765,
+          61.336,
+          61.336
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 17.996,
+        "elements": [
+          {
+            "selector": "#s3-g1 > div:nth-of-type(2)",
+            "text": "Estudantes Universitários",
+            "fontPx": 20,
+            "time": 48.848,
+            "seconds": 17.996
+          },
+          {
+            "selector": "#s3-g2 > div:nth-of-type(2)",
+            "text": "Transição de Carreira",
+            "fontPx": 20,
+            "time": 51.419,
+            "seconds": 15.425
+          },
+          {
+            "selector": "#s3-g3 > div:nth-of-type(2)",
+            "text": "Pessoas em Requalificação",
+            "fontPx": 20,
+            "time": 53.99,
+            "seconds": 12.854
+          },
+          {
+            "selector": "#s3-g4 > div:nth-of-type(2)",
+            "text": "Usuários com Deficiência",
+            "fontPx": 20,
+            "time": 56.194,
+            "seconds": 10.65
+          },
+          {
+            "selector": "#s3-g5 > div:nth-of-type(2)",
+            "text": "Conexão Limitada",
+            "fontPx": 20,
+            "time": 58.765,
+            "seconds": 8.079
+          },
+          {
+            "selector": "#s3-demandBanner",
+            "text": "Necessidade essencial:",
+            "fontPx": 21,
+            "time": 61.336,
+            "seconds": 5.508
+          },
+          {
+            "selector": "#s3-demandBanner > strong:nth-of-type(1)",
+            "text": "experiências adaptadas à realidade de cada pessoa",
+            "fontPx": 21,
+            "time": 61.336,
+            "seconds": 5.508
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"Aceitar recomendação\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Aceitar recomendação",
+        "selector": "#s4-btnAccept",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene04.html",
+        "bbox": {
+          "x": 659,
+          "y": 837.02,
+          "width": 162.47,
+          "height": 19
+        },
+        "time": 84.841,
+        "times": [
+          68.681,
+          69.783,
+          69.783,
+          75.292,
+          75.659,
+          76.027,
+          84.841,
+          85.209,
+          85.209,
+          85.576
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 12.12,
+        "elements": [
+          {
+            "selector": "#s4-btnAccept",
+            "text": "Aceitar recomendação",
+            "fontPx": 16,
+            "time": 84.841,
+            "seconds": 12.12
+          },
+          {
+            "selector": "#s4-btnOption",
+            "text": "Ver outra opção",
+            "fontPx": 16,
+            "time": 85.209,
+            "seconds": 11.752
+          },
+          {
+            "selector": "#s4-btnEdit",
+            "text": "Editar minha trilha",
+            "fontPx": 16,
+            "time": 85.209,
+            "seconds": 11.752
+          },
+          {
+            "selector": "#s4-btnHelp",
+            "text": "Pedir ajuda",
+            "fontPx": 16,
+            "time": 85.576,
+            "seconds": 11.385
+          },
+          {
+            "selector": "#s4-route1 > div:nth-of-type(1)",
+            "text": "Trilha Prática Rápida",
+            "fontPx": 17.87,
+            "time": 75.292,
+            "seconds": 21.669
+          },
+          {
+            "selector": "#s4-route2 > div:nth-of-type(1)",
+            "text": "Trilha Guiada Completa",
+            "fontPx": 17.9,
+            "time": 75.659,
+            "seconds": 21.302
+          },
+          {
+            "selector": "#s4-route3 > div:nth-of-type(1)",
+            "text": "Trilha Microlearning",
+            "fontPx": 17.92,
+            "time": 76.027,
+            "seconds": 20.934
+          },
+          {
+            "selector": "div.s4-diag-header",
+            "text": "Diagnóstico Inicial",
+            "fontPx": 20,
+            "time": 69.783,
+            "seconds": 27.178
+          },
+          {
+            "selector": "div.s4-panel-top-title",
+            "text": "Trilhas Adaptáveis Sugeridas",
+            "fontPx": 22,
+            "time": 69.783,
+            "seconds": 27.178
+          },
+          {
+            "selector": "#s4-subTitle",
+            "text": "Um assistente de aprendizagem personalizado com autonomia e supervisão humana",
+            "fontPx": 26,
+            "time": 68.681,
+            "seconds": 28.28
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 7 text elements stay under it for 0.5 s or more, the smallest \"A IA analisa somente dados necessário...\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "A IA analisa somente dados necessários de desempenho e exercícios concluídos.",
+        "selector": "#s5-narrativeText",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene05.html",
+        "bbox": {
+          "x": 327,
+          "y": 873,
+          "width": 732.03,
+          "height": 24
+        },
+        "time": 99.9,
+        "times": [
+          98.798,
+          99.9,
+          100.634,
+          104.674,
+          110.184,
+          115.693,
+          121.202
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 29.015,
+        "elements": [
+          {
+            "selector": "#s5-narrativeText",
+            "text": "A IA analisa somente dados necessários de desempenho e exercícios concluídos.",
+            "fontPx": 20,
+            "time": 99.9,
+            "seconds": 29.015
+          },
+          {
+            "selector": "#s5-step1 > div:nth-of-type(2)",
+            "text": "1. Perfil",
+            "fontPx": 22.11,
+            "time": 100.634,
+            "seconds": 28.281
+          },
+          {
+            "selector": "#s5-step2 > div:nth-of-type(2)",
+            "text": "2. Desempenho",
+            "fontPx": 22.62,
+            "time": 104.674,
+            "seconds": 24.241
+          },
+          {
+            "selector": "#s5-step3 > div:nth-of-type(2)",
+            "text": "3. Análise IA",
+            "fontPx": 22.62,
+            "time": 110.184,
+            "seconds": 18.731
+          },
+          {
+            "selector": "#s5-step4 > div:nth-of-type(2)",
+            "text": "4. Recomendação",
+            "fontPx": 22.62,
+            "time": 115.693,
+            "seconds": 13.222
+          },
+          {
+            "selector": "#s5-step5 > div:nth-of-type(2)",
+            "text": "5. Escolha",
+            "fontPx": 23.05,
+            "time": 121.202,
+            "seconds": 7.713
+          },
+          {
+            "selector": "#s5-subTitle",
+            "text": "Fluxo horizontal: da declaração de objetivos à escolha soberana do estudante",
+            "fontPx": 26,
+            "time": 98.798,
+            "seconds": 30.117
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 15 text elements stay under it for 0.5 s or more, the smallest \"Legendas e transcrição\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Legendas e transcrição",
+        "selector": "#s6-ai1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene06.html",
+        "bbox": {
+          "x": 277.59,
+          "y": 548.5,
+          "width": 177.62,
+          "height": 20
+        },
+        "time": 132.955,
+        "times": [
+          130.751,
+          131.853,
+          132.955,
+          132.955,
+          133.322,
+          133.689,
+          138.831,
+          139.933,
+          139.933,
+          140.301,
+          140.301,
+          140.668,
+          140.668,
+          146.912,
+          146.912
+        ],
+        "fontPx": 17,
+        "floorPx": 28,
+        "seconds": 29.749,
+        "elements": [
+          {
+            "selector": "#s6-ai1",
+            "text": "Legendas e transcrição",
+            "fontPx": 17,
+            "time": 132.955,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#s6-ai2",
+            "text": "Fonte ajustável",
+            "fontPx": 17,
+            "time": 132.955,
+            "seconds": 29.749
+          },
+          {
+            "selector": "#s6-ai3",
+            "text": "Leitura simplificada",
+            "fontPx": 17,
+            "time": 133.322,
+            "seconds": 29.382
+          },
+          {
+            "selector": "#s6-ai4",
+            "text": "Conexão limitada (offline)",
+            "fontPx": 17,
+            "time": 133.689,
+            "seconds": 29.015
+          },
+          {
+            "selector": "#s6-er1 > div:nth-of-type(1)",
+            "text": "finalidade estrita, coleta mínima e transparência total.",
+            "fontPx": 17,
+            "time": 139.933,
+            "seconds": 22.771
+          },
+          {
+            "selector": "#s6-er1 > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Proteção de dados (LGPD):",
+            "fontPx": 17,
+            "time": 139.933,
+            "seconds": 22.771
+          },
+          {
+            "selector": "#s6-er2 > div:nth-of-type(1)",
+            "text": "sem vieses punitivos ou exclusões históricas.",
+            "fontPx": 17,
+            "time": 140.301,
+            "seconds": 22.403
+          },
+          {
+            "selector": "#s6-er2 > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Equidade algorítmica:",
+            "fontPx": 17,
+            "time": 140.301,
+            "seconds": 22.403
+          },
+          {
+            "selector": "#s6-er3 > div:nth-of-type(1)",
+            "text": "tutores e professores validam e orientam as rotas.",
+            "fontPx": 17,
+            "time": 140.668,
+            "seconds": 22.036
+          },
+          {
+            "selector": "#s6-er3 > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Supervisão humana:",
+            "fontPx": 17,
+            "time": 140.668,
+            "seconds": 22.036
+          },
+          {
+            "selector": "#s6-badgeNoFace",
+            "text": "Sem reconhecimento facial nem biometria",
+            "fontPx": 17.1,
+            "time": 146.912,
+            "seconds": 15.792
+          },
+          {
+            "selector": "#s6-badgeNoAuto",
+            "text": "Sem decisões automáticas definitivas",
+            "fontPx": 17.1,
+            "time": 146.912,
+            "seconds": 15.792
+          },
+          {
+            "selector": "div.s6-pillar-header.s6-header-purple > div:nth-of-type(1)",
+            "text": "Recursos de Acessibilidade",
+            "fontPx": 24,
+            "time": 131.853,
+            "seconds": 30.851
+          },
+          {
+            "selector": "div.s6-pillar-header.s6-header-green > div:nth-of-type(1)",
+            "text": "Conformidade e Governança",
+            "fontPx": 24,
+            "time": 138.831,
+            "seconds": 23.873
+          },
+          {
+            "selector": "#s6-subTitle",
+            "text": "Tecnologia com acessibilidade universal, proteção de dados e primazia humana",
+            "fontPx": 26,
+            "time": 130.751,
+            "seconds": 31.953
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 8 text elements stay under it for 0.5 s or more, the smallest \"Evolução Contínua de Habilidades\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Evolução Contínua de Habilidades",
+        "selector": "div.s7-cert-title",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene07.html",
+        "bbox": {
+          "x": 320,
+          "y": 641.49,
+          "width": 290.06,
+          "height": 23
+        },
+        "time": 167.846,
+        "times": [
+          164.541,
+          165.275,
+          165.643,
+          165.643,
+          166.01,
+          167.846,
+          171.886,
+          171.886
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 19.833,
+        "elements": [
+          {
+            "selector": "div.s7-cert-title",
+            "text": "Evolução Contínua de Habilidades",
+            "fontPx": 19,
+            "time": 167.846,
+            "seconds": 19.833
+          },
+          {
+            "selector": "#s7-rc1 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Menos Abandono",
+            "fontPx": 20,
+            "time": 165.275,
+            "seconds": 22.404
+          },
+          {
+            "selector": "#s7-rc2 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Melhor Desempenho",
+            "fontPx": 20,
+            "time": 165.643,
+            "seconds": 22.036
+          },
+          {
+            "selector": "#s7-rc3 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Mais Autonomia",
+            "fontPx": 20,
+            "time": 165.643,
+            "seconds": 22.036
+          },
+          {
+            "selector": "#s7-rc4 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Maior Acessibilidade",
+            "fontPx": 20,
+            "time": 166.01,
+            "seconds": 21.669
+          },
+          {
+            "selector": "#s7-ods4 > div:nth-of-type(2)",
+            "text": "Educação de Qualidade",
+            "fontPx": 20.24,
+            "time": 171.886,
+            "seconds": 15.793
+          },
+          {
+            "selector": "#s7-ods8 > div:nth-of-type(2)",
+            "text": "Trabalho Decente e Crescimento",
+            "fontPx": 20.24,
+            "time": 171.886,
+            "seconds": 15.793
+          },
+          {
+            "selector": "#s7-subTitle",
+            "text": "Menos evasão, mais autonomia e alinhamento estratégico com a Agenda 2030 da ONU",
+            "fontPx": 26,
+            "time": 164.541,
+            "seconds": 23.138
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.36700000000000443,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

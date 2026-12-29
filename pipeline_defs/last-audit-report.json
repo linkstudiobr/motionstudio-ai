@@ -1,0 +1,243 @@
+{
+  "timestamp": "2026-11-07T04:25:13.267Z",
+  "project_id": "linkstudio_film_60s",
+  "inspection_level": "FULL_TEMPORAL_ADAPTIVE_V5",
+  "sample_points_count": 29,
+  "global_score": 100,
+  "critical_errors": 0,
+  "gates": {
+    "gate_a": {
+      "name": "Gate A — Briefing & Direção de Arte",
+      "status": "PASS",
+      "score": 100,
+      "evidence": "Paleta nobre preto/dourado e tipografia validadas"
+    },
+    "gate_b": {
+      "name": "Gate B — Storyboard & Shot List",
+      "status": "PASS",
+      "score": 100,
+      "evidence": "6 shots mapeados com timing in/out exato"
+    },
+    "gate_c": {
+      "name": "Gate C — Primeira Cena & Referências",
+      "status": "PASS",
+      "score": 100,
+      "evidence": "Prancha 1080x1920 com ambos os braços e antebraços íntegros"
+    },
+    "gate_d": {
+      "name": "Gate D — Rough Cut & Dinâmica Temporal",
+      "status": "PASS",
+      "score": 100,
+      "evidence": "29 pontos amostrais sem jitter ou estiramento de malha"
+    },
+    "gate_e": {
+      "name": "Gate E — Pré-Render Técnico & Auditoria",
+      "status": "PASS",
+      "score": 100,
+      "evidence": "Assets e suíte de testes aprovados"
+    },
+    "gate_f": {
+      "name": "Gate F — Aprovação Humana & Render Final",
+      "status": "LOCKED",
+      "score": 0,
+      "evidence": "Pausado aguardando comando formal do usuário"
+    }
+  },
+  "audits": [
+    {
+      "skill": "character-body-integrity-auditor",
+      "status": "pass",
+      "severity": "critical",
+      "score": 100,
+      "rule": "Ambos os braços completos, cotovelos, antebraços sólidos e mãos conectadas sem lacunas",
+      "evidence": [
+        {
+          "metric": "execution_clean",
+          "value": "Exit code 0",
+          "logSnippet": "======================================================================\nSKILL: CHARACTER BODY INTEGRITY AUDITOR\n======================================="
+        }
+      ],
+      "impact": "Nenhum impacto adverso detectado.",
+      "fix": {
+        "safe": true,
+        "parameters": [],
+        "requires_approval": false
+      },
+      "revalidation": [
+        "character-body-integrity-auditor",
+        "preproduction-visual-gate"
+      ],
+      "durationMs": 59
+    },
+    {
+      "skill": "cross-scene-scale-consistency-auditor",
+      "status": "pass",
+      "severity": "critical",
+      "score": 100,
+      "rule": "Consistência de escala matemática entre cenas consecutivas e recorrentes (delta <= 5%)",
+      "evidence": [
+        {
+          "metric": "execution_clean",
+          "value": "Exit code 0",
+          "logSnippet": "======================================================================\nSKILL: CROSS SCENE SCALE CONSISTENCY AUDITOR\n=================================="
+        }
+      ],
+      "impact": "Nenhum impacto adverso detectado.",
+      "fix": {
+        "safe": true,
+        "parameters": [],
+        "requires_approval": false
+      },
+      "revalidation": [
+        "cross-scene-scale-consistency-auditor",
+        "preproduction-visual-gate"
+      ],
+      "durationMs": 54
+    },
+    {
+      "skill": "environment-and-set-continuity-auditor",
+      "status": "pass",
+      "severity": "critical",
+      "score": 100,
+      "rule": "Continuidade arquitetônica de espelhos, bancadas e piso em ambientes recorrentes",
+      "evidence": [
+        {
+          "metric": "execution_clean",
+          "value": "Exit code 0",
+          "logSnippet": "======================================================================\nSKILL: ENVIRONMENT AND SET CONTINUITY AUDITOR\n================================="
+        }
+      ],
+      "impact": "Nenhum impacto adverso detectado.",
+      "fix": {
+        "safe": true,
+        "parameters": [],
+        "requires_approval": false
+      },
+      "revalidation": [
+        "environment-and-set-continuity-auditor",
+        "preproduction-visual-gate"
+      ],
+      "durationMs": 56
+    },
+    {
+      "skill": "character-and-object-proportion-auditor",
+      "status": "pass",
+      "severity": "critical",
+      "score": 100,
+      "rule": "Proporção ergonômica entre humanos, móveis e ferramentas manuais",
+      "evidence": [
+        {
+          "metric": "execution_clean",
+          "value": "Exit code 0",
+          "logSnippet": "======================================================================\nSKILL: CHARACTER AND OBJECT PROPORTION AUDITOR\n================================"
+        }
+      ],
+      "impact": "Nenhum impacto adverso detectado.",
+      "fix": {
+        "safe": true,
+        "parameters": [],
+        "requires_approval": false
+      },
+      "revalidation": [
+        "character-and-object-proportion-auditor",
+        "preproduction-visual-gate"
+      ],
+      "durationMs": 53
+    },
+    {
+      "skill": "animation-deformation-and-frame-integrity-auditor",
+      "status": "pass",
+      "severity": "critical",
+      "score": 100,
+      "rule": "Ausência de estiramento de malha (rubber-banding) e variação suave de escala (<0.05/frame)",
+      "evidence": [
+        {
+          "metric": "execution_clean",
+          "value": "Exit code 0",
+          "logSnippet": "======================================================================\nSKILL: ANIMATION DEFORMATION AND FRAME INTEGRITY AUDITOR\n======================"
+        }
+      ],
+      "impact": "Nenhum impacto adverso detectado.",
+      "fix": {
+        "safe": true,
+        "parameters": [],
+        "requires_approval": false
+      },
+      "revalidation": [
+        "animation-deformation-and-frame-integrity-auditor",
+        "preproduction-visual-gate"
+      ],
+      "durationMs": 55
+    },
+    {
+      "skill": "scene-to-scene-visual-matcher",
+      "status": "pass",
+      "severity": "critical",
+      "score": 100,
+      "rule": "Coerência de cortes cinematográficos e progressão temporal cena a cena",
+      "evidence": [
+        {
+          "metric": "execution_clean",
+          "value": "Exit code 0",
+          "logSnippet": "======================================================================\nSKILL: SCENE TO SCENE VISUAL MATCHER\n=========================================="
+        }
+      ],
+      "impact": "Nenhum impacto adverso detectado.",
+      "fix": {
+        "safe": true,
+        "parameters": [],
+        "requires_approval": false
+      },
+      "revalidation": [
+        "scene-to-scene-visual-matcher",
+        "preproduction-visual-gate"
+      ],
+      "durationMs": 55
+    },
+    {
+      "skill": "audit-rendered-images",
+      "status": "pass",
+      "severity": "critical",
+      "score": 100,
+      "rule": "Comprovação de pixels reais em disco decodificados via FFmpeg rawvideo rgb24",
+      "evidence": [
+        {
+          "metric": "execution_clean",
+          "value": "Exit code 0",
+          "logSnippet": "================================================================================\n  AUDITOR VISUAL REAL DE PIXELS EM IMAGENS RENDERIZADAS (1080x1920)"
+        }
+      ],
+      "impact": "Nenhum impacto adverso detectado.",
+      "fix": {
+        "safe": true,
+        "parameters": [],
+        "requires_approval": false
+      },
+      "revalidation": [
+        "audit-rendered-images",
+        "preproduction-visual-gate"
+      ],
+      "durationMs": 319
+    }
+  ],
+  "assets": [
+    {
+      "id": "linkstudio_official_logo",
+      "path": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\Referencias\\logo.jpg",
+      "hash": "7d953ad56e0283cf333d6c32164396573f2e9592b87b8cd7f257622285952461",
+      "status": "valid"
+    },
+    {
+      "id": "voiceover_audio_track",
+      "path": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\public\\audio\\linkstudio_film\\narracao_completa.mp3",
+      "hash": "185eda0b058224101d1c8bc864c49e139ce27e7b70402b2b9e7170c2b25f09ca",
+      "status": "valid"
+    },
+    {
+      "id": "sound_effects_track",
+      "path": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\public\\audio\\linkstudio_film\\sfx_master_60s.wav",
+      "hash": "7072e0bfe5620f22f0df9bbb8b262fddb0116b2cb08b78dc50a1da4dcfc016d2",
+      "status": "valid"
+    }
+  ]
+}

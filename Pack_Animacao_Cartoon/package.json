@@ -1,0 +1,13 @@
+{
+  "name": "animacao-estilosa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Assets de personagens 3D com visual 2D (cel shader + contorno), rig universal e pack de animações",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "beto_regeneracao/beto_frente_com_nariz_93053.png"
+    }
+  },
+  "2": {
+    "class_type": "LoadBackgroundRemovalModel",
+    "inputs": {
+      "bg_removal_name": "birefnet.safetensors"
+    }
+  },
+  "3": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "bg_removal_model": [
+        "2",
+        0
+      ],
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "UltraTexPrep",
+    "inputs": {
+      "reference_image": [
+        "1",
+        0
+      ],
+      "reference_mask": [
+        "3",
+        0
+      ],
+      "mesh_path": "C:\\Users\\WillianIA\\Documents\\Animação estilosa claude\\processo_de_criacao\\Beto_regeneracao_IA\\04_modelos\\trellis_115_limpo\\trellis_beto_limpo_115_00001.glb",
+      "render_size": 4096,
+      "atlas_size": 4096,
+      "uv_mode": "keep_existing",
+      "reference_alignment": "fit_front_silhouette",
+      "mask_meaning": "foreground"
+    }
+  },
+  "30": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "4",
+        1
+      ],
+      "filename_prefix": "Beto_regeneracao/prep_normals"
+    }
+  },
+  "31": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "4",
+        2
+      ],
+      "filename_prefix": "Beto_regeneracao/prep_reference"
+    }
+  }
+}

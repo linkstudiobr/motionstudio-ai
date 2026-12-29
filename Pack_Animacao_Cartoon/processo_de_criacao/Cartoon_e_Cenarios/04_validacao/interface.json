@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-06",
+  "method": "Interação real com o estúdio no navegador integrado, usando controles visíveis",
+  "checks": [
+    {"action":"Buscar sofá","result":"Uma peça localizada"},
+    {"action":"Abrir a miniatura","result":"Modo peça isolada, ao lado de Rafa"},
+    {"action":"Usar na cena","result":"Composição restaurada e 13 peças presentes"},
+    {"action":"Editar posição X para 2,7 m","result":"Campo aceito e transformação aplicada"},
+    {"action":"Duplicar","result":"14 peças"},
+    {"action":"Desfazer","result":"13 peças"},
+    {"action":"Salvar composição","result":"assets/cenarios/cenas/composicao_1793987998747.json"},
+    {"action":"Trocar para sala de aula e reabrir a última composição","result":"Sala de casa restaurada com 13 peças"},
+    {"action":"Verificar console","result":"Sem erros observados"}
+  ],
+  "repair": "Os controles ficam desativados durante carregamentos e exportações para evitar que um clique dependente seja descartado antes de terminar a ação anterior.",
+  "pass": true
+}

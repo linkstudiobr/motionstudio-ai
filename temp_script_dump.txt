@@ -1,0 +1,401 @@
+<USER_REQUEST>
+# PROMPT PROFISSIONAL — VÍDEO PUBLICITÁRIO 3D
+## Plaquinhas Inteligentes de Avaliação Google — LinkStudio
+
+### 1. OBJETIVO DO PROJETO
+
+Criar um vídeo publicitário em animação 3D de alta qualidade para divulgar as plaquinhas inteligentes de avaliação do Google comercializadas pela LinkStudio.
+
+O vídeo deve apresentar o produto de maneira moderna, tecnológica, elegante e extremamente profissional, demonstrando visualmente como funciona, como é fácil utilizá-lo e como pode ajudar estabelecimentos comerciais a receberem mais avaliações de seus clientes.
+
+A ideia é fazer com que qualquer comerciante, independentemente do segmento, entenda imediatamente o funcionamento e perceba o valor do produto.
+
+**Duração desejada:** 75 a 90 segundos.
+
+**Formato principal:** vertical 9:16 (1080 × 1920), otimizado para Instagram Reels, TikTok, Facebook Reels e Status do WhatsApp.
+
+Também manter elementos importantes dentro de uma área segura para possibilitar uma versão quadrada 1:1 futuramente.
+
+### 2. REFERÊNCIAS VISUAIS OBRIGATÓRIAS
+
+Utilizar as duas imagens anexadas como referências oficiais do produto.
+
+Elas representam os dois modelos visuais da plaquinha:
+
+- Modelo com cabeçalho azul.
+- Modelo com cabeçalho preto.
+
+Preservar rigorosamente a identidade visual, os elementos gráficos e a disposição dos componentes presentes nas referências.
+
+**Características físicas obrigatórias:**
+
+- Plaquinha com formato retangular vertical.
+- Quatro cantos externos arredondados, sem pontas ou quinas vivas.
+- Bordas suaves e arredondadas, com acabamento físico de produto fabricado.
+- Espessura perceptível, mostrando que é uma placa física e não apenas uma impressão plana.
+- Superfície branca com acabamento premium.
+- Impressão UV com cores vivas, acabamento limpo e boa definição.
+- Cabeçalho azul ou preto, conforme o modelo utilizado.
+- Cinco estrelas amarelas na parte superior.
+- Texto central: "NÓS ADORARÍAMOS A SUA AVALIAÇÃO NO GOOGLE".
+- Faixa colorida inspirada nas cores do Google.
+- Logotipo Google centralizado na transição entre a parte superior e inferior.
+- Ilustração de aproximação do celular utilizando NFC.
+- QR Code localizado na parte inferior direita.
+
+**ATENÇÃO:** Não transformar a plaquinha em um cartão de papel, não utilizar bordas quadradas e não inventar outro formato. O produto precisa parecer uma plaquinha física real, com espessura, cantos arredondados e acabamento de qualidade.
+
+Não modificar o layout original, não trocar textos, não distorcer o logotipo e não inverter a posição dos elementos.
+
+O QR Code precisa permanecer fiel ao arquivo original e funcional. Não utilizar QR Codes inventados por inteligência artificial. Se necessário, aplicar o QR Code original como textura ou composição em pós-produção.
+
+### 3. DIREÇÃO DE ARTE E ESTILO
+
+O vídeo deve seguir uma estética de publicidade tecnológica premium, semelhante a comerciais de produtos eletrônicos e acessórios inteligentes.
+
+Características:
+
+- Modelagem 3D realista.
+- Iluminação de estúdio profissional.
+- Materiais com aparência física real.
+- Reflexos sutis e sombras realistas.
+- Câmeras cinematográficas com movimentos suaves.
+- Profundidade de campo.
+- Animações fluidas e bem sincronizadas.
+- Partículas luminosas discretas.
+- Transições modernas.
+- Interface de smartphone realista.
+- Elementos gráficos minimalistas.
+
+A identidade visual deve utilizar principalmente:
+
+- Azul intenso.
+- Branco.
+- Preto.
+- Amarelo das estrelas.
+- Cores da identidade Google.
+
+Evitar excesso de efeitos, explosões, partículas exageradas ou elementos futuristas que prejudiquem a compreensão do produto.
+
+O resultado deve transmitir confiança, praticidade, tecnologia e profissionalismo.
+
+---
+
+# 4. ROTEIRO COMPLETO — CENA POR CENA
+
+### CENA 01 — ABERTURA IMPACTANTE
+**Tempo: 0 a 8 segundos**
+
+Iniciar com um ambiente escuro, elegante e minimalista.
+
+Pequenos pontos de luz aparecem lentamente, revelando a silhueta de uma plaquinha.
+
+A câmera realiza um movimento cinematográfico em direção ao produto.
+
+A plaquinha surge girando suavemente em 3D, mostrando sua espessura, superfície, acabamento e principalmente seus quatro cantos arredondados.
+
+A iluminação percorre as bordas, destacando o acabamento físico.
+
+As cinco estrelas amarelas aparecem com uma animação sequencial, acompanhadas de um efeito sonoro delicado.
+
+Texto na tela:
+
+"SEU NEGÓCIO MERECE SER ENCONTRADO."
+
+Narração:
+
+"Hoje, a opinião dos seus clientes faz toda a diferença para o crescimento do seu negócio."
+
+### CENA 02 — APRESENTAÇÃO DO PRODUTO
+**Tempo: 8 a 18 segundos**
+
+Apresentar a plaquinha completamente de frente.
+
+A câmera aproxima-se lentamente, mostrando os detalhes da impressão, o logotipo Google, as estrelas e as instruções de utilização.
+
+Em seguida, realizar um movimento lateral em 3D, mostrando a espessura da placa e suas bordas arredondadas.
+
+A plaquinha deve ficar suspensa em um ambiente de estúdio branco, com sombras suaves.
+
+Apresentar os dois modelos em sequência: azul e preto.
+
+Narração:
+
+"Com as plaquinhas inteligentes da LinkStudio, seus clientes conseguem acessar sua página de avaliações do Google de maneira rápida, simples e prática."
+
+Texto na tela:
+
+"UMA SOLUÇÃO SIMPLES. UMA EXPERIÊNCIA INTELIGENTE."
+
+### CENA 03 — DEMONSTRAÇÃO DO NFC
+**Tempo: 18 a 35 segundos**
+
+Esta é uma das cenas mais importantes do vídeo.
+
+Criar uma simulação 3D realista de um estabelecimento comercial, como uma barbearia moderna.
+
+A plaquinha está posicionada sobre o balcão, próxima ao caixa.
+
+Um cliente termina seu atendimento e pega seu smartphone.
+
+A câmera acompanha o movimento da mão enquanto o celular se aproxima da região NFC da plaquinha.
+
+**A animação precisa mostrar claramente:**
+
+1. O celular sendo aproximado fisicamente da plaquinha.
+2. Uma pequena animação de ondas de transmissão saindo da região NFC.
+3. Um efeito luminoso discreto indicando a comunicação entre os dispositivos.
+4. O smartphone reconhecendo a aproximação.
+5. Uma notificação aparecendo na tela do celular.
+6. O cliente tocando na notificação.
+7. A abertura do navegador diretamente na página de avaliação do estabelecimento no Google.
+
+A leitura deve parecer instantânea e natural.
+
+Não mostrar o celular encostando no QR Code durante esta demonstração. Ele deve ser aproximado da região NFC indicada na arte.
+
+Narração:
+
+"Com a tecnologia NFC, basta aproximar o celular compatível da plaquinha para acessar o link de avaliação. Sem precisar digitar endereços ou procurar o estabelecimento."
+
+Texto na tela:
+
+"NFC — APROXIMOU, ACESSOU!"
+
+### CENA 04 — DEMONSTRAÇÃO DO QR CODE
+**Tempo: 35 a 49 segundos**
+
+Fazer uma transição cinematográfica para um enquadramento aproximado da parte inferior da plaquinha.
+
+A câmera destaca o QR Code.
+
+Outro cliente utiliza seu smartphone para abrir a câmera.
+
+Mostrar o celular apontando diretamente para o QR Code, respeitando a distância e o ângulo necessários para a leitura.
+
+Em seguida:
+
+1. A câmera do smartphone identifica o QR Code.
+2. Uma pequena indicação visual aparece na tela.
+3. O cliente toca na notificação do link.
+4. O navegador abre automaticamente a página de avaliação do Google.
+
+A interface do celular deve ser clara e realista.
+
+Narração:
+
+"E para quem prefere, também é possível utilizar o QR Code. Basta apontar a câmera do celular, escanear e acessar a avaliação."
+
+Texto na tela:
+
+"QR CODE — ESCANEOU, ACESSOU!"
+
+### CENA 05 — AVALIAÇÃO NO GOOGLE
+**Tempo: 49 a 62 segundos**
+
+Agora mostrar o smartphone em primeiro plano.
+
+A tela apresenta uma simulação visual de uma página de avaliação do estabelecimento no Google.
+
+Exibir:
+
+- Nome e identidade visual do estabelecimento.
+- Campo para avaliar a experiência.
+- Cinco estrelas amarelas.
+- Campo para escrever um comentário.
+- Botão de publicação.
+
+O dedo do cliente toca nas estrelas, selecionando cinco estrelas como exemplo de uma avaliação positiva.
+
+Depois, mostrar uma animação sutil de confirmação da publicação.
+
+**Importante:** A demonstração deve representar uma avaliação voluntária. O cliente deve ter liberdade para escolher sua nota e escrever sua opinião verdadeira.
+
+Narração:
+
+"Em poucos segundos, seu cliente chega diretamente à página do seu estabelecimento, onde pode avaliar o atendimento e compartilhar sua experiência."
+
+Texto na tela:
+
+"MAIS FACILIDADE PARA SEUS CLIENTES AVALIAREM."
+
+### CENA 06 — BENEFÍCIOS PARA QUALQUER COMÉRCIO
+**Tempo: 62 a 77 segundos**
+
+Criar uma sequência de ambientes comerciais diferentes, com transições rápidas e elegantes.
+
+Apresentar a mesma plaquinha sendo utilizada em diferentes estabelecimentos:
+
+1. Barbearia: plaquinha sobre o balcão de atendimento.
+2. Salão de beleza: cliente utilizando o celular próximo à recepção.
+3. Restaurante: plaquinha sobre uma mesa ou próximo ao caixa.
+4. Clínica: plaquinha na recepção.
+5. Loja: plaquinha próxima ao caixa.
+6. Oficina: plaquinha no balcão de atendimento.
+
+Cada ambiente deve ser construído em 3D, com identidade própria, mas mantendo a mesma qualidade visual.
+
+Mostrar que o produto não é exclusivo de um segmento.
+
+Narração:
+
+"Seja em uma barbearia, salão de beleza, restaurante, clínica, loja ou qualquer outro comércio, sua empresa pode facilitar o acesso às avaliações e incentivar seus clientes a compartilharem suas experiências."
+
+Textos que aparecem durante as transições:
+
+"BARBEARIAS"
+"SALÕES"
+"RESTAURANTES"
+"CLÍNICAS"
+"LOJAS"
+"E MUITO MAIS!"
+
+### CENA 07 — ENCERRAMENTO E CHAMADA PARA AÇÃO
+**Tempo: 77 a 90 segundos**
+
+Retornar ao ambiente de estúdio premium.
+
+As duas versões da plaquinha aparecem lado a lado, flutuando suavemente.
+
+A câmera realiza um movimento de aproximação e destaca novamente o NFC e o QR Code.
+
+As cinco estrelas aparecem na parte superior.
+
+O logotipo da LinkStudio surge com uma animação elegante.
+
+Apresentar uma composição final limpa, com o produto em destaque.
+
+Narração:
+
+"Facilite as avaliações, fortaleça sua presença no Google e ofereça uma experiência mais prática aos seus clientes. Plaquinhas inteligentes de avaliação Google. Uma solução da LinkStudio para o seu negócio."
+
+Texto final na tela:
+
+"TRANSFORME CADA ATENDIMENTO EM UMA OPORTUNIDADE DE AVALIAÇÃO."
+
+"PLAQUINHAS NFC + QR CODE"
+
+"LINKSTUDIO"
+
+"Entre em contato e peça a sua!"
+
+---
+
+# 5. ANIMAÇÕES ESPECIAIS OBRIGATÓRIAS
+
+Dar atenção especial às seguintes animações:
+
+**A. Plaquinha em 3D**
+
+- Rotação de 360 graus.
+- Aproximação cinematográfica.
+- Visualização da espessura.
+- Destaque para as bordas arredondadas.
+- Reflexos realistas na superfície.
+- Sombras de contato.
+- Transições entre os modelos azul e preto.
+
+**B. Leitura NFC**
+
+- Smartphone aproximando-se fisicamente da área NFC.
+- Ondas de comunicação visualizadas de maneira discreta.
+- Reconhecimento instantâneo.
+- Notificação aparecendo no celular.
+- Abertura da página de avaliação.
+
+**C. Leitura QR Code**
+
+- Câmera do smartphone apontada para o QR Code.
+- Reconhecimento visual do código.
+- Indicação de leitura concluída.
+- Abertura do link no navegador.
+
+**D. Página de avaliação**
+
+- Interface de smartphone convincente.
+- Cinco estrelas selecionáveis.
+- Campo de comentário.
+- Animação de publicação concluída.
+
+Não utilizar interfaces genéricas exageradamente futuristas. A tela deve lembrar a experiência real de um usuário acessando o Google.
+
+# 6. TRILHA SONORA E EFEITOS
+
+Utilizar uma trilha sonora tecnológica, moderna e corporativa.
+
+A música deve começar de maneira misteriosa e sofisticada, crescer durante as demonstrações e atingir seu ponto mais marcante no encerramento.
+
+Efeitos sonoros recomendados:
+
+- Whoosh suave nas transições.
+- Pequenos efeitos digitais na leitura NFC.
+- Som discreto de reconhecimento do QR Code.
+- Toque suave durante a seleção das estrelas.
+- Efeito sonoro de destaque na apresentação da marca.
+
+A trilha não deve competir com a narração.
+
+# 7. NARRAÇÃO
+
+Utilizar voz brasileira, em português do Brasil.
+
+Perfil da voz:
+
+- Masculina ou feminina.
+- Tom profissional e comercial.
+- Dicção clara.
+- Naturalidade.
+- Confiança.
+- Ritmo moderado.
+- Entonação persuasiva sem parecer uma propaganda exagerada.
+
+A narração deve explicar o funcionamento de forma simples, como se estivesse apresentando uma solução prática para um comerciante.
+
+Todas as frases exibidas na tela devem estar em português brasileiro, com ortografia correta.
+
+# 8. REGRAS IMPORTANTES DE PRODUÇÃO
+
+1. As duas imagens anexadas são as referências oficiais do produto. Não redesenhar livremente a plaquinha.
+2. Os cantos devem ser arredondados em todos os momentos do vídeo.
+3. A placa precisa ter espessura física visível.
+4. Não deformar a arte durante as rotações 3D.
+5. Não alterar as proporções do produto.
+6. Não inventar funcionalidades que não existem.
+7. Não apresentar o NFC como se fosse uma leitura por câmera.
+8. Não apresentar o QR Code como se fosse ativado por aproximação.
+9. Mostrar claramente que ambos os métodos levam à página de avaliação do Google.
+10. A interface do smartphone deve ser legível.
+11. Preservar a identidade visual Google.
+12. Não prometer aumento garantido de avaliações, notas ou posicionamento no Google.
+13. Evitar textos pequenos, excesso de informações e elementos visuais desnecessários.
+14. Manter a plaquinha como protagonista do comercial.
+
+### 9. RESULTADO ESPERADO
+
+Entregar um vídeo publicitário 3D de aparência profissional, com duração entre 75 e 90 segundos, que apresente o produto de maneira convincente.
+
+O espectador precisa terminar o vídeo entendendo três coisas:
+
+- O que é a plaquinha inteligente de avaliação Google.
+- Como funciona a leitura por NFC e QR Code.
+- Como ela facilita para qualquer estabelecimento receber avaliações espontâneas dos seus clientes.
+
+**A sensação final deve ser:** "Eu preciso ter uma dessas no meu estabelecimento."
+
+O produto deve ser valorizado como uma solução tecnológica acessível, moderna e útil para negócios de qualquer tamanho.
+
+**MARCA RESPONSÁVEL PELO PRODUTO: LINKSTUDIO.**
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-13T13:01:29-03:00.
+
+The user's current state is as follows:
+Other open documents:
+- c:\Users\kevin_loka7ve\OneDrive\Desktop\LinkStudio\Motion desing\scripts\verify-scene-layout-physics.js (LANGUAGE_UNSPECIFIED)
+- c:\Users\kevin_loka7ve\OneDrive\Desktop\LinkStudio\Motion desing\src\physics\universal23BoneRig.ts (LANGUAGE_UNSPECIFIED)
+
+The user has uploaded 2 image(s):
+- C:/Users/kevin_loka7ve/.gemini/antigravity/brain/d2e71b70-d9a8-494e-ae3c-bd87d73c0ef6/.user_uploaded/media_1794585451794_72525088.jpg
+- C:/Users/kevin_loka7ve/.gemini/antigravity/brain/d2e71b70-d9a8-494e-ae3c-bd87d73c0ef6/.user_uploaded/media_1794585571327_ce69749e.jpg
+You can embed these images in an artifact if you need the USER to review them.
+</ADDITIONAL_METADATA>

@@ -1,0 +1,85 @@
+{
+  "pass": true,
+  "files": [
+    {
+      "path": "assets/Modelos refeitos no Pixal/Rafa.glb",
+      "unchanged": true
+    },
+    {
+      "path": "assets/Modelos refeitos no Pixal/Lua.glb",
+      "unchanged": true
+    },
+    {
+      "path": "assets/Modelos refeitos no Pixal/Beto.glb",
+      "unchanged": true
+    },
+    {
+      "path": "assets/Modelos refeitos no Pixal/Cida.glb",
+      "unchanged": true
+    },
+    {
+      "path": "assets/Modelos refeitos no Pixal/Kai.glb",
+      "unchanged": true
+    },
+    {
+      "source": "pack_3d_explicativo",
+      "path": "AGENTE.md",
+      "unchanged": true
+    },
+    {
+      "source": "pack_3d_explicativo",
+      "path": "docs/storyboard.md",
+      "unchanged": true
+    },
+    {
+      "source": "pack_3d_explicativo",
+      "path": "docs/processos.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "AGENTS.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "README.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "docs/01-workflow.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "docs/02-movimento.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "docs/05-critica.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "docs/06-formatos.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "docs/07-pegadinhas.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "presets/halftone-mascot.md",
+      "unchanged": true
+    },
+    {
+      "source": "motion_studio_2d",
+      "path": "engine/runtime/motion.js",
+      "unchanged": true
+    }
+  ]
+}

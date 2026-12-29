@@ -1,0 +1,595 @@
+{
+  "characters": {
+    "rafa": {
+      "sourceSHA256Unchanged": true,
+      "attributes": {
+        "TEXCOORD_0": {
+          "shape": [
+            401623,
+            2
+          ],
+          "maxAbsError": 0.0,
+          "exact": true
+        },
+        "NORMAL": {
+          "shape": [
+            401623,
+            3
+          ],
+          "maxAbsError": 1.0,
+          "exact": false,
+          "sourceZeroNormals": 2,
+          "unitNormalMaxError": 5.960464477539063e-08,
+          "note": "O exportador glTF normaliza normais de v\u00e9rtice e substitui vetores zero por (1,0,0). Mapa normal sem altera\u00e7\u00e3o."
+        },
+        "TANGENT": {
+          "shape": [
+            401623,
+            4
+          ],
+          "maxAbsError": 1.7881393432617188e-07,
+          "exact": false
+        }
+      },
+      "normalizedPositionMaxError": 5.9604604585317134e-08,
+      "textures": {
+        "baseColor": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "ORM": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "normal": {
+          "originalShape": [
+            2048,
+            2048,
+            4
+          ],
+          "exportShape": [
+            2048,
+            2048,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "occlusion": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        }
+      },
+      "factors": {
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "sourceTriangles": 699962,
+      "preparedTriangles": 699962,
+      "separatedBridgeTriangles": 0,
+      "exportAnimations": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "talk",
+        "jump",
+        "cheer",
+        "sad",
+        "think",
+        "point",
+        "dance",
+        "nod_yes",
+        "shake_no",
+        "sit",
+        "look_around",
+        "surprised",
+        "angry",
+        "shrug"
+      ]
+    },
+    "lua": {
+      "sourceSHA256Unchanged": true,
+      "attributes": {
+        "TEXCOORD_0": {
+          "shape": [
+            399265,
+            2
+          ],
+          "maxAbsError": 0.0,
+          "exact": true
+        },
+        "NORMAL": {
+          "shape": [
+            399265,
+            3
+          ],
+          "maxAbsError": 1.0,
+          "exact": false,
+          "sourceZeroNormals": 1,
+          "unitNormalMaxError": 5.960464477539063e-08,
+          "note": "O exportador glTF normaliza normais de v\u00e9rtice e substitui vetores zero por (1,0,0). Mapa normal sem altera\u00e7\u00e3o."
+        },
+        "TANGENT": {
+          "shape": [
+            399265,
+            4
+          ],
+          "maxAbsError": 1.1920928955078125e-07,
+          "exact": false
+        }
+      },
+      "normalizedPositionMaxError": 5.960426707751765e-08,
+      "textures": {
+        "baseColor": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "ORM": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "normal": {
+          "originalShape": [
+            2048,
+            2048,
+            4
+          ],
+          "exportShape": [
+            2048,
+            2048,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "occlusion": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        }
+      },
+      "factors": {
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "sourceTriangles": 699968,
+      "preparedTriangles": 699875,
+      "separatedBridgeTriangles": 93,
+      "exportAnimations": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "talk",
+        "jump",
+        "cheer",
+        "sad",
+        "think",
+        "point",
+        "dance",
+        "nod_yes",
+        "shake_no",
+        "sit",
+        "look_around",
+        "surprised",
+        "angry",
+        "shrug"
+      ]
+    },
+    "beto": {
+      "sourceSHA256Unchanged": true,
+      "attributes": {
+        "TEXCOORD_0": {
+          "shape": [
+            392179,
+            2
+          ],
+          "maxAbsError": 0.0,
+          "exact": true
+        },
+        "NORMAL": {
+          "shape": [
+            392179,
+            3
+          ],
+          "maxAbsError": 5.960464477539063e-08,
+          "exact": false,
+          "sourceZeroNormals": 0,
+          "unitNormalMaxError": 5.960464477539063e-08,
+          "note": "O exportador glTF normaliza normais de v\u00e9rtice e substitui vetores zero por (1,0,0). Mapa normal sem altera\u00e7\u00e3o."
+        },
+        "TANGENT": {
+          "shape": [
+            392179,
+            4
+          ],
+          "maxAbsError": 1.7881393432617188e-07,
+          "exact": false
+        }
+      },
+      "normalizedPositionMaxError": 5.96042513123507e-08,
+      "textures": {
+        "baseColor": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "ORM": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "normal": {
+          "originalShape": [
+            2048,
+            2048,
+            4
+          ],
+          "exportShape": [
+            2048,
+            2048,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "occlusion": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        }
+      },
+      "factors": {
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "sourceTriangles": 699908,
+      "preparedTriangles": 699908,
+      "separatedBridgeTriangles": 0,
+      "exportAnimations": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "talk",
+        "jump",
+        "cheer",
+        "sad",
+        "think",
+        "point",
+        "dance",
+        "nod_yes",
+        "shake_no",
+        "sit",
+        "look_around",
+        "surprised",
+        "angry",
+        "shrug"
+      ]
+    },
+    "cida": {
+      "sourceSHA256Unchanged": true,
+      "attributes": {
+        "TEXCOORD_0": {
+          "shape": [
+            390020,
+            2
+          ],
+          "maxAbsError": 0.0,
+          "exact": true
+        },
+        "NORMAL": {
+          "shape": [
+            390020,
+            3
+          ],
+          "maxAbsError": 1.0,
+          "exact": false,
+          "sourceZeroNormals": 1,
+          "unitNormalMaxError": 5.960464477539063e-08,
+          "note": "O exportador glTF normaliza normais de v\u00e9rtice e substitui vetores zero por (1,0,0). Mapa normal sem altera\u00e7\u00e3o."
+        },
+        "TANGENT": {
+          "shape": [
+            390020,
+            4
+          ],
+          "maxAbsError": 1.1920928955078125e-07,
+          "exact": false
+        }
+      },
+      "normalizedPositionMaxError": 5.960403903770839e-08,
+      "textures": {
+        "baseColor": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "ORM": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "normal": {
+          "originalShape": [
+            2048,
+            2048,
+            4
+          ],
+          "exportShape": [
+            2048,
+            2048,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "occlusion": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        }
+      },
+      "factors": {
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "sourceTriangles": 699958,
+      "preparedTriangles": 699958,
+      "separatedBridgeTriangles": 0,
+      "exportAnimations": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "talk",
+        "jump",
+        "cheer",
+        "sad",
+        "think",
+        "point",
+        "dance",
+        "nod_yes",
+        "shake_no",
+        "sit",
+        "look_around",
+        "surprised",
+        "angry",
+        "shrug"
+      ]
+    },
+    "kai": {
+      "sourceSHA256Unchanged": true,
+      "attributes": {
+        "TEXCOORD_0": {
+          "shape": [
+            395767,
+            2
+          ],
+          "maxAbsError": 0.0,
+          "exact": true
+        },
+        "NORMAL": {
+          "shape": [
+            395767,
+            3
+          ],
+          "maxAbsError": 5.960464477539063e-08,
+          "exact": false,
+          "sourceZeroNormals": 0,
+          "unitNormalMaxError": 5.960464477539063e-08,
+          "note": "O exportador glTF normaliza normais de v\u00e9rtice e substitui vetores zero por (1,0,0). Mapa normal sem altera\u00e7\u00e3o."
+        },
+        "TANGENT": {
+          "shape": [
+            395767,
+            4
+          ],
+          "maxAbsError": 1.1920928955078125e-07,
+          "exact": false
+        }
+      },
+      "normalizedPositionMaxError": 5.9604454483164204e-08,
+      "textures": {
+        "baseColor": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "ORM": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "normal": {
+          "originalShape": [
+            2048,
+            2048,
+            4
+          ],
+          "exportShape": [
+            2048,
+            2048,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        },
+        "occlusion": {
+          "originalShape": [
+            4096,
+            4096,
+            4
+          ],
+          "exportShape": [
+            4096,
+            4096,
+            4
+          ],
+          "pixelsEqual": true,
+          "maxChannelDifference": 0
+        }
+      },
+      "factors": {
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "sourceTriangles": 699984,
+      "preparedTriangles": 699984,
+      "separatedBridgeTriangles": 0,
+      "exportAnimations": [
+        "idle",
+        "walk",
+        "run",
+        "wave",
+        "talk",
+        "jump",
+        "cheer",
+        "sad",
+        "think",
+        "point",
+        "dance",
+        "nod_yes",
+        "shake_no",
+        "sit",
+        "look_around",
+        "surprised",
+        "angry",
+        "shrug"
+      ]
+    }
+  },
+  "failures": []
+}

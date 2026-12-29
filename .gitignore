@@ -1,0 +1,10 @@
+node_modules/
+renders/
+.DS_Store
+Thumbs.db
+*.log
+.env
+dist/
+.cache/
+Referencias/
+

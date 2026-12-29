@@ -1,0 +1,48 @@
+[
+  {
+    "mesh": 0,
+    "finite": {
+      "POSITION": true,
+      "TEXCOORD_0": true,
+      "NORMAL": true
+    },
+    "vertices": 85474,
+    "triangles": 97632,
+    "material": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.95,
+        "baseColorTexture": {
+          "index": 0,
+          "texCoord": 0
+        }
+      },
+      "doubleSided": true
+    }
+  },
+  {
+    "mesh": 1,
+    "finite": {
+      "POSITION": true,
+      "TEXCOORD_0": true,
+      "NORMAL": true
+    },
+    "vertices": 3126,
+    "triangles": 1042,
+    "material": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.9,
+        "baseColorTexture": {
+          "index": 1,
+          "texCoord": 0
+        }
+      },
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_unlit": {}
+      }
+    }
+  }
+]

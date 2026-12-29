@@ -1,0 +1,169 @@
+{
+  "prompt": [
+    63,
+    "adbaacf3-ddc2-4d5a-a8c5-1c97271d433e",
+    {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "qwen image\\qwen_image_2.1_turbo_int8_convrot.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "2": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen image\\qwen3vl_8b_int8_convrot.safetensors",
+          "type": "qwen_image",
+          "device": "default"
+        }
+      },
+      "3": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+        }
+      },
+      "4": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "beto_regeneracao/beto_frente_93052.png"
+        }
+      },
+      "5": {
+        "class_type": "TextEncodeQwenImage21",
+        "inputs": {
+          "clip": [
+            "2",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ],
+          "prompt": "Add a small rounded natural peach-colored three-dimensional nose protruding from the center of the face of the same character in <image1>. The nose is a visible round soft sphere above the lower third of the face, with a soft contact shadow. This is a blank animation base head: keep NO eyes, NO eyebrows and NO mouth. Preserve everything else exactly: same full body frontal T pose, hair, ears, outfit, five separated fingers, compact natural hands and clean lighting. One character only.",
+          "negative_prompt": "",
+          "resolution": 1024,
+          "images.image_1": [
+            "4",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "5",
+            1
+          ],
+          "latent_image": [
+            "5",
+            2
+          ],
+          "seed": 93053,
+          "steps": 12,
+          "cfg": 1.0,
+          "sampler_name": "euler",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      },
+      "7": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "6",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ]
+        }
+      },
+      "8": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "7",
+            0
+          ],
+          "filename_prefix": "Beto_regeneracao/referencia_93053"
+        }
+      }
+    },
+    {
+      "client_id": "beto-regeneracao",
+      "create_time": 1793926040363
+    },
+    [
+      "8"
+    ]
+  ],
+  "outputs": {
+    "8": {
+      "images": [
+        {
+          "filename": "referencia_93053_00001_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "7d9deb85-81ed-4894-b237-464a9af0ddee"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "adbaacf3-ddc2-4d5a-a8c5-1c97271d433e",
+          "timestamp": 1793926040364
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [
+            "1",
+            "2",
+            "3"
+          ],
+          "prompt_id": "adbaacf3-ddc2-4d5a-a8c5-1c97271d433e",
+          "timestamp": 1793926040380
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "adbaacf3-ddc2-4d5a-a8c5-1c97271d433e",
+          "timestamp": 1793926060529
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "8": {
+      "node_id": "8",
+      "display_node": "8",
+      "parent_node": null,
+      "real_node_id": "8"
+    }
+  }
+}

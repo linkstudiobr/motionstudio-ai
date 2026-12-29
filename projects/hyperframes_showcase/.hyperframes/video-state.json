@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "historyId": "8d758ea9-57ce-4950-ba13-6c00e9bdd763",
+  "currentRevision": "6dc4272e-680b-4fbb-80df-fec8b286b305",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060",
+      "content": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\1b\\1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060"
+    },
+    "CLAUDE.md": {
+      "hash": "1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060",
+      "content": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\1b\\1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "85ca0aa4e42c665ff49723a688eb10436fde54551e91b516cd7f1e7e4714b7e9",
+      "content": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\85\\85ca0aa4e42c665ff49723a688eb10436fde54551e91b516cd7f1e7e4714b7e9"
+    },
+    "meta.json": {
+      "hash": "289ce7defaa925d17dabc05237cf02da737d1dd8faa2ebae99376521b7a88d64",
+      "content": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\28\\289ce7defaa925d17dabc05237cf02da737d1dd8faa2ebae99376521b7a88d64"
+    },
+    "package.json": {
+      "hash": "7cef7aff19eef8d901b4d3d332e01ef56fccdb9c7a0f763c7591669934721e8a",
+      "content": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\7c\\7cef7aff19eef8d901b4d3d332e01ef56fccdb9c7a0f763c7591669934721e8a"
+    }
+  },
+  "revisions": {
+    "6c2fc330-79a5-4ff1-b60e-906487868165": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793233304218,
+      "endedAt": 1793233304219,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\1f\\1f83c822f3e07850883cd8b91633e70d8470f51d85e8b8df6a12b9c40251b108",
+          "after": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\18\\18a39056d80e814e2d4916389dea7d1fa96a7cd17bb6a0e6fd0d589bd8969e7a"
+        }
+      }
+    },
+    "d5b7fcd4-ebb1-4328-b25f-bfaa1b7daaed": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793233343319,
+      "endedAt": 1793233343320,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\18\\18a39056d80e814e2d4916389dea7d1fa96a7cd17bb6a0e6fd0d589bd8969e7a",
+          "after": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\c1\\c17367741b5c35552cfec4b4ce9e3157dab53629948d9c7a465d8fa368402647"
+        }
+      }
+    },
+    "6dc4272e-680b-4fbb-80df-fec8b286b305": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1793233363556,
+      "endedAt": 1793233363558,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\c1\\c17367741b5c35552cfec4b4ce9e3157dab53629948d9c7a465d8fa368402647",
+          "after": "C:\\Users\\kevin_loka7ve\\.cache\\hyperframes\\history\\8d758ea9-57ce-4950-ba13-6c00e9bdd763\\blobs\\85\\85ca0aa4e42c665ff49723a688eb10436fde54551e91b516cd7f1e7e4714b7e9"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "6dc4272e-680b-4fbb-80df-fec8b286b305",
+      "id": "eb981219-4169-4c7c-ad82-dcd8fe317972"
+    },
+    "revisions": {
+      "6c2fc330-79a5-4ff1-b60e-906487868165": [
+        {
+          "id": "446847a9-593d-4be4-915a-06fe83cab40a",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 10000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto"
+            }
+          },
+          "createdAt": 1793233307099,
+          "contentHash": "dc4196ca06077479d77217994ff6a3b531a67ab2e73724b8c3d34196795ed580",
+          "revision": "6c2fc330-79a5-4ff1-b60e-906487868165",
+          "inputFingerprint": "a4dd8e19c010ef09b6eb251e745bd41143b7632eb3ad79d332e30066e8bfc621",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "3533436e-095d-4857-9571-321465aaebc4"
+        }
+      ],
+      "d5b7fcd4-ebb1-4328-b25f-bfaa1b7daaed": [
+        {
+          "id": "ecb9aeba-7ccb-4043-8454-a30ecf65361f",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 10000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto"
+            }
+          },
+          "createdAt": 1793233346230,
+          "contentHash": "1fb2f89ca518e996c63dd92577bb45077ec2eb204e128511ee38de8610ed807a",
+          "revision": "d5b7fcd4-ebb1-4328-b25f-bfaa1b7daaed",
+          "inputFingerprint": "d22ae14181a95e593f86f2e2f0af4e8fd5873ebd9fb56bb5ceb9c824c250d6ca",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "3533436e-095d-4857-9571-321465aaebc4"
+        }
+      ],
+      "6dc4272e-680b-4fbb-80df-fec8b286b305": [
+        {
+          "id": "eb981219-4169-4c7c-ad82-dcd8fe317972",
+          "scope": "project",
+          "report": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\hyperframes_showcase\\.hyperframes\\artifacts\\checks\\eb981219-4169-4c7c-ad82-dcd8fe317972.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 10000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto"
+            }
+          },
+          "createdAt": 1793233366337,
+          "contentHash": "1b783e7c32534c4ada6461b30efb56df4c22dbd442e0d38e839588264c29f36a",
+          "revision": "6dc4272e-680b-4fbb-80df-fec8b286b305",
+          "inputFingerprint": "6f98d87a58802ba837854f43b08da2c180773d7e62c8901264bddfe024622812",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "b226ef4e-0747-4b8d-a93a-52c077b3587b",
+        "scope": "project",
+        "report": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\projects\\hyperframes_showcase\\.hyperframes\\artifacts\\checks\\b226ef4e-0747-4b8d-a93a-52c077b3587b.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 10000,
+            "contrast": true,
+            "strict": false,
+            "snapshots": false,
+            "browserGpuMode": "auto"
+          }
+        },
+        "createdAt": 1793233279490,
+        "contentHash": "b519d8eeb9db8cfc3469d26082451a075e109f3a5888c09590f2d38bcafcdcb4",
+        "revision": null,
+        "inputFingerprint": "0d5e52f713b9add4d73b1a7e55fd16ee6d409413c954a29ba65639f6cdb668da",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "3533436e-095d-4857-9571-321465aaebc4",
+      "completedAt": 1793233419130,
+      "output": "C:\\Users\\kevin_loka7ve\\OneDrive\\Desktop\\LinkStudio\\Motion desing\\renders\\HyperFramesShowcase\\hyperframes_showcase.mp4",
+      "status": "completed",
+      "revision": "6dc4272e-680b-4fbb-80df-fec8b286b305"
+    },
+    "retainedRevisions": [
+      "6dc4272e-680b-4fbb-80df-fec8b286b305"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

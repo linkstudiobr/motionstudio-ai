@@ -1,0 +1,1601 @@
+{
+  "date": "2026-11-06T17:53:50.061Z",
+  "assets": [
+    {
+      "id": "casa_simples",
+      "origin": "reaproveitado",
+      "meshes": 40,
+      "triangles": 11182,
+      "finite": true,
+      "size": [
+        6.800000190734863,
+        5.199999994039535,
+        8.327440881925094
+      ],
+      "min": [
+        -3.4000000953674316,
+        0,
+        -3.927440893846023
+      ],
+      "max": [
+        3.4000000953674316,
+        5.199999994039535,
+        4.399999988079071
+      ],
+      "glbBytes": 460880,
+      "reloadedMeshes": 40,
+      "dimensionError": 0
+    },
+    {
+      "id": "casa_colonial",
+      "origin": "reaproveitado",
+      "meshes": 59,
+      "triangles": 16146,
+      "finite": true,
+      "size": [
+        10,
+        5.290000004619359,
+        9.799999952316284
+      ],
+      "min": [
+        -5,
+        0,
+        -4
+      ],
+      "max": [
+        5,
+        5.290000004619359,
+        5.799999952316284
+      ],
+      "glbBytes": 530448,
+      "reloadedMeshes": 59,
+      "dimensionError": 0
+    },
+    {
+      "id": "sobrado",
+      "origin": "reaproveitado",
+      "meshes": 61,
+      "triangles": 17482,
+      "finite": true,
+      "size": [
+        7.300000190734863,
+        7.820000006258487,
+        9.537890099862153
+      ],
+      "min": [
+        -3.6500000953674316,
+        0,
+        -4.4278901005327045
+      ],
+      "max": [
+        3.6500000953674316,
+        7.820000006258487,
+        5.109999999329448
+      ],
+      "glbBytes": 791520,
+      "reloadedMeshes": 61,
+      "dimensionError": 0
+    },
+    {
+      "id": "casa_moderna",
+      "origin": "reaproveitado",
+      "meshes": 29,
+      "triangles": 8480,
+      "finite": true,
+      "size": [
+        9.5,
+        6.3000000476837155,
+        7.65
+      ],
+      "min": [
+        -4.75,
+        0,
+        -3.75
+      ],
+      "max": [
+        4.75,
+        6.3000000476837155,
+        3.9
+      ],
+      "glbBytes": 574640,
+      "reloadedMeshes": 29,
+      "dimensionError": 0
+    },
+    {
+      "id": "predio_apartamentos",
+      "origin": "reaproveitado",
+      "meshes": 188,
+      "triangles": 55928,
+      "finite": true,
+      "size": [
+        14.349999994039536,
+        20.400000166893005,
+        11.375000020861625
+      ],
+      "min": [
+        -7.174999997019768,
+        0,
+        -5.174999997019768
+      ],
+      "max": [
+        7.174999997019768,
+        20.400000166893005,
+        6.2000000238418576
+      ],
+      "glbBytes": 494788,
+      "reloadedMeshes": 188,
+      "dimensionError": 0
+    },
+    {
+      "id": "arranha_ceu",
+      "origin": "reaproveitado",
+      "meshes": 35,
+      "triangles": 9740,
+      "finite": true,
+      "size": [
+        22.100000381469727,
+        71.75000004768371,
+        22.170000000745056
+      ],
+      "min": [
+        -11.050000190734863,
+        0,
+        -11
+      ],
+      "max": [
+        11.050000190734863,
+        71.75000004768371,
+        11.170000000745057
+      ],
+      "glbBytes": 315904,
+      "reloadedMeshes": 35,
+      "dimensionError": 0
+    },
+    {
+      "id": "loja",
+      "origin": "reaproveitado",
+      "meshes": 26,
+      "triangles": 7580,
+      "finite": true,
+      "size": [
+        8.360000007152557,
+        4.300000011920929,
+        9.631845899795994
+      ],
+      "min": [
+        -4.1800000035762785,
+        0,
+        -4.150000095367432
+      ],
+      "max": [
+        4.1800000035762785,
+        4.300000011920929,
+        5.481845804428562
+      ],
+      "glbBytes": 426480,
+      "reloadedMeshes": 26,
+      "dimensionError": 1.7763568394002505e-15
+    },
+    {
+      "id": "galpao",
+      "origin": "reaproveitado",
+      "meshes": 30,
+      "triangles": 7882,
+      "finite": true,
+      "size": [
+        25,
+        15.500000002980233,
+        15.035979367992418
+      ],
+      "min": [
+        -12.5,
+        0,
+        -7.517989683996209
+      ],
+      "max": [
+        12.5,
+        15.500000002980233,
+        7.517989683996209
+      ],
+      "glbBytes": 284360,
+      "reloadedMeshes": 30,
+      "dimensionError": 0
+    },
+    {
+      "id": "ponte_viga",
+      "origin": "reaproveitado",
+      "meshes": 74,
+      "triangles": 21160,
+      "finite": true,
+      "size": [
+        40.5,
+        5.600000026822091,
+        14
+      ],
+      "min": [
+        -20.25,
+        0,
+        -7
+      ],
+      "max": [
+        20.25,
+        5.600000026822091,
+        7
+      ],
+      "glbBytes": 385536,
+      "reloadedMeshes": 74,
+      "dimensionError": 0
+    },
+    {
+      "id": "arvore_redonda",
+      "origin": "reaproveitado",
+      "meshes": 6,
+      "triangles": 428,
+      "finite": true,
+      "size": [
+        3.7763173242969,
+        4.435405634467024,
+        3.219302771978413
+      ],
+      "min": [
+        -2.0457149198306435,
+        0,
+        -1.719302771978413
+      ],
+      "max": [
+        1.730602404466257,
+        4.435405634467024,
+        1.5
+      ],
+      "glbBytes": 13972,
+      "reloadedMeshes": 6,
+      "dimensionError": 0
+    },
+    {
+      "id": "arvore_frutifera",
+      "origin": "reaproveitado",
+      "meshes": 14,
+      "triangles": 468,
+      "finite": true,
+      "size": [
+        3.7,
+        4.10000001192093,
+        2.80865788857462
+      ],
+      "min": [
+        -1.8,
+        0,
+        -1.40865788857462
+      ],
+      "max": [
+        1.9,
+        4.10000001192093,
+        1.4
+      ],
+      "glbBytes": 20052,
+      "reloadedMeshes": 14,
+      "dimensionError": 0
+    },
+    {
+      "id": "arvore_pinheiro",
+      "origin": "reaproveitado",
+      "meshes": 5,
+      "triangles": 156,
+      "finite": true,
+      "size": [
+        3,
+        6.184500024795532,
+        3
+      ],
+      "min": [
+        -1.5,
+        0,
+        -1.5
+      ],
+      "max": [
+        1.5,
+        6.184500024795532,
+        1.5
+      ],
+      "glbBytes": 15688,
+      "reloadedMeshes": 5,
+      "dimensionError": 0
+    },
+    {
+      "id": "palmeira",
+      "origin": "reaproveitado",
+      "meshes": 15,
+      "triangles": 2612,
+      "finite": true,
+      "size": [
+        4.547924909086502,
+        7.805069123670883,
+        4.547924909086502
+      ],
+      "min": [
+        -2.2112467522954455,
+        0,
+        -2.273962454543251
+      ],
+      "max": [
+        2.336678156791057,
+        7.805069123670883,
+        2.273962454543251
+      ],
+      "glbBytes": 56412,
+      "reloadedMeshes": 15,
+      "dimensionError": 8.881784197001252e-16
+    },
+    {
+      "id": "arbusto",
+      "origin": "reaproveitado",
+      "meshes": 4,
+      "triangles": 320,
+      "finite": true,
+      "size": [
+        1.8099349323892966,
+        1.459291215147823,
+        1.6230112880002707
+      ],
+      "min": [
+        -0.7,
+        0,
+        -0.8369536875048653
+      ],
+      "max": [
+        1.1099349323892966,
+        1.459291215147823,
+        0.7860576004954055
+      ],
+      "glbBytes": 10608,
+      "reloadedMeshes": 4,
+      "dimensionError": 0
+    },
+    {
+      "id": "rua_reta",
+      "origin": "reaproveitado",
+      "meshes": 12,
+      "triangles": 3600,
+      "finite": true,
+      "size": [
+        11.700000047683716,
+        0.20000000298023224,
+        20
+      ],
+      "min": [
+        -5.850000023841858,
+        -1.4901161138336505e-9,
+        -10
+      ],
+      "max": [
+        5.850000023841858,
+        0.20000000149011612,
+        10
+      ],
+      "glbBytes": 152188,
+      "reloadedMeshes": 12,
+      "dimensionError": 0
+    },
+    {
+      "id": "cruzamento",
+      "origin": "reaproveitado",
+      "meshes": 50,
+      "triangles": 15000,
+      "finite": true,
+      "size": [
+        27,
+        0.20000000298023224,
+        27
+      ],
+      "min": [
+        -13.5,
+        -1.4901161138336505e-9,
+        -13.5
+      ],
+      "max": [
+        13.5,
+        0.20000000149011612,
+        13.5
+      ],
+      "glbBytes": 284816,
+      "reloadedMeshes": 50,
+      "dimensionError": 0
+    },
+    {
+      "id": "chao",
+      "origin": "reaproveitado",
+      "meshes": 17,
+      "triangles": 5100,
+      "finite": true,
+      "size": [
+        20,
+        0.3160000063404441,
+        20
+      ],
+      "min": [
+        -10,
+        -0.3000000059604645,
+        -10
+      ],
+      "max": [
+        10,
+        0.01600000037997961,
+        10
+      ],
+      "glbBytes": 507968,
+      "reloadedMeshes": 17,
+      "dimensionError": 0
+    },
+    {
+      "id": "campo_futebol",
+      "origin": "reaproveitado",
+      "meshes": 29,
+      "triangles": 7488,
+      "finite": true,
+      "size": [
+        30,
+        2.8400000062584874,
+        44
+      ],
+      "min": [
+        -15,
+        -0.3000000059604645,
+        -22
+      ],
+      "max": [
+        15,
+        2.540000000298023,
+        22
+      ],
+      "glbBytes": 255432,
+      "reloadedMeshes": 29,
+      "dimensionError": 0
+    },
+    {
+      "id": "carro_sedan",
+      "origin": "reaproveitado",
+      "meshes": 23,
+      "triangles": 4820,
+      "finite": true,
+      "size": [
+        2.0800000011920927,
+        1.5400000154972076,
+        4.519999980926514
+      ],
+      "min": [
+        -1.0400000005960464,
+        0,
+        -2.259999990463257
+      ],
+      "max": [
+        1.0400000005960464,
+        1.5400000154972076,
+        2.259999990463257
+      ],
+      "glbBytes": 251884,
+      "reloadedMeshes": 23,
+      "dimensionError": 0
+    },
+    {
+      "id": "carro_hatch",
+      "origin": "reaproveitado",
+      "meshes": 23,
+      "triangles": 4820,
+      "finite": true,
+      "size": [
+        2.0800000011920927,
+        1.5400000154972076,
+        3.9200000762939453
+      ],
+      "min": [
+        -1.0400000005960464,
+        0,
+        -1.9600000381469727
+      ],
+      "max": [
+        1.0400000005960464,
+        1.5400000154972076,
+        1.9600000381469727
+      ],
+      "glbBytes": 251896,
+      "reloadedMeshes": 23,
+      "dimensionError": 0
+    },
+    {
+      "id": "onibus",
+      "origin": "reaproveitado",
+      "meshes": 36,
+      "triangles": 8720,
+      "finite": true,
+      "size": [
+        2.6400000035762785,
+        3.250000001490116,
+        10.105000191107393
+      ],
+      "min": [
+        -1.3200000017881393,
+        0,
+        -5.050000190734863
+      ],
+      "max": [
+        1.3200000017881393,
+        3.250000001490116,
+        5.055000000372529
+      ],
+      "glbBytes": 374544,
+      "reloadedMeshes": 36,
+      "dimensionError": 0
+    },
+    {
+      "id": "cone",
+      "origin": "reaproveitado",
+      "meshes": 3,
+      "triangles": 364,
+      "finite": true,
+      "size": [
+        0.41999998688697815,
+        0.6500000122934579,
+        0.41999998688697815
+      ],
+      "min": [
+        -0.20999999344348907,
+        0,
+        -0.20999999344348907
+      ],
+      "max": [
+        0.20999999344348907,
+        0.6500000122934579,
+        0.20999999344348907
+      ],
+      "glbBytes": 36500,
+      "reloadedMeshes": 3,
+      "dimensionError": 0
+    },
+    {
+      "id": "barreira",
+      "origin": "reaproveitado",
+      "meshes": 19,
+      "triangles": 5700,
+      "finite": true,
+      "size": [
+        2.0000000059604646,
+        1.090000001490116,
+        0.699999988079071
+      ],
+      "min": [
+        -1.0000000029802323,
+        0,
+        -0.3499999940395355
+      ],
+      "max": [
+        1.0000000029802323,
+        1.090000001490116,
+        0.3499999940395355
+      ],
+      "glbBytes": 95804,
+      "reloadedMeshes": 19,
+      "dimensionError": 0
+    },
+    {
+      "id": "escada",
+      "origin": "reaproveitado",
+      "meshes": 8,
+      "triangles": 2400,
+      "finite": true,
+      "size": [
+        0.5700000002980232,
+        2.4139068259083314,
+        0.703245444110898
+      ],
+      "min": [
+        -0.2850000001490116,
+        0,
+        -0.42569107389766003
+      ],
+      "max": [
+        0.2850000001490116,
+        2.4139068259083314,
+        0.27755437021323787
+      ],
+      "glbBytes": 62816,
+      "reloadedMeshes": 8,
+      "dimensionError": 0
+    },
+    {
+      "id": "poste_luz",
+      "origin": "reaproveitado",
+      "meshes": 4,
+      "triangles": 644,
+      "finite": true,
+      "size": [
+        0.3499999940395355,
+        6.000000000745058,
+        1.5400000125169755
+      ],
+      "min": [
+        -0.17499999701976776,
+        0,
+        -0.14000000059604645
+      ],
+      "max": [
+        0.17499999701976776,
+        6.000000000745058,
+        1.400000011920929
+      ],
+      "glbBytes": 65136,
+      "reloadedMeshes": 4,
+      "dimensionError": 0
+    },
+    {
+      "id": "semaforo",
+      "origin": "reaproveitado",
+      "meshes": 5,
+      "triangles": 572,
+      "finite": true,
+      "size": [
+        0.44999998807907104,
+        3.9000000715255743,
+        0.4949999922513962
+      ],
+      "min": [
+        -0.22499999403953552,
+        0,
+        -0.17499999701976776
+      ],
+      "max": [
+        0.22499999403953552,
+        3.9000000715255743,
+        0.3199999952316284
+      ],
+      "glbBytes": 38160,
+      "reloadedMeshes": 5,
+      "dimensionError": 0
+    },
+    {
+      "id": "placa_pare",
+      "origin": "reaproveitado",
+      "meshes": 3,
+      "triangles": 356,
+      "finite": true,
+      "size": [
+        1.1759066372378502,
+        2.8879533663026407,
+        0.14999999888241292
+      ],
+      "min": [
+        -0.5879533186189251,
+        0,
+        -0.03999999910593033
+      ],
+      "max": [
+        0.5879533186189251,
+        2.8879533663026407,
+        0.10999999977648259
+      ],
+      "glbBytes": 36120,
+      "reloadedMeshes": 3,
+      "dimensionError": 0
+    },
+    {
+      "id": "banco",
+      "origin": "reaproveitado",
+      "meshes": 9,
+      "triangles": 2700,
+      "finite": true,
+      "size": [
+        1.600000023841858,
+        1.0099999943375586,
+        0.5599999996274709
+      ],
+      "min": [
+        -0.800000011920929,
+        0,
+        -0.28999999932944776
+      ],
+      "max": [
+        0.800000011920929,
+        1.0099999943375586,
+        0.27000000029802323
+      ],
+      "glbBytes": 121868,
+      "reloadedMeshes": 9,
+      "dimensionError": 0
+    },
+    {
+      "id": "cerca",
+      "origin": "reaproveitado",
+      "meshes": 11,
+      "triangles": 3300,
+      "finite": true,
+      "size": [
+        4.100000001490116,
+        1.0499999523162842,
+        0.13499999947845936
+      ],
+      "min": [
+        -2.050000000745058,
+        0,
+        -0.03999999910593033
+      ],
+      "max": [
+        2.050000000745058,
+        1.0499999523162842,
+        0.09500000037252904
+      ],
+      "glbBytes": 63684,
+      "reloadedMeshes": 11,
+      "dimensionError": 0
+    },
+    {
+      "id": "muro",
+      "origin": "reaproveitado",
+      "meshes": 3,
+      "triangles": 900,
+      "finite": true,
+      "size": [
+        4.099999904632568,
+        2.300000024586916,
+        0.3499999940395355
+      ],
+      "min": [
+        -2.049999952316284,
+        0,
+        -0.17499999701976776
+      ],
+      "max": [
+        2.049999952316284,
+        2.300000024586916,
+        0.17499999701976776
+      ],
+      "glbBytes": 89908,
+      "reloadedMeshes": 3,
+      "dimensionError": 0
+    },
+    {
+      "id": "hidrante",
+      "origin": "reaproveitado",
+      "meshes": 5,
+      "triangles": 192,
+      "finite": true,
+      "size": [
+        0.4439230450987816,
+        0.8000000092387201,
+        0.3400000035762787
+      ],
+      "min": [
+        -0.2219615225493908,
+        0,
+        -0.17000000178813934
+      ],
+      "max": [
+        0.2219615225493908,
+        0.8000000092387201,
+        0.17000000178813934
+      ],
+      "glbBytes": 13388,
+      "reloadedMeshes": 5,
+      "dimensionError": 0
+    },
+    {
+      "id": "lixeira",
+      "origin": "reaproveitado",
+      "meshes": 2,
+      "triangles": 80,
+      "finite": true,
+      "size": [
+        0.6276972889900208,
+        0.8800000050663949,
+        0.6600000262260437
+      ],
+      "min": [
+        -0.3138486444950104,
+        0,
+        -0.33000001311302185
+      ],
+      "max": [
+        0.3138486444950104,
+        0.8800000050663949,
+        0.33000001311302185
+      ],
+      "glbBytes": 7580,
+      "reloadedMeshes": 2,
+      "dimensionError": 0
+    },
+    {
+      "id": "caixa_madeira",
+      "origin": "reaproveitado",
+      "meshes": 7,
+      "triangles": 2100,
+      "finite": true,
+      "size": [
+        0.8799999982118607,
+        0.8265864108842187,
+        0.8799999982118607
+      ],
+      "min": [
+        -0.43999999910593035,
+        0,
+        -0.43999999910593035
+      ],
+      "max": [
+        0.43999999910593035,
+        0.8265864108842187,
+        0.43999999910593035
+      ],
+      "glbBytes": 91844,
+      "reloadedMeshes": 7,
+      "dimensionError": 0
+    },
+    {
+      "id": "bueiro",
+      "origin": "reaproveitado",
+      "meshes": 9,
+      "triangles": 2700,
+      "finite": true,
+      "size": [
+        0.949999988079071,
+        0.050000001266598704,
+        0.550000011920929
+      ],
+      "min": [
+        -0.4749999940395355,
+        0,
+        -0.2750000059604645
+      ],
+      "max": [
+        0.4749999940395355,
+        0.050000001266598704,
+        0.2750000059604645
+      ],
+      "glbBytes": 92376,
+      "reloadedMeshes": 9,
+      "dimensionError": 0
+    },
+    {
+      "id": "sofa",
+      "origin": "novo",
+      "meshes": 13,
+      "triangles": 3900,
+      "finite": true,
+      "size": [
+        2.2600000071525574,
+        0.8600000026822091,
+        0.8800000011920929
+      ],
+      "min": [
+        -1.1300000035762787,
+        0,
+        -0.44000000357627866
+      ],
+      "max": [
+        1.1300000035762787,
+        0.8600000026822091,
+        0.4399999976158142
+      ],
+      "glbBytes": 211876,
+      "reloadedMeshes": 13,
+      "dimensionError": 0
+    },
+    {
+      "id": "poltrona",
+      "origin": "novo",
+      "meshes": 8,
+      "triangles": 2400,
+      "finite": true,
+      "size": [
+        1.0199999964237212,
+        0.9199999955296516,
+        0.8500000238418579
+      ],
+      "min": [
+        -0.5099999982118606,
+        0,
+        -0.42500001192092896
+      ],
+      "max": [
+        0.5099999982118606,
+        0.9199999955296516,
+        0.42500001192092896
+      ],
+      "glbBytes": 121440,
+      "reloadedMeshes": 8,
+      "dimensionError": 0
+    },
+    {
+      "id": "mesa_centro",
+      "origin": "novo",
+      "meshes": 6,
+      "triangles": 1800,
+      "finite": true,
+      "size": [
+        1.2300000190734863,
+        0.4549999916553497,
+        0.7300000190734863
+      ],
+      "min": [
+        -0.6150000095367432,
+        0,
+        -0.36500000953674316
+      ],
+      "max": [
+        0.6150000095367432,
+        0.4549999916553497,
+        0.36500000953674316
+      ],
+      "glbBytes": 91240,
+      "reloadedMeshes": 6,
+      "dimensionError": 0
+    },
+    {
+      "id": "mesa_jantar",
+      "origin": "novo",
+      "meshes": 6,
+      "triangles": 1800,
+      "finite": true,
+      "size": [
+        1.7000000476837158,
+        0.7900000144541264,
+        0.9800000190734863
+      ],
+      "min": [
+        -0.8500000238418579,
+        0,
+        -0.49000000953674316
+      ],
+      "max": [
+        0.8500000238418579,
+        0.7900000144541264,
+        0.49000000953674316
+      ],
+      "glbBytes": 91200,
+      "reloadedMeshes": 6,
+      "dimensionError": 0
+    },
+    {
+      "id": "cadeira",
+      "origin": "novo",
+      "meshes": 8,
+      "triangles": 2400,
+      "finite": true,
+      "size": [
+        0.49000000953674316,
+        0.939999989271164,
+        0.5
+      ],
+      "min": [
+        -0.24500000476837158,
+        0,
+        -0.25
+      ],
+      "max": [
+        0.24500000476837158,
+        0.939999989271164,
+        0.25
+      ],
+      "glbBytes": 121436,
+      "reloadedMeshes": 8,
+      "dimensionError": 0
+    },
+    {
+      "id": "tapete",
+      "origin": "novo",
+      "meshes": 7,
+      "triangles": 2100,
+      "finite": true,
+      "size": [
+        2.5,
+        0.020999999625608327,
+        1.649999976158142
+      ],
+      "min": [
+        -1.25,
+        0,
+        -0.824999988079071
+      ],
+      "max": [
+        1.25,
+        0.020999999625608327,
+        0.824999988079071
+      ],
+      "glbBytes": 91532,
+      "reloadedMeshes": 7,
+      "dimensionError": 0
+    },
+    {
+      "id": "estante",
+      "origin": "novo",
+      "meshes": 85,
+      "triangles": 25500,
+      "finite": true,
+      "size": [
+        1.3300000002980232,
+        1.9650000236928462,
+        0.3700000047683716
+      ],
+      "min": [
+        -0.6650000001490116,
+        0,
+        -0.1850000023841858
+      ],
+      "max": [
+        0.6650000001490116,
+        1.9650000236928462,
+        0.1850000023841858
+      ],
+      "glbBytes": 182988,
+      "reloadedMeshes": 85,
+      "dimensionError": 0
+    },
+    {
+      "id": "luminaria_piso",
+      "origin": "novo",
+      "meshes": 4,
+      "triangles": 208,
+      "finite": true,
+      "size": [
+        0.6000000238418579,
+        1.6600000075250865,
+        0.6000000238418579
+      ],
+      "min": [
+        -0.30000001192092896,
+        0,
+        -0.30000001192092896
+      ],
+      "max": [
+        0.30000001192092896,
+        1.6600000075250865,
+        0.30000001192092896
+      ],
+      "glbBytes": 17144,
+      "reloadedMeshes": 4,
+      "dimensionError": 0
+    },
+    {
+      "id": "vaso_planta",
+      "origin": "novo",
+      "meshes": 16,
+      "triangles": 824,
+      "finite": true,
+      "size": [
+        0.6949682813600023,
+        1.2250000017881393,
+        0.5321743962224355
+      ],
+      "min": [
+        -0.34748414068000116,
+        0,
+        -0.25717439622243543
+      ],
+      "max": [
+        0.34748414068000116,
+        1.2250000017881393,
+        0.275
+      ],
+      "glbBytes": 25608,
+      "reloadedMeshes": 16,
+      "dimensionError": 0
+    },
+    {
+      "id": "quadro_parede",
+      "origin": "novo",
+      "meshes": 3,
+      "triangles": 602,
+      "finite": true,
+      "size": [
+        0.8799999952316284,
+        0.6399999856948853,
+        0.07049999985098838
+      ],
+      "min": [
+        -0.4399999976158142,
+        0,
+        -0.027499999850988388
+      ],
+      "max": [
+        0.4399999976158142,
+        0.6399999856948853,
+        0.043
+      ],
+      "glbBytes": 71916,
+      "reloadedMeshes": 3,
+      "dimensionError": 0
+    },
+    {
+      "id": "janela",
+      "origin": "novo",
+      "meshes": 7,
+      "triangles": 2100,
+      "finite": true,
+      "size": [
+        1.6900000017881394,
+        1.340000033378601,
+        0.25999999046325684
+      ],
+      "min": [
+        -0.8450000008940697,
+        0,
+        -0.06999999523162842
+      ],
+      "max": [
+        0.8450000008940697,
+        1.340000033378601,
+        0.18999999523162842
+      ],
+      "glbBytes": 179880,
+      "reloadedMeshes": 7,
+      "dimensionError": 0
+    },
+    {
+      "id": "porta",
+      "origin": "novo",
+      "meshes": 7,
+      "triangles": 1840,
+      "finite": true,
+      "size": [
+        1.090000033378601,
+        2.2700000017881394,
+        0.17250000387430192
+      ],
+      "min": [
+        -0.5450000166893005,
+        0,
+        -0.07500000298023224
+      ],
+      "max": [
+        0.5450000166893005,
+        2.2700000017881394,
+        0.09750000089406968
+      ],
+      "glbBytes": 124172,
+      "reloadedMeshes": 7,
+      "dimensionError": 0
+    },
+    {
+      "id": "cama",
+      "origin": "novo",
+      "meshes": 15,
+      "triangles": 4500,
+      "finite": true,
+      "size": [
+        1.5499999523162842,
+        0.9499999934434891,
+        2.1399999625980852
+      ],
+      "min": [
+        -0.7749999761581421,
+        0,
+        -1.100000000745058
+      ],
+      "max": [
+        0.7749999761581421,
+        0.9499999934434891,
+        1.0399999618530273
+      ],
+      "glbBytes": 212656,
+      "reloadedMeshes": 15,
+      "dimensionError": 0
+    },
+    {
+      "id": "criado_mudo",
+      "origin": "novo",
+      "meshes": 9,
+      "triangles": 2700,
+      "finite": true,
+      "size": [
+        0.5299999713897705,
+        0.5300000043213368,
+        0.5375000049546361
+      ],
+      "min": [
+        -0.26499998569488525,
+        0,
+        -0.24500000476837158
+      ],
+      "max": [
+        0.26499998569488525,
+        0.5300000043213368,
+        0.29250000018626454
+      ],
+      "glbBytes": 121860,
+      "reloadedMeshes": 9,
+      "dimensionError": 0
+    },
+    {
+      "id": "armario",
+      "origin": "novo",
+      "meshes": 6,
+      "triangles": 1800,
+      "finite": true,
+      "size": [
+        1.4800000190734863,
+        2.0999999046325684,
+        0.69249999769032
+      ],
+      "min": [
+        -0.7400000095367432,
+        0,
+        -0.3149999976158142
+      ],
+      "max": [
+        0.7400000095367432,
+        2.0999999046325684,
+        0.3775000000745058
+      ],
+      "glbBytes": 120656,
+      "reloadedMeshes": 6,
+      "dimensionError": 0
+    },
+    {
+      "id": "escrivaninha",
+      "origin": "novo",
+      "meshes": 10,
+      "triangles": 3000,
+      "finite": true,
+      "size": [
+        1.4500000476837158,
+        0.8100000049173832,
+        0.6725000132992864
+      ],
+      "min": [
+        -0.7250000238418579,
+        0,
+        -0.33000001311302185
+      ],
+      "max": [
+        0.7250000238418579,
+        0.8100000049173832,
+        0.34250000018626453
+      ],
+      "glbBytes": 151664,
+      "reloadedMeshes": 10,
+      "dimensionError": 0
+    },
+    {
+      "id": "carteira_escolar",
+      "origin": "novo",
+      "meshes": 8,
+      "triangles": 2400,
+      "finite": true,
+      "size": [
+        0.800000011920929,
+        0.7699999886006117,
+        0.5600000023841858
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.2800000011920929
+      ],
+      "max": [
+        0.4000000059604645,
+        0.7699999886006117,
+        0.2800000011920929
+      ],
+      "glbBytes": 121568,
+      "reloadedMeshes": 8,
+      "dimensionError": 0
+    },
+    {
+      "id": "cadeira_escolar",
+      "origin": "novo",
+      "meshes": 8,
+      "triangles": 2400,
+      "finite": true,
+      "size": [
+        0.4699999988079071,
+        0.8800000008940697,
+        0.46500000454485413
+      ],
+      "min": [
+        -0.23499999940395355,
+        0,
+        -0.23500000037252902
+      ],
+      "max": [
+        0.23499999940395355,
+        0.8800000008940697,
+        0.23000000417232513
+      ],
+      "glbBytes": 121460,
+      "reloadedMeshes": 8,
+      "dimensionError": 0
+    },
+    {
+      "id": "quadro_escolar",
+      "origin": "novo",
+      "meshes": 6,
+      "triangles": 1204,
+      "finite": true,
+      "size": [
+        2.7300000190734863,
+        1.3600000128149987,
+        0.20000000298023224
+      ],
+      "min": [
+        -1.3650000095367432,
+        0,
+        -0.04000000149011612
+      ],
+      "max": [
+        1.3650000095367432,
+        1.3600000128149987,
+        0.16000000149011612
+      ],
+      "glbBytes": 147820,
+      "reloadedMeshes": 6,
+      "dimensionError": 0
+    },
+    {
+      "id": "relogio",
+      "origin": "novo",
+      "meshes": 16,
+      "triangles": 4392,
+      "finite": true,
+      "size": [
+        0.3799999952316284,
+        0.3799999952316284,
+        0.0894999999031425
+      ],
+      "min": [
+        -0.1899999976158142,
+        0,
+        -0.02749999985098843
+      ],
+      "max": [
+        0.1899999976158142,
+        0.3799999952316284,
+        0.062000000052154065
+      ],
+      "glbBytes": 108548,
+      "reloadedMeshes": 16,
+      "dimensionError": 0
+    },
+    {
+      "id": "livros",
+      "origin": "novo",
+      "meshes": 6,
+      "triangles": 1800,
+      "finite": true,
+      "size": [
+        0.325000011920929,
+        0.17899999970197678,
+        0.23399999737739563
+      ],
+      "min": [
+        -0.15000000596046448,
+        0,
+        -0.11699999868869781
+      ],
+      "max": [
+        0.17500000596046447,
+        0.17899999970197678,
+        0.11699999868869781
+      ],
+      "glbBytes": 61772,
+      "reloadedMeshes": 6,
+      "dimensionError": 0
+    },
+    {
+      "id": "mochila",
+      "origin": "novo",
+      "meshes": 5,
+      "triangles": 1344,
+      "finite": true,
+      "size": [
+        0.30000001192092896,
+        0.49899999171495435,
+        0.26249999951571223
+      ],
+      "min": [
+        -0.15000000596046448,
+        0,
+        -0.11750000018626451
+      ],
+      "max": [
+        0.15000000596046448,
+        0.49899999171495435,
+        0.14499999932944774
+      ],
+      "glbBytes": 95448,
+      "reloadedMeshes": 5,
+      "dimensionError": 0
+    },
+    {
+      "id": "tv_console",
+      "origin": "novo",
+      "meshes": 12,
+      "triangles": 3302,
+      "finite": true,
+      "size": [
+        1.4500000476837158,
+        1.439999993890524,
+        0.49250000435858965
+      ],
+      "min": [
+        -0.7250000238418579,
+        0,
+        -0.23000000417232513
+      ],
+      "max": [
+        0.7250000238418579,
+        1.439999993890524,
+        0.2625000001862645
+      ],
+      "glbBytes": 189260,
+      "reloadedMeshes": 12,
+      "dimensionError": 0
+    },
+    {
+      "id": "cerca_escola",
+      "origin": "novo",
+      "meshes": 17,
+      "triangles": 5100,
+      "finite": true,
+      "size": [
+        3.1599999964237213,
+        1.5,
+        0.1599999964237213
+      ],
+      "min": [
+        -1.5799999982118607,
+        0,
+        -0.07999999821186066
+      ],
+      "max": [
+        1.5799999982118607,
+        1.5,
+        0.07999999821186066
+      ],
+      "glbBytes": 95552,
+      "reloadedMeshes": 17,
+      "dimensionError": 0
+    },
+    {
+      "id": "ponto_onibus",
+      "origin": "novo",
+      "meshes": 10,
+      "triangles": 2702,
+      "finite": true,
+      "size": [
+        3.049999952316284,
+        2.4649999940395353,
+        1.4449999737739563
+      ],
+      "min": [
+        -1.524999976158142,
+        0,
+        -0.7149999737739563
+      ],
+      "max": [
+        1.524999976158142,
+        2.4649999940395353,
+        0.73
+      ],
+      "glbBytes": 164924,
+      "reloadedMeshes": 10,
+      "dimensionError": 0
+    },
+    {
+      "id": "escola",
+      "origin": "novo",
+      "meshes": 32,
+      "triangles": 8704,
+      "finite": true,
+      "size": [
+        10,
+        4.77000004798174,
+        6.177716131215352
+      ],
+      "min": [
+        -5,
+        0,
+        -2.8277161073734933
+      ],
+      "max": [
+        5,
+        4.77000004798174,
+        3.350000023841858
+      ],
+      "glbBytes": 410888,
+      "reloadedMeshes": 32,
+      "dimensionError": 0
+    },
+    {
+      "id": "modulo_sala",
+      "origin": "novo",
+      "meshes": 20,
+      "triangles": 6000,
+      "finite": true,
+      "size": [
+        8.059999998658895,
+        2.9699999509751795,
+        6.14599999871105
+      ],
+      "min": [
+        -4.0599999986588955,
+        -0.11999999865889549,
+        -3.0599999986588955
+      ],
+      "max": [
+        4,
+        2.849999952316284,
+        3.086000000052154
+      ],
+      "glbBytes": 184876,
+      "reloadedMeshes": 20,
+      "dimensionError": 0
+    }
+  ],
+  "presets": [
+    {
+      "id": "sala",
+      "objects": 12,
+      "meshes": 187,
+      "glbBytes": 1428884,
+      "dimensionError": 0,
+      "jsonRoundTrip": true
+    },
+    {
+      "id": "quarto",
+      "objects": 12,
+      "meshes": 100,
+      "glbBytes": 1429728,
+      "dimensionError": 0,
+      "jsonRoundTrip": true
+    },
+    {
+      "id": "aula",
+      "objects": 35,
+      "meshes": 359,
+      "glbBytes": 1442472,
+      "dimensionError": 0,
+      "jsonRoundTrip": true
+    },
+    {
+      "id": "escola",
+      "objects": 12,
+      "meshes": 139,
+      "glbBytes": 1369824,
+      "dimensionError": 0,
+      "jsonRoundTrip": true
+    },
+    {
+      "id": "bairro",
+      "objects": 15,
+      "meshes": 289,
+      "glbBytes": 3706272,
+      "dimensionError": 0,
+      "jsonRoundTrip": true
+    },
+    {
+      "id": "praca",
+      "objects": 12,
+      "meshes": 144,
+      "glbBytes": 1405516,
+      "dimensionError": 0,
+      "jsonRoundTrip": true
+    }
+  ],
+  "failures": [],
+  "scale": {
+    "units": "meters",
+    "rafa": 1.85,
+    "kai": 1.98,
+    "newDoorHeight": 2.27,
+    "schoolDoorLeafHeight": 2.22,
+    "chairSeatTop": 0.485,
+    "schoolSeatTop": 0.485,
+    "diningTableTop": 0.79,
+    "schoolDeskTop": 0.77,
+    "note": "A referência visual permanece no estúdio. Assentos de adulto em 0,43–0,49 m; personagens menores podem precisar de cadeira elevada ou apoio de pés na encenação."
+  },
+  "summary": {
+    "assets": 61,
+    "imported": 34,
+    "new": 27,
+    "presets": 6,
+    "skyBackdrops": 3,
+    "pass": true
+  }
+}

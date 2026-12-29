@@ -1,0 +1,40 @@
+{
+  "characters": [
+    {
+      "id": "rafa",
+      "animations": 18,
+      "joints": 43,
+      "colorMeshes": 1,
+      "maxPoseDifferenceH": 3.251066635233542e-8
+    },
+    {
+      "id": "lua",
+      "animations": 18,
+      "joints": 43,
+      "colorMeshes": 1,
+      "maxPoseDifferenceH": 3.4471927944696765e-8
+    },
+    {
+      "id": "beto",
+      "animations": 18,
+      "joints": 43,
+      "colorMeshes": 1,
+      "maxPoseDifferenceH": 2.6473656148007763e-8
+    },
+    {
+      "id": "cida",
+      "animations": 18,
+      "joints": 43,
+      "colorMeshes": 1,
+      "maxPoseDifferenceH": 2.794923885039967e-8
+    },
+    {
+      "id": "kai",
+      "animations": 18,
+      "joints": 43,
+      "colorMeshes": 1,
+      "maxPoseDifferenceH": 2.7794766611028068e-8
+    }
+  ],
+  "failures": []
+}

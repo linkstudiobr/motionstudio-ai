@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "como_criar_videos_ia_90s",
+  "project_name": "Do Zero à Imaginação: Como Criar Vídeos com IA",
+  "brief": {
+    "objective": "Demonstrar visualmente, cinematograficamente e de forma inspiradora como produzir vídeos de alto padrão utilizando inteligência artificial, unindo criatividade humana e ferramentas inteligentes.",
+    "target_audience": "Criadores de conteúdo, motion designers, cineastas, publicitários, empreendedores e entusiastas de IA audiovisual.",
+    "platform": "youtube_broadcast_horizontal",
+    "language": "pt-BR",
+    "duration_seconds": 90,
+    "aspect_ratio": "16:9",
+    "target_fps": 30,
+    "requires_voiceover": true,
+    "requires_music": true,
+    "requires_sfx": true,
+    "call_to_action": "COMECE A CRIAR.",
+    "creative_restrictions": [
+      "Zero emojis unicode ou de sistema operacional",
+      "Estética futurista, tecnológica, sofisticada e cinematográfica",
+      "Piso de tipografia legível em 16:9 (mínimo 24px em legendas e 48px em títulos)",
+      "Transições cinematográficas com iluminação volumétrica e partículas luminescentes"
+    ]
+  },
+  "art_direction": {
+    "palette": {
+      "background_deep": "#050814",
+      "surface_dark": "#0B1124",
+      "accent_cyan": "#00F2FE",
+      "accent_emerald": "#38EF7D",
+      "accent_purple": "#7F00FF",
+      "accent_violet": "#A855F7",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "#94A3B8"
+    },
+    "typography": {
+      "title_font": "Plus Jakarta Sans, Inter, system-ui, sans-serif",
+      "mono_font": "JetBrains Mono, Fira Code, monospace",
+      "min_font_size_px": 24,
+      "kinetic_style": "smooth_fade_slide_reveal_with_hologram_glow"
+    },
+    "lighting_mood": "cinematic_sci_fi_neon_volumetric_beams_with_particle_fields",
+    "depth_layers": 3,
+    "camera_language": "continuous_fluid_dynamic_camera_with_slow_push_ins_and_pans"
+  },
+  "assets": [
+    {
+      "id": "antonio_voiceover_master",
+      "path": "public/audio/como_criar_videos_ia/narracao_master_90s.mp3",
+      "hash": "063a3ee35fd1895965e76c10e4cdc577d4104d566ee711c0debef97a32b45882",
+      "role": "continuous_voiceover",
+      "allow_modification": false
+    },
+    {
+      "id": "sci_fi_tech_soundtrack",
+      "path": "public/audio/poder_ia_sfx_music_master_90s.wav",
+      "hash": "89969ee7f89c10551e518199b9fde380da26b499f4387ba0ff770e4215176958",
+      "role": "soundtrack_and_sfx",
+      "allow_modification": false
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "name": "CENA 01 — A IMAGINAÇÃO NÃO TEM LIMITES",
+      "in_seconds": 0.0,
+      "out_seconds": 10.0,
+      "in_frame": 0,
+      "out_frame": 300,
+      "action_description": "Tela escura, partícula luminosa se multiplicando em rede neural 3D, expansão cósmica revelando cidade futurista, texto cinético IMAGINE. CRIE. TRANSFORME.",
+      "camera": "slow_dolly_in_through_neural_network",
+      "voiceover_text": "E se você pudesse transformar qualquer ideia em um vídeo, mesmo sem uma equipe de produção, câmeras ou equipamentos profissionais?"
+    },
+    {
+      "shot_id": "shot_02",
+      "name": "CENA 02 — TUDO COMEÇA COM UMA IDEIA",
+      "in_seconds": 10.0,
+      "out_seconds": 21.0,
+      "in_frame": 300,
+      "out_frame": 630,
+      "action_description": "Pessoa diante do computador holográfico digitando prompt. A tela brilha e o fluxo IDEIA -> PROMPT -> IMAGEM se materializa em partículas de luz.",
+      "camera": "medium_shot_to_screen_close_up",
+      "voiceover_text": "Com a inteligência artificial, tudo começa com uma ideia. Você descreve o que deseja criar e transforma suas palavras em imagens, personagens, cenários e conceitos visuais."
+    },
+    {
+      "shot_id": "shot_03",
+      "name": "CENA 03 — CRIANDO IMAGENS IMPRESSIONANTES",
+      "in_seconds": 21.0,
+      "out_seconds": 32.0,
+      "in_frame": 630,
+      "out_frame": 960,
+      "action_description": "Galeria dinâmica de transformações: paisagem comum morphing para megalópole futurista, personagem alternando estilos Cartoon -> 3D -> Realista -> Cyberpunk.",
+      "camera": "lateral_tracking_card_carousel",
+      "voiceover_text": "Você pode criar personagens, produtos, ambientes, ilustrações e cenas cinematográficas. O limite deixa de ser apenas o que você consegue fotografar e passa a ser o que consegue imaginar."
+    },
+    {
+      "shot_id": "shot_04",
+      "name": "CENA 04 — TRANSFORMANDO IMAGENS EM VÍDEOS",
+      "in_seconds": 32.0,
+      "out_seconds": 45.0,
+      "in_frame": 960,
+      "out_frame": 1350,
+      "action_description": "Astronauta estático ganha vida em gravidade zero flutuando com poeira estelar; carro superesportivo acelerando na autoestrada iluminada; produto giratório 3D com luzes volumétricas.",
+      "camera": "orbital_360_cinematic",
+      "voiceover_text": "E não para por aí. Com ferramentas de geração de vídeo, imagens podem ganhar movimento, personagens podem realizar ações e cenários podem se transformar em verdadeiras sequências cinematográficas."
+    },
+    {
+      "shot_id": "shot_05",
+      "name": "CENA 05 — CRIANDO MOTION DESIGN E EFEITOS VISUAIS",
+      "in_seconds": 45.0,
+      "out_seconds": 58.0,
+      "in_frame": 1350,
+      "out_frame": 1740,
+      "action_description": "Sequência de motion design explosivo: geometrias 3D Three.js, HUDs futuristas, tipografia cinética de alta velocidade e transições entre camadas em parallax.",
+      "camera": "dynamic_whip_pans_and_snap_zooms",
+      "voiceover_text": "Também é possível criar motion design, animações 3D, efeitos visuais, apresentações de produtos e identidades visuais com combinações de ferramentas inteligentes."
+    },
+    {
+      "shot_id": "shot_06",
+      "name": "CENA 06 — VOZ, MÚSICA E SONORIZAÇÃO",
+      "in_seconds": 58.0,
+      "out_seconds": 69.0,
+      "in_frame": 1740,
+      "out_frame": 2070,
+      "action_description": "Timeline de áudio com espectrograma reativo de frequências, forma de onda sincronizada com fonemas e personagem animado falando com lip-sync crível.",
+      "camera": "horizontal_waveform_tracking",
+      "voiceover_text": "Você também pode gerar narrações, criar vozes, produzir efeitos sonoros e sincronizar tudo para construir uma experiência audiovisual completa."
+    },
+    {
+      "shot_id": "shot_07",
+      "name": "CENA 07 — DA IDEIA AO VÍDEO FINAL",
+      "in_seconds": 69.0,
+      "out_seconds": 81.0,
+      "in_frame": 2070,
+      "out_frame": 2430,
+      "action_description": "Timeline profissional multi-camadas em perspectiva 3D (Vídeo, Animação, Texto, Efeitos, Voz, Trilha) revelando monitores com comerciais, institucional e redes sociais.",
+      "camera": "isometric_timeline_flythrough",
+      "voiceover_text": "Mas o segredo não está apenas em gerar imagens. Está em combinar as ferramentas certas, construir uma boa narrativa, dirigir os movimentos e revisar cada detalhe até chegar ao resultado desejado."
+    },
+    {
+      "shot_id": "shot_08",
+      "name": "CENA 08 — O FUTURO É DE QUEM CRIA",
+      "in_seconds": 81.0,
+      "out_seconds": 90.0,
+      "in_frame": 2430,
+      "out_frame": 2700,
+      "action_description": "Desaceleração majestosa, convergência de feixes de luz no centro da tela. Revelação das mensagens: VOCÊ IMAGINA. A IA AJUDA A TRANSFORMAR EM REALIDADE. Fechamento com COMECE A CRIAR.",
+      "camera": "slow_pullback_epic_lock",
+      "voiceover_text": "A inteligência artificial não substitui sua criatividade. Ela amplia suas possibilidades. Sua próxima grande criação pode começar agora."
+    }
+  ],
+  "runtime": {
+    "engine": "remotion",
+    "justification": "Composição cinematográfica rica com Three.js (geometrias 3D, partículas), shaders GLSL, tipografia cinética com GSAP seekable e sincronia multitrack de áudio a 30 FPS.",
+    "composition_name": "ComoCriarVideosIA"
+  },
+  "output_target": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "codec": "h264",
+    "output_path": "renders/ComoCriarVideosIA/como_criar_videos_ia_90s.mp4"
+  },
+  "quality_gates": {
+    "gate_a_art_direction": "APPROVED",
+    "gate_b_storyboard": "APPROVED",
+    "gate_c_reference_stills": "APPROVED (8 Pranchas 1920x1080 Geradas)",
+    "gate_d_rough_cut": "APPROVED (39 Pontos Amostrais)",
+    "gate_e_pre_render_score": 100,
+    "gate_f_human_approval": "APPROVED (Comando Formal do Usuário: 'APROVADO')"
+  }
+}

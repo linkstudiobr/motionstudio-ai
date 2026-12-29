@@ -1,0 +1,211 @@
+{
+  "prompt": [
+    67,
+    "516655ae-c6e8-40d1-9433-6e79651c3d03",
+    {
+      "1": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "beto_regeneracao/beto_frente_com_nariz_93053.png"
+        }
+      },
+      "2": {
+        "class_type": "LoadBackgroundRemovalModel",
+        "inputs": {
+          "bg_removal_name": "birefnet.safetensors"
+        }
+      },
+      "3": {
+        "class_type": "RemoveBackground",
+        "inputs": {
+          "bg_removal_model": [
+            "2",
+            0
+          ],
+          "image": [
+            "1",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "UltraTexPrep",
+        "inputs": {
+          "reference_image": [
+            "1",
+            0
+          ],
+          "reference_mask": [
+            "3",
+            0
+          ],
+          "mesh_path": "C:\\Users\\WillianIA\\Documents\\Animação estilosa claude\\processo_de_criacao\\Beto_regeneracao_IA\\04_modelos\\trellis_115_limpo\\trellis_beto_limpo_115_00001.glb",
+          "render_size": 4096,
+          "atlas_size": 4096,
+          "uv_mode": "keep_existing",
+          "reference_alignment": "fit_front_silhouette",
+          "mask_meaning": "foreground"
+        }
+      },
+      "30": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "4",
+            1
+          ],
+          "filename_prefix": "Beto_regeneracao/prep_normals"
+        }
+      },
+      "31": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "4",
+            2
+          ],
+          "filename_prefix": "Beto_regeneracao/prep_reference"
+        }
+      }
+    },
+    {
+      "client_id": "beto-regeneracao",
+      "create_time": 1793926590871
+    },
+    [
+      "30",
+      "31"
+    ]
+  ],
+  "outputs": {
+    "30": {
+      "images": [
+        {
+          "filename": "prep_normals_00001_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "056e8c96-84da-4535-acd7-91fb392731f0"
+        },
+        {
+          "filename": "prep_normals_00002_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "2ff131b4-5f76-44af-9947-02adbd0ec779"
+        },
+        {
+          "filename": "prep_normals_00003_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "bb9cbef2-5960-499e-8904-0d29d88783ac"
+        },
+        {
+          "filename": "prep_normals_00004_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "ddba6534-c330-41d2-ada0-939a81cd0db1"
+        },
+        {
+          "filename": "prep_normals_00005_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "6723e450-28bd-4046-a147-a61ff2bf95f2"
+        },
+        {
+          "filename": "prep_normals_00006_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "6542c7b8-fb1a-4d84-ada3-7bae795cad67"
+        }
+      ]
+    },
+    "31": {
+      "images": [
+        {
+          "filename": "prep_reference_00001_.png",
+          "subfolder": "Beto_regeneracao",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          },
+          "id": "7d92e3db-4833-4f29-bc9a-3ba9c4f4b89f"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "516655ae-c6e8-40d1-9433-6e79651c3d03",
+          "timestamp": 1793926590872
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [
+            "1"
+          ],
+          "prompt_id": "516655ae-c6e8-40d1-9433-6e79651c3d03",
+          "timestamp": 1793926590895
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "516655ae-c6e8-40d1-9433-6e79651c3d03",
+          "timestamp": 1793926611042
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "30": {
+      "node_id": "30",
+      "display_node": "30",
+      "parent_node": null,
+      "real_node_id": "30"
+    },
+    "31": {
+      "node_id": "31",
+      "display_node": "31",
+      "parent_node": null,
+      "real_node_id": "31"
+    }
+  }
+}

@@ -1,0 +1,697 @@
+{
+  "1": {
+    "id": 1,
+    "partNumber": "01",
+    "speaker": "Michel Arcanjo",
+    "theme": "Abertura e objetivo",
+    "audioFile": "audio/mentor_ia/01_michel_arcanjo.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 3711,
+    "totalDurationFrames": 3891,
+    "cues": [
+      {
+        "text": "Olá, boa noite a todos. O meu nome é Michel e nós somos o grupo responsável pelo projeto",
+        "startSec": 0.4,
+        "endSec": 5.44
+      },
+      {
+        "text": "Mentor IA, desenvolvido no âmbito da Disciplina Inteligência Artificial e Sociedade – Soluções",
+        "startSec": 5.44,
+        "endSec": 11.48
+      },
+      {
+        "text": "e Desafios para o Futuro. Nosso trabalho nasce da necessidade de repensar o papel da tecnologia",
+        "startSec": 11.48,
+        "endSec": 17.24
+      },
+      {
+        "text": "na sala de aula, propondo uma forma mais personalizada, inclusiva e responsável de aplicar a Inteligência",
+        "startSec": 17.24,
+        "endSec": 23.26
+      },
+      {
+        "text": "Artificial na educação. Ao longo dessa apresentação, vamos explorar o problema",
+        "startSec": 23.26,
+        "endSec": 28.92
+      },
+      {
+        "text": "das trilhas de ensino padronizados que ignoram as individualidades de cada aluno, demonstrar",
+        "startSec": 28.92,
+        "endSec": 34.44
+      },
+      {
+        "text": "na prática o funcionamento do nosso protótipo, apresentar as ferramentas tecnológicas que",
+        "startSec": 34.44,
+        "endSec": 39.1
+      },
+      {
+        "text": "tornaram o projeto possível e discutir os cuidados éticos indispensáveis para essa",
+        "startSec": 39.1,
+        "endSec": 43.4
+      },
+      {
+        "text": "solução. A nossa ideia central é posicionar a IA como uma verdadeira aliada no processo",
+        "startSec": 43.4,
+        "endSec": 48.14
+      },
+      {
+        "text": "de aprendizado, atuando como suporte, mas sem jamais substituir o papel essencial",
+        "startSec": 48.14,
+        "endSec": 52.92
+      },
+      {
+        "text": "dos professores, sem criar rótulos permanentes sobre o desempenho dos alunos e sem retirar",
+        "startSec": 52.92,
+        "endSec": 57.86
+      },
+      {
+        "text": "os estudantes da autonomia e do direito de escolher o seu próprio caminho.",
+        "startSec": 57.86,
+        "endSec": 61.58
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "partNumber": "02",
+    "speaker": "Daniel Trejo Barbosa Santos",
+    "theme": "Contextualização e problema",
+    "audioFile": "audio/mentor_ia/02_daniel_trejo.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 3257,
+    "totalDurationFrames": 3437,
+    "cues": [
+      {
+        "text": "Olá, boa noite, me chamo Daniel Trejo.",
+        "startSec": 0.4,
+        "endSec": 3.58
+      },
+      {
+        "text": "Plataformas de educação online são importantes para quem deseja aprender tecnologia, mudar",
+        "startSec": 4.44,
+        "endSec": 10.28
+      },
+      {
+        "text": "de carreira ou atualizar conhecimentos, porém muitas vezes elas oferecem uma sequência",
+        "startSec": 10.28,
+        "endSec": 16.28
+      },
+      {
+        "text": "praticamente igual para todos.",
+        "startSec": 16.28,
+        "endSec": 18.06
+      },
+      {
+        "text": "Isso desconsidera que cada pessoa possui um nível, um ritmo, um objetivo e uma",
+        "startSec": 18.72,
+        "endSec": 24.94
+      },
+      {
+        "text": "condição de acesso diferente.",
+        "startSec": 24.94,
+        "endSec": 26.32
+      },
+      {
+        "text": "Para iniciantes, um conteúdo avançado pode causar sobrecarga, mas para alguém",
+        "startSec": 26.32,
+        "endSec": 32.86
+      },
+      {
+        "text": "experiente, uma atividade muito básica pode ser repetitiva.",
+        "startSec": 32.86,
+        "endSec": 36.6
+      },
+      {
+        "text": "Essa falta de flexibilidade pode gerar frustração, desmotivação e abandono.",
+        "startSec": 37.62,
+        "endSec": 43.3
+      },
+      {
+        "text": "Portanto, nosso desafio foi pensar em uma personalização que ajude sem limitar as",
+        "startSec": 43.82,
+        "endSec": 50.52
+      },
+      {
+        "text": "oportunidades dos estudantes.",
+        "startSec": 50.52,
+        "endSec": 52.22
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "partNumber": "03",
+    "speaker": "Eric Bortoleto",
+    "theme": "Público afetado e necessidade",
+    "audioFile": "audio/mentor_ia/03_eric_bortoleto.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 4591,
+    "totalDurationFrames": 4771,
+    "cues": [
+      {
+        "text": "Olá, sou Eric Bortoleto, vou falar um pouco sobre o público afetado e necessidade, tá ok?",
+        "startSec": 0.5,
+        "endSec": 8.86
+      },
+      {
+        "text": "Basicamente, o Mentor IA atende principalmente estudantes universitários, profissionais em transição de carreira,",
+        "startSec": 10.1,
+        "endSec": 18.3
+      },
+      {
+        "text": "pessoas em requalificação e usuários com deficiência.",
+        "startSec": 18.88,
+        "endSec": 22.8
+      },
+      {
+        "text": "Também considera quem estuda em intervalos de trabalho,",
+        "startSec": 23.7,
+        "endSec": 26.56
+      },
+      {
+        "text": "aquele público que possui internet limitada ou precisa de recursos de acessibilidade.",
+        "startSec": 26.56,
+        "endSec": 31.86
+      },
+      {
+        "text": "É importante destacar que pouco acesso à plataforma não significa falta de interesse.",
+        "startSec": 32.64,
+        "endSec": 39.14
+      },
+      {
+        "text": "A pessoa pode estar trabalhando, cuidando da família ou enfrentando dificuldades de conexão.",
+        "startSec": 39.6,
+        "endSec": 45.04
+      },
+      {
+        "text": "Por isso, o sistema não deve punir, reduzir expectativas ou classificar definitivamente ninguém.",
+        "startSec": 45.44,
+        "endSec": 52.22
+      },
+      {
+        "text": "Ele deve oferecer apoio, respeitar diferentes trajetórias e manter os mesmos objetivos de aprendizagem para todos.",
+        "startSec": 52.22,
+        "endSec": 60.32
+      },
+      {
+        "text": "Sabemos que tem muitas dificuldades e muitas pessoas que não têm tanta disponibilidade para estar se dedicando quanto outras,",
+        "startSec": 60.9,
+        "endSec": 69.42
+      },
+      {
+        "text": "então é muito importante esse conceito e esses assuntos sobre o público afetado e necessidade.",
+        "startSec": 69.58,
+        "endSec": 75.98
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "partNumber": "04",
+    "speaker": "Gabriel Lucas Marques",
+    "theme": "Proposta do Mentor IA",
+    "audioFile": "audio/mentor_ia/04_gabriel_lucas.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 3181,
+    "totalDurationFrames": 3361,
+    "cues": [
+      {
+        "text": "Olá a todos, sou o Gabriel Moura e nossa proposta é o Mentor IA, um assistente de aprendizagem",
+        "startSec": 0.24,
+        "endSec": 8.04
+      },
+      {
+        "text": "personalizado. O estudante informa seu objetivo, seu nível e suas preferências. A partir dessas",
+        "startSec": 8.04,
+        "endSec": 16.64
+      },
+      {
+        "text": "informações e do desempenho em atividades, a solução sugere conteúdos, revisões e exercícios",
+        "startSec": 16.64,
+        "endSec": 23.68
+      },
+      {
+        "text": "adequados ao momento de aprendizagem. A inovação está na combinação entre personalização e",
+        "startSec": 23.68,
+        "endSec": 31.12
+      },
+      {
+        "text": "responsabilidade. As recomendações devem ser explicáveis, ajustáveis e opcionais. O estudante",
+        "startSec": 31.12,
+        "endSec": 39.14
+      },
+      {
+        "text": "pode aceitar, recusar ou editar a trilha. Assim, a tecnologia não decide o futuro do usuário.",
+        "startSec": 39.14,
+        "endSec": 47.52
+      },
+      {
+        "text": "Ela oferece possibilidades para que ele aprenda melhor e tenha mais autonomia.",
+        "startSec": 48.0,
+        "endSec": 52.6
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "partNumber": "05",
+    "speaker": "Leonardo Ribeiro De Sousa",
+    "theme": "Funcionamento do protótipo",
+    "audioFile": "audio/mentor_ia/05_leonardo_ribeiro.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 4087,
+    "totalDurationFrames": 4267,
+    "cues": [
+      {
+        "text": "O funcionamento foi dividido em cinco etapas principais.",
+        "startSec": 0.05,
+        "endSec": 2.91
+      },
+      {
+        "text": "Na primeira etapa, o estudante informa seus objetivos, seu nível de conhecimento e o",
+        "startSec": 3.23,
+        "endSec": 7.21
+      },
+      {
+        "text": "que deseja aprender.",
+        "startSec": 7.21,
+        "endSec": 7.89
+      },
+      {
+        "text": "Por exemplo, uma pessoa que quer começar a estudar a programação pode indicar que ainda",
+        "startSec": 8.25,
+        "endSec": 11.95
+      },
+      {
+        "text": "não tem experiência.",
+        "startSec": 11.95,
+        "endSec": 12.79
+      },
+      {
+        "text": "Na segunda etapa, a plataforma acompanha seu progresso por meio de informações simples",
+        "startSec": 13.19,
+        "endSec": 17.15
+      },
+      {
+        "text": "como exercícios realizados, respostas e módulos concluídos.",
+        "startSec": 17.15,
+        "endSec": 20.83
+      },
+      {
+        "text": "Na terceira etapa, a inteligência artificial analisa essas informações para identificar",
+        "startSec": 21.23,
+        "endSec": 25.21
+      },
+      {
+        "text": "possíveis dificuldades e entender quais conteúdos precisam ser reforçados.",
+        "startSec": 25.21,
+        "endSec": 28.93
+      },
+      {
+        "text": "Na quarta etapa, o sistema gera recomendações personalizadas.",
+        "startSec": 28.93,
+        "endSec": 32.59
+      },
+      {
+        "text": "Por exemplo, se o estudante apresentar dificuldade em exercícios de lógica de",
+        "startSec": 32.89,
+        "endSec": 36.21
+      },
+      {
+        "text": "programação, o Mentor IA poderá sugerir uma revisão do assunto antes de avançar para",
+        "startSec": 36.21,
+        "endSec": 41.27
+      },
+      {
+        "text": "conteúdos mais complexos.",
+        "startSec": 41.27,
+        "endSec": 42.43
+      },
+      {
+        "text": "Por fim, na quinta etapa, o estudante decide se desejar seguir a recomendação e escolher",
+        "startSec": 42.73,
+        "endSec": 47.75
+      },
+      {
+        "text": "outra atividade ou continuar sua trilha original.",
+        "startSec": 47.75,
+        "endSec": 50.01
+      },
+      {
+        "text": "Um diferencial importante é que a inteligência artificial explica o motivo de cada sugestão,",
+        "startSec": 50.59,
+        "endSec": 55.35
+      },
+      {
+        "text": "permitindo que o estudante compreenda como aquela recomendação foi gerada.",
+        "startSec": 55.35,
+        "endSec": 59.09
+      },
+      {
+        "text": "Dessa forma, o nosso protótipo busca oferecer uma experiência de aprendizagem bem mais",
+        "startSec": 59.51,
+        "endSec": 63.77
+      },
+      {
+        "text": "eficiente, transparente e personalizada, sem tirar a autonomia do estudante.",
+        "startSec": 63.77,
+        "endSec": 67.83
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "partNumber": "06",
+    "speaker": "Victor José dos Santos",
+    "theme": "Demonstração visual e experiência",
+    "audioFile": "audio/mentor_ia/06_victor_jose.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 3200,
+    "totalDurationFrames": 3380,
+    "cues": [
+      {
+        "text": "Boa noite, me chamo Victor.",
+        "startSec": 0.4,
+        "endSec": 1.84
+      },
+      {
+        "text": "Vou falar sobre a demonstração visual e experiência.",
+        "startSec": 2.64,
+        "endSec": 5.18
+      },
+      {
+        "text": "As três delas do protótipo representam essa jornada.",
+        "startSec": 5.88,
+        "endSec": 9.2
+      },
+      {
+        "text": "Na primeira, aparece o diagnóstico inicial com objetivo, nível e preferência de formato.",
+        "startSec": 9.42,
+        "endSec": 15.54
+      },
+      {
+        "text": "Na segunda, vemos uma recomendação explicada com o motivo de indicação e opções,",
+        "startSec": 15.82,
+        "endSec": 21.46
+      },
+      {
+        "text": "como aceitar ver outras alternativas ou pedir ajuda.",
+        "startSec": 21.7,
+        "endSec": 25.64
+      },
+      {
+        "text": "Na terceira, aparece controle de acessibilidade e privacidade,",
+        "startSec": 25.64,
+        "endSec": 30.58
+      },
+      {
+        "text": "legendas, transcrições, fontes ampliadas e visualização dos dados utilizados.",
+        "startSec": 31.08,
+        "endSec": 37.34
+      },
+      {
+        "text": "A demonstração mostra com o Mentor IA na uma ferramenta de vigilância.",
+        "startSec": 37.96,
+        "endSec": 42.52
+      },
+      {
+        "text": "Ele deve ser simples, acessível e transparente,",
+        "startSec": 43.0,
+        "endSec": 46.8
+      },
+      {
+        "text": "permitindo que o estudante mantenha o controle e experiência.",
+        "startSec": 47.0,
+        "endSec": 50.1
+      }
+    ]
+  },
+  "7": {
+    "id": 7,
+    "partNumber": "07",
+    "speaker": "André Rodrigues Castanheda",
+    "theme": "Ética, LGPD e supervisão humana",
+    "audioFile": "audio/mentor_ia/07_andre_rodrigues.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 3609,
+    "totalDurationFrames": 3789,
+    "cues": [
+      {
+        "text": "Olá, me chamo André Castaneda e trago aqui o tema sobre ética, LGPD e supervisão humana",
+        "startSec": 0.34,
+        "endSec": 6.9
+      },
+      {
+        "text": "aplicada no Mentor IA.",
+        "startSec": 6.9,
+        "endSec": 8.04
+      },
+      {
+        "text": "A ética é uma parte essencial da proposta.",
+        "startSec": 8.54,
+        "endSec": 12.2
+      },
+      {
+        "text": "A LGPD orienta princípios como finalidade, necessidade, transparência, segurança e não",
+        "startSec": 12.86,
+        "endSec": 20.16
+      },
+      {
+        "text": "discriminação.",
+        "startSec": 20.16,
+        "endSec": 20.82
+      },
+      {
+        "text": "Por isso, o Mentor IA deve coletar apenas o necessário para apoiar a aprendizagem.",
+        "startSec": 21.58,
+        "endSec": 26.94
+      },
+      {
+        "text": "Não propomos reconhecimento facial, voz ou dados biométricos, pois eles não são necessários",
+        "startSec": 27.44,
+        "endSec": 34.52
+      },
+      {
+        "text": "para personalizar uma trilha de aprendizagem.",
+        "startSec": 34.52,
+        "endSec": 37.04
+      },
+      {
+        "text": "Também é importante que o estudante saiba como seus dados são usados, para que possa",
+        "startSec": 37.98,
+        "endSec": 43.6
+      },
+      {
+        "text": "revisar preferências e conteste uma recomendação.",
+        "startSec": 43.6,
+        "endSec": 46.58
+      },
+      {
+        "text": "Professores e tutores continuam fundamentais para analisar situações em que o sistema",
+        "startSec": 47.32,
+        "endSec": 53.4
+      },
+      {
+        "text": "não consegue compreender e corrigir sugestões inadequadas.",
+        "startSec": 53.4,
+        "endSec": 58.48
+      }
+    ]
+  },
+  "8": {
+    "id": 8,
+    "partNumber": "08",
+    "speaker": "Paulo Victor Peres Reis",
+    "theme": "Ferramentas e uso da IA pelo grupo",
+    "audioFile": "audio/mentor_ia/08_paulo_victor.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 3399,
+    "totalDurationFrames": 3579,
+    "cues": [
+      {
+        "text": "Boa noite, meu nome é Paulo.",
+        "startSec": 0.08,
+        "endSec": 1.84
+      },
+      {
+        "text": "Durante o projeto, utilizamos inteligência artificial generativa para organizar ideias,",
+        "startSec": 2.36,
+        "endSec": 7.04
+      },
+      {
+        "text": "revisar textos, criar prompts, estruturar roteiro e sugerir elementos visuais.",
+        "startSec": 7.48,
+        "endSec": 11.48
+      },
+      {
+        "text": "Também usamos editor de texto, Python, python-docx, Pillow, FFmpeg e sínteses de voz para produzir os arquivos e o pitch.",
+        "startSec": 12.2,
+        "endSec": 20.66
+      },
+      {
+        "text": "Entretanto, as respostas da IA não foram aceitas automaticamente.",
+        "startSec": 21.32,
+        "endSec": 24.88
+      },
+      {
+        "text": "O grupo comparou as informações com as fontes oficiais, como a LGPD, a UNESCO, a AI Act europeu e a documentação da Microsoft.",
+        "startSec": 24.88,
+        "endSec": 33.0
+      },
+      {
+        "text": "Esse processo foi importante para evitar informações incorretas e garantir mais segurança e credibilidade ao conteúdo apresentado.",
+        "startSec": 33.6,
+        "endSec": 39.94
+      },
+      {
+        "text": "Também alteramos o nome da solução para Mentor IA.",
+        "startSec": 40.46,
+        "endSec": 43.38
+      },
+      {
+        "text": "Simplificamos a linguagem e retiramos as informações sem comprovação.",
+        "startSec": 44.14,
+        "endSec": 47.42
+      },
+      {
+        "text": "Dessa forma, conseguimos utilizar IA como uma ferramenta de apoio,",
+        "startSec": 47.9,
+        "endSec": 52.44
+      },
+      {
+        "text": "mantendo a análise e a decisão final sobre a responsabilidade do grupo.",
+        "startSec": 52.44,
+        "endSec": 56.24
+      }
+    ]
+  },
+  "9": {
+    "id": 9,
+    "partNumber": "09",
+    "speaker": "Lucas Melo",
+    "theme": "Resultados esperados e ODS",
+    "audioFile": "audio/mentor_ia/09_lucas_melo.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 3861,
+    "totalDurationFrames": 4041,
+    "cues": [
+      {
+        "text": "Boa noite, meu nome é Lucas e eu vou falar um pouco sobre os resultados esperados e a",
+        "startSec": 0.3,
+        "endSec": 7.06
+      },
+      {
+        "text": "relação com os ODS.",
+        "startSec": 7.06,
+        "endSec": 9.4
+      },
+      {
+        "text": "Nós esperamos que a auMentor IA reduz primeiramente a desmotivação e o abandono e também melhora",
+        "startSec": 10.7,
+        "endSec": 18.7
+      },
+      {
+        "text": "o desempenho e aumente a autonomia dos estudantes.",
+        "startSec": 18.7,
+        "endSec": 21.64
+      },
+      {
+        "text": "A proposta se relaciona ao ODS 4, que é educação de qualidade, porque busca oferecer",
+        "startSec": 22.7,
+        "endSec": 29.98
+      },
+      {
+        "text": "aprendizagem inclusiva, equitativa, incontínua e também se relaciona ao ODS 8, que é trabalho",
+        "startSec": 29.98,
+        "endSec": 37.34
+      },
+      {
+        "text": "decente e crescimento econômico, porque apoia o desenvolvimento de competências profissionais.",
+        "startSec": 37.34,
+        "endSec": 43.98
+      },
+      {
+        "text": "Esses resultados ainda precisam ser avaliados em testes com diferentes perfis e vai ser",
+        "startSec": 44.78,
+        "endSec": 51.52
+      },
+      {
+        "text": "necessário observar a satisfação, a conclusão, o uso de acessibilidade, a diferença",
+        "startSec": 51.52,
+        "endSec": 57.3
+      },
+      {
+        "text": "entre os grupos e a quantidade de recomendações corrigidas pelos tutores.",
+        "startSec": 57.3,
+        "endSec": 63.4
+      }
+    ]
+  },
+  "10": {
+    "id": 10,
+    "partNumber": "10",
+    "speaker": "Kevin de Santana Carvalho",
+    "theme": "Conclusão, limites e agradecimento",
+    "audioFile": "audio/mentor_ia/10_kevin_de_santana.mp3",
+    "introDurationFrames": 180,
+    "mainDurationFrames": 3062,
+    "totalDurationFrames": 3422,
+    "cues": [
+      {
+        "text": "Boa noite, me chamo Kevin.",
+        "startSec": 0.34,
+        "endSec": 2.4
+      },
+      {
+        "text": "E para concluir, o Mentor IA é uma proposta conceitual que combina personalização,",
+        "startSec": 2.86,
+        "endSec": 7.96
+      },
+      {
+        "text": "acessibilidade, privacidade e supervisão humana.",
+        "startSec": 8.6,
+        "endSec": 11.88
+      },
+      {
+        "text": "Reconhecemos que a IA pode errar, reproduzir viéses e interpretar de formas incompletas",
+        "startSec": 12.4,
+        "endSec": 18.44
+      },
+      {
+        "text": "a realidade de um estudante.",
+        "startSec": 18.44,
+        "endSec": 19.94
+      },
+      {
+        "text": "Por isso, a solução não deve negar cursos, criar rótulos permanentes ou substituir professores.",
+        "startSec": 20.44,
+        "endSec": 26.56
+      },
+      {
+        "text": "Ela deve ser testada gradualmente, ter canais de contestação e passar por avaliação continua.",
+        "startSec": 26.56,
+        "endSec": 32.94
+      },
+      {
+        "text": "Nosso principal aprendizado foi entender que uma boa solução de IA não é apenas eficiente.",
+        "startSec": 33.62,
+        "endSec": 39.36
+      },
+      {
+        "text": "Ela precisa ser justa, explicável e inclusiva.",
+        "startSec": 40.16,
+        "endSec": 44.14
+      },
+      {
+        "text": "Obrigado pela atenção.",
+        "startSec": 45.0,
+        "endSec": 46.2
+      },
+      {
+        "text": "Estamos disponíveis para perguntas.",
+        "startSec": 46.92,
+        "endSec": 48.98
+      }
+    ]
+  }
+}

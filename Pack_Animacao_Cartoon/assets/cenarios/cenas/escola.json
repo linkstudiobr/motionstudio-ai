@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "units": "meters",
+  "title": "Pátio da escola",
+  "presetId": "escola",
+  "sky": "dia",
+  "reference": "rafa",
+  "referencePosition": [
+    1.25,
+    0.02,
+    3.9
+  ],
+  "style": {
+    "mode": "comic",
+    "outline": true,
+    "widthCSSPixels": 3,
+    "halftone": 0.65,
+    "dotSpacingCSSPixels": 7,
+    "shadowThreshold": 0.16
+  },
+  "camera": [
+    13,
+    8.999999999999998,
+    16.000000000000004
+  ],
+  "target": [
+    0,
+    1.6,
+    -1
+  ],
+  "objects": [
+    {
+      "id": "chao",
+      "params": {
+        "type": "concreto",
+        "size": 25
+      },
+      "label": "Chão (terreno)",
+      "origin": "reaproveitado",
+      "pos": [
+        0,
+        -0.02,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "escola",
+      "params": {},
+      "label": "Escola de bairro",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        -3.8
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arvore_redonda",
+      "params": {
+        "height": 4.8,
+        "leaf": "#7e9d6c"
+      },
+      "label": "Árvore de copa redonda",
+      "origin": "reaproveitado",
+      "pos": [
+        -7,
+        0,
+        -2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arvore_frutifera",
+      "params": {
+        "leaf": "#6d9265"
+      },
+      "label": "Árvore frutífera",
+      "origin": "reaproveitado",
+      "pos": [
+        7,
+        0,
+        -1
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "banco",
+      "params": {},
+      "label": "Banco de praça",
+      "origin": "reaproveitado",
+      "pos": [
+        -5,
+        0,
+        2.3
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "lixeira",
+      "params": {},
+      "label": "Lixeira",
+      "origin": "reaproveitado",
+      "pos": [
+        -6.3,
+        0,
+        2.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "banco",
+      "params": {},
+      "label": "Banco de praça",
+      "origin": "reaproveitado",
+      "pos": [
+        5,
+        0,
+        2.3
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cerca_escola",
+      "params": {},
+      "label": "Grade escolar",
+      "origin": "novo",
+      "pos": [
+        -5.3,
+        0,
+        5.5
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cerca_escola",
+      "params": {},
+      "label": "Grade escolar",
+      "origin": "novo",
+      "pos": [
+        5.3,
+        0,
+        5.5
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "poste_luz",
+      "params": {},
+      "label": "Poste de luz",
+      "origin": "reaproveitado",
+      "pos": [
+        -8,
+        0,
+        5
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arbusto",
+      "params": {},
+      "label": "Arbusto",
+      "origin": "reaproveitado",
+      "pos": [
+        -4.8,
+        0,
+        -0.8
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arbusto",
+      "params": {},
+      "label": "Arbusto",
+      "origin": "reaproveitado",
+      "pos": [
+        4.8,
+        0,
+        -0.8
+      ],
+      "yaw": 0,
+      "scale": 1
+    }
+  ]
+}

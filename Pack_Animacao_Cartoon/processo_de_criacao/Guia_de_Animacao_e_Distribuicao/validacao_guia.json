@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "shots": 4,
+  "cameraSamples": 1928,
+  "raySamplesPerCamera": 99,
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "negativeControls": 2,
+  "math": "deterministic",
+  "adapter": "contract tested with fake character; real film not rendered",
+  "scope": "Geometria parcial do cômodo; sem teste de oclusão por atores/móveis ou qualidade artística"
+}

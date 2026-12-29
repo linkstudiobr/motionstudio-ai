@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-06T18:11:23.079Z",
+  "inputs": [
+    {
+      "path": "assets/Modelos refeitos no Pixal/Rafa.glb",
+      "pass": true
+    },
+    {
+      "path": "assets/Modelos refeitos no Pixal/Lua.glb",
+      "pass": true
+    },
+    {
+      "path": "assets/Modelos refeitos no Pixal/Beto.glb",
+      "pass": true
+    },
+    {
+      "path": "assets/Modelos refeitos no Pixal/Cida.glb",
+      "pass": true
+    },
+    {
+      "path": "assets/Modelos refeitos no Pixal/Kai.glb",
+      "pass": true
+    }
+  ],
+  "copied": [
+    {
+      "path": "assets/cenarios/importados/scenery/buildings.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/construction.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/generico.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/houses.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/index.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/kit.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/props.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/roads.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/trees.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/scenery/vehicles.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    },
+    {
+      "path": "assets/cenarios/importados/characters/helpers.js",
+      "originalUnchanged": true,
+      "copyUnchanged": true
+    }
+  ],
+  "runtime": [
+    {
+      "path": "src/v3/pixal.js",
+      "equalsApprovedSnapshot": true
+    },
+    {
+      "path": "src/core/rig.js",
+      "equalsApprovedSnapshot": true
+    },
+    {
+      "path": "src/core/character.js",
+      "equalsApprovedSnapshot": true
+    },
+    {
+      "path": "src/core/face.js",
+      "equalsApprovedSnapshot": true
+    },
+    {
+      "path": "src/anim/clips.js",
+      "equalsApprovedSnapshot": true
+    }
+  ],
+  "pass": true
+}

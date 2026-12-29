@@ -1,0 +1,317 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "beto_regeneracao/beto_frente_com_nariz_93053.png"
+    }
+  },
+  "2": {
+    "class_type": "LoadBackgroundRemovalModel",
+    "inputs": {
+      "bg_removal_name": "birefnet.safetensors"
+    }
+  },
+  "3": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "bg_removal_model": [
+        "2",
+        0
+      ],
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "UltraTexPrep",
+    "inputs": {
+      "reference_image": [
+        "1",
+        0
+      ],
+      "reference_mask": [
+        "3",
+        0
+      ],
+      "mesh_path": "C:\\Users\\WillianIA\\Documents\\Anima\u00e7\u00e3o estilosa claude\\processo_de_criacao\\Beto_regeneracao_IA\\04_modelos\\trellis_115_limpo\\trellis_beto_limpo_115_00001.glb",
+      "render_size": 4096,
+      "atlas_size": 4096,
+      "uv_mode": "keep_existing",
+      "reference_alignment": "fit_front_silhouette",
+      "mask_meaning": "foreground"
+    }
+  },
+  "5": {
+    "class_type": "UnetLoaderGGUF",
+    "inputs": {
+      "unet_name": "flux-2-klein-base-9b-Q8_0.gguf"
+    }
+  },
+  "6": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "type": "flux2",
+      "device": "default"
+    }
+  },
+  "7": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "8": {
+    "class_type": "UltraTexForegroundDecoder",
+    "inputs": {
+      "vae": [
+        "7",
+        0
+      ],
+      "decoder_name": "ultratex_flux2_decoder.pt"
+    }
+  },
+  "9": {
+    "class_type": "UltraTexTextEncode",
+    "inputs": {
+      "clip": [
+        "6",
+        0
+      ],
+      "text": ""
+    }
+  },
+  "10": {
+    "class_type": "UltraTexLoraLoader",
+    "inputs": {
+      "model": [
+        "5",
+        0
+      ],
+      "lora_name": "ultratex_flux2.safetensors",
+      "strength": 1.0
+    }
+  },
+  "11": {
+    "class_type": "UltraTexLoraLoader",
+    "inputs": {
+      "model": [
+        "5",
+        0
+      ],
+      "lora_name": "ultratex_flux2_mr.safetensors",
+      "strength": 1.0
+    }
+  },
+  "12": {
+    "class_type": "UltraTexSampler",
+    "inputs": {
+      "model": [
+        "10",
+        0
+      ],
+      "vae": [
+        "8",
+        0
+      ],
+      "positive": [
+        "9",
+        0
+      ],
+      "prep": [
+        "4",
+        0
+      ],
+      "resolution": 1024,
+      "steps": 25,
+      "seed": 715,
+      "guidance": 4.0,
+      "drop_background_tokens": true,
+      "memory_factor": 0.0,
+      "attention": "ultratex_sparse",
+      "sparse_topk": 0.2,
+      "token_chunk": 4096,
+      "denoise": 1.0
+    }
+  },
+  "13": {
+    "class_type": "UltraTexSampler",
+    "inputs": {
+      "model": [
+        "11",
+        0
+      ],
+      "vae": [
+        "8",
+        0
+      ],
+      "positive": [
+        "9",
+        0
+      ],
+      "prep": [
+        "4",
+        0
+      ],
+      "resolution": 1024,
+      "steps": 25,
+      "seed": 715,
+      "guidance": 4.0,
+      "drop_background_tokens": true,
+      "memory_factor": 0.0,
+      "attention": "ultratex_sparse",
+      "sparse_topk": 0.2,
+      "token_chunk": 4096,
+      "denoise": 1.0
+    }
+  },
+  "14": {
+    "class_type": "UltraTexRotateRig",
+    "inputs": {
+      "prep": [
+        "4",
+        0
+      ],
+      "azimuth": 45.0,
+      "elevation": 0.0,
+      "elevation_mode": "per view"
+    }
+  },
+  "15": {
+    "class_type": "UltraTexRenderViews",
+    "inputs": {
+      "prep": [
+        "14",
+        0
+      ],
+      "source_prep": [
+        "4",
+        0
+      ],
+      "source_views": [
+        "12",
+        0
+      ],
+      "resolution": 1024,
+      "keep_above": 0.75,
+      "keep_feather": 0.1
+    }
+  },
+  "16": {
+    "class_type": "UltraTexSampler",
+    "inputs": {
+      "model": [
+        "10",
+        0
+      ],
+      "vae": [
+        "8",
+        0
+      ],
+      "positive": [
+        "9",
+        0
+      ],
+      "prep": [
+        "14",
+        0
+      ],
+      "resolution": 1024,
+      "steps": 25,
+      "seed": 715,
+      "guidance": 4.0,
+      "drop_background_tokens": true,
+      "memory_factor": 0.0,
+      "attention": "ultratex_sparse",
+      "sparse_topk": 0.2,
+      "token_chunk": 4096,
+      "denoise": 0.6,
+      "init_views": [
+        "15",
+        0
+      ],
+      "keep_mask": [
+        "15",
+        1
+      ]
+    }
+  },
+  "20": {
+    "class_type": "UltraTexBake",
+    "inputs": {
+      "prep": [
+        "4",
+        0
+      ],
+      "albedo_views": [
+        "12",
+        0
+      ],
+      "metallic_roughness_views": [
+        "13",
+        0
+      ],
+      "texture_size": 4096,
+      "filename_prefix": "Beto_regeneracao/ultratex_10v_715",
+      "view_weight_power": 4.0,
+      "best_view_mix": 0.5,
+      "edge_feather_px": 6.0,
+      "fusion": "two_band",
+      "detail_sharpness": 32.0,
+      "exposure_match": true,
+      "hole_fill": "mesh",
+      "views_2_weight": 0.6,
+      "prep_2": [
+        "14",
+        0
+      ],
+      "albedo_views_2": [
+        "16",
+        0
+      ],
+      "views_2_use": "no top/bottom"
+    }
+  },
+  "21": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "12",
+        2
+      ],
+      "filename_prefix": "Beto_regeneracao/ultratex_715_albedo"
+    }
+  },
+  "22": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "13",
+        2
+      ],
+      "filename_prefix": "Beto_regeneracao/ultratex_715_material"
+    }
+  },
+  "23": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "20",
+        2
+      ],
+      "filename_prefix": "Beto_regeneracao/ultratex_715_preview"
+    }
+  },
+  "24": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "20",
+        1
+      ],
+      "filename_prefix": "Beto_regeneracao/ultratex_715_atlas"
+    }
+  }
+}

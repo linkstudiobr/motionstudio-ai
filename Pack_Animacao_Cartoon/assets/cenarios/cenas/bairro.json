@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "units": "meters",
+  "title": "Rua de bairro",
+  "presetId": "bairro",
+  "sky": "tarde",
+  "reference": "rafa",
+  "referencePosition": [
+    -4.3,
+    0.2,
+    10
+  ],
+  "style": {
+    "mode": "comic",
+    "outline": true,
+    "widthCSSPixels": 3,
+    "halftone": 0.65,
+    "dotSpacingCSSPixels": 7,
+    "shadowThreshold": 0.16
+  },
+  "camera": [
+    20.000000000000007,
+    16.999999999999996,
+    26.000000000000007
+  ],
+  "target": [
+    0,
+    1.4,
+    0
+  ],
+  "objects": [
+    {
+      "id": "chao",
+      "params": {
+        "type": "grama",
+        "size": 38
+      },
+      "label": "Chão (terreno)",
+      "origin": "reaproveitado",
+      "pos": [
+        0,
+        -0.08,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "rua_reta",
+      "params": {
+        "length": 28,
+        "crosswalk": true
+      },
+      "label": "Rua reta",
+      "origin": "reaproveitado",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "casa_simples",
+      "params": {
+        "variant": "amarela"
+      },
+      "label": "Casa simples",
+      "origin": "reaproveitado",
+      "pos": [
+        -9,
+        0,
+        -3
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1
+    },
+    {
+      "id": "sobrado",
+      "params": {},
+      "label": "Sobrado",
+      "origin": "reaproveitado",
+      "pos": [
+        9,
+        0,
+        -6
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": 1
+    },
+    {
+      "id": "loja",
+      "params": {
+        "variant": "padaria"
+      },
+      "label": "Loja",
+      "origin": "reaproveitado",
+      "pos": [
+        9,
+        0,
+        5
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": 1
+    },
+    {
+      "id": "casa_moderna",
+      "params": {},
+      "label": "Casa moderna",
+      "origin": "reaproveitado",
+      "pos": [
+        -10,
+        0,
+        9
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1
+    },
+    {
+      "id": "carro_hatch",
+      "params": {},
+      "label": "Carro hatch",
+      "origin": "reaproveitado",
+      "pos": [
+        -1.7,
+        0.07,
+        4
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "carro_sedan",
+      "params": {},
+      "label": "Carro sedã",
+      "origin": "reaproveitado",
+      "pos": [
+        1.7,
+        0.07,
+        -5
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "ponto_onibus",
+      "params": {},
+      "label": "Abrigo de ônibus",
+      "origin": "novo",
+      "pos": [
+        4.8,
+        0.2,
+        -1
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": 1
+    },
+    {
+      "id": "poste_luz",
+      "params": {},
+      "label": "Poste de luz",
+      "origin": "reaproveitado",
+      "pos": [
+        -4.6,
+        0.2,
+        -2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "poste_luz",
+      "params": {},
+      "label": "Poste de luz",
+      "origin": "reaproveitado",
+      "pos": [
+        4.6,
+        0.2,
+        8
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arvore_redonda",
+      "params": {
+        "leaf": "#7c9966"
+      },
+      "label": "Árvore de copa redonda",
+      "origin": "reaproveitado",
+      "pos": [
+        -6,
+        0,
+        3
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "arvore_redonda",
+      "params": {
+        "leaf": "#7c9966"
+      },
+      "label": "Árvore de copa redonda",
+      "origin": "reaproveitado",
+      "pos": [
+        7,
+        0,
+        13
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "lixeira",
+      "params": {},
+      "label": "Lixeira",
+      "origin": "reaproveitado",
+      "pos": [
+        5,
+        0.2,
+        1.5
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "placa_pare",
+      "params": {},
+      "label": "Placa PARE",
+      "origin": "reaproveitado",
+      "pos": [
+        -4.4,
+        0.2,
+        7
+      ],
+      "yaw": 0,
+      "scale": 1
+    }
+  ]
+}

@@ -1,0 +1,2839 @@
+{
+  "EmptyLatentHunyuan3Dv2": {
+    "input": {
+      "required": {
+        "resolution": [
+          "INT",
+          {
+            "default": 3072,
+            "min": 1,
+            "max": 8192
+          }
+        ],
+        "batch_size": [
+          "INT",
+          {
+            "tooltip": "The number of latent images in the batch.",
+            "default": 1,
+            "min": 1,
+            "max": 4096
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "resolution",
+        "batch_size"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "LATENT"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "LATENT"
+    ],
+    "output_tooltips": [
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "EmptyLatentHunyuan3Dv2",
+    "display_name": "Empty Hunyuan 3D v2 Latent",
+    "description": "",
+    "python_module": "comfy_extras.nodes_hunyuan3d",
+    "category": "model/latent/hunyuan 3d",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "Hunyuan3Dv2Conditioning": {
+    "input": {
+      "required": {
+        "clip_vision_output": [
+          "CLIP_VISION_OUTPUT",
+          {}
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "clip_vision_output"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    "output_is_list": [
+      false,
+      false
+    ],
+    "output_name": [
+      "positive",
+      "negative"
+    ],
+    "output_tooltips": [
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "Hunyuan3Dv2Conditioning",
+    "display_name": null,
+    "description": "",
+    "python_module": "comfy_extras.nodes_hunyuan3d",
+    "category": "model/conditioning/hunyuan 3d",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "Hunyuan3Dv2ConditioningMultiView": {
+    "input": {
+      "required": {},
+      "optional": {
+        "front": [
+          "CLIP_VISION_OUTPUT",
+          {}
+        ],
+        "left": [
+          "CLIP_VISION_OUTPUT",
+          {}
+        ],
+        "back": [
+          "CLIP_VISION_OUTPUT",
+          {}
+        ],
+        "right": [
+          "CLIP_VISION_OUTPUT",
+          {}
+        ]
+      }
+    },
+    "input_order": {
+      "required": [],
+      "optional": [
+        "front",
+        "left",
+        "back",
+        "right"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    "output_is_list": [
+      false,
+      false
+    ],
+    "output_name": [
+      "positive",
+      "negative"
+    ],
+    "output_tooltips": [
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "Hunyuan3Dv2ConditioningMultiView",
+    "display_name": null,
+    "description": "",
+    "python_module": "comfy_extras.nodes_hunyuan3d",
+    "category": "model/conditioning/hunyuan 3d",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "VAEDecodeHunyuan3D": {
+    "input": {
+      "required": {
+        "samples": [
+          "LATENT",
+          {}
+        ],
+        "vae": [
+          "VAE",
+          {}
+        ],
+        "num_chunks": [
+          "INT",
+          {
+            "advanced": true,
+            "default": 8000,
+            "min": 1000,
+            "max": 500000
+          }
+        ],
+        "octree_resolution": [
+          "INT",
+          {
+            "advanced": true,
+            "default": 256,
+            "min": 16,
+            "max": 512
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "samples",
+        "vae",
+        "num_chunks",
+        "octree_resolution"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "VOXEL"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "VOXEL"
+    ],
+    "output_tooltips": [
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "VAEDecodeHunyuan3D",
+    "display_name": "Hunyuan 3D VAE Decode",
+    "description": "",
+    "python_module": "comfy_extras.nodes_hunyuan3d",
+    "category": "model/latent/hunyuan 3d",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "Trellis2Conditioning": {
+    "input": {
+      "required": {
+        "clip_vision_model": [
+          "CLIP_VISION",
+          {}
+        ],
+        "image": [
+          "IMAGE",
+          {
+            "tooltip": "Preprocessed image from ImageCropToMask (pad_factor=1.0 for TRELLIS.2)."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "clip_vision_model",
+        "image"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    "output_is_list": [
+      false,
+      false
+    ],
+    "output_name": [
+      "positive",
+      "negative"
+    ],
+    "output_tooltips": [
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "Trellis2Conditioning",
+    "display_name": "Trellis2 Conditioning",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/conditioning/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "Pixal3DMultiViewConditioning": {
+    "input": {
+      "required": {
+        "clip_vision_model": [
+          "CLIP_VISION",
+          {
+            "tooltip": "DINOv3 ViT-L/16 ClipVision with bundled NAF weights."
+          }
+        ],
+        "fov": [
+          "FLOAT",
+          {
+            "tooltip": "Horizontal FOV in degrees of the views as framed: 20 for rig renders and most multi-view generators, or MoGeGeometryToFOV on one of the views for photos.",
+            "default": 20.0,
+            "min": 1.0,
+            "max": 170.0,
+            "step": 0.01,
+            "round": false
+          }
+        ]
+      },
+      "optional": {
+        "front": [
+          "IMAGE",
+          {
+            "tooltip": "Square view of the object's front side, with alpha or on a black background, framed like the rig: the object spans about 1/1.1 of the frame at its widest, the same scale in every view. The first connected view (front, left, back, right order) is the front the mesh is posed to."
+          }
+        ],
+        "left": [
+          "IMAGE",
+          {
+            "tooltip": "Square view of the object's left side, with alpha or on a black background, framed like the rig: the object spans about 1/1.1 of the frame at its widest, the same scale in every view. The first connected view (front, left, back, right order) is the front the mesh is posed to."
+          }
+        ],
+        "back": [
+          "IMAGE",
+          {
+            "tooltip": "Square view of the object's back side, with alpha or on a black background, framed like the rig: the object spans about 1/1.1 of the frame at its widest, the same scale in every view. The first connected view (front, left, back, right order) is the front the mesh is posed to."
+          }
+        ],
+        "right": [
+          "IMAGE",
+          {
+            "tooltip": "Square view of the object's right side, with alpha or on a black background, framed like the rig: the object spans about 1/1.1 of the frame at its widest, the same scale in every view. The first connected view (front, left, back, right order) is the front the mesh is posed to."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "clip_vision_model",
+        "fov"
+      ],
+      "optional": [
+        "front",
+        "left",
+        "back",
+        "right"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    "output_is_list": [
+      false,
+      false
+    ],
+    "output_name": [
+      "positive",
+      "negative"
+    ],
+    "output_tooltips": [
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "Pixal3DMultiViewConditioning",
+    "display_name": "Pixal3D Multi-View Conditioning",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/conditioning/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "Trellis2ShapeStage": {
+    "input": {
+      "required": {
+        "positive": [
+          "CONDITIONING",
+          {}
+        ],
+        "negative": [
+          "CONDITIONING",
+          {}
+        ],
+        "voxel": [
+          "VOXEL",
+          {
+            "tooltip": "Dense structure voxel from VaeDecodeStructureTrellis2."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "positive",
+        "negative",
+        "voxel"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "CONDITIONING",
+      "CONDITIONING",
+      "LATENT"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "positive",
+      "negative",
+      "LATENT"
+    ],
+    "output_tooltips": [
+      null,
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "Trellis2ShapeStage",
+    "display_name": "Trellis2 Shape Stage",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/conditioning/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "EmptyTrellis2LatentStructure": {
+    "input": {
+      "required": {
+        "batch_size": [
+          "INT",
+          {
+            "tooltip": "The number of latent images in the batch.",
+            "default": 1,
+            "min": 1,
+            "max": 4096
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "batch_size"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "LATENT"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "LATENT"
+    ],
+    "output_tooltips": [
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "EmptyTrellis2LatentStructure",
+    "display_name": "Empty Trellis2 Latent Structure",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/latent/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "Trellis2TextureStage": {
+    "input": {
+      "required": {
+        "positive": [
+          "CONDITIONING",
+          {}
+        ],
+        "negative": [
+          "CONDITIONING",
+          {}
+        ],
+        "shape_latent": [
+          "LATENT",
+          {}
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "positive",
+        "negative",
+        "shape_latent"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "CONDITIONING",
+      "CONDITIONING",
+      "LATENT"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "positive",
+      "negative",
+      "LATENT"
+    ],
+    "output_tooltips": [
+      null,
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "Trellis2TextureStage",
+    "display_name": "Trellis2 Texture Stage",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/conditioning/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "VaeDecodeTextureTrellis": {
+    "input": {
+      "required": {
+        "samples": [
+          "LATENT",
+          {}
+        ],
+        "vae": [
+          "VAE",
+          {}
+        ],
+        "shape_subdivides": [
+          "SHAPE_SUBDIVIDES",
+          {
+            "tooltip": "Shape information used to guide higher-detail reconstruction during decoding. Helps preserve structure consistency at higher resolutions."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "samples",
+        "vae",
+        "shape_subdivides"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "VOXEL"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "voxel_colors"
+    ],
+    "output_tooltips": [
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "VaeDecodeTextureTrellis",
+    "display_name": "Trellis2 VAE Decode Texture",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/latent/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "VaeDecodeShapeTrellis": {
+    "input": {
+      "required": {
+        "samples": [
+          "LATENT",
+          {}
+        ],
+        "vae": [
+          "VAE",
+          {}
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "samples",
+        "vae"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "MESH",
+      "SHAPE_SUBDIVIDES"
+    ],
+    "output_is_list": [
+      false,
+      false
+    ],
+    "output_name": [
+      "mesh",
+      "shape_subdivides"
+    ],
+    "output_tooltips": [
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "VaeDecodeShapeTrellis",
+    "display_name": "Trellis2 VAE Decode Shape",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/latent/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "VaeDecodeStructureTrellis2": {
+    "input": {
+      "required": {
+        "samples": [
+          "LATENT",
+          {}
+        ],
+        "vae": [
+          "VAE",
+          {}
+        ],
+        "resolution": [
+          "COMBO",
+          {
+            "default": "32",
+            "multiselect": false,
+            "options": [
+              "32",
+              "64"
+            ]
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "samples",
+        "vae",
+        "resolution"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "VOXEL"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "voxel"
+    ],
+    "output_tooltips": [
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "VaeDecodeStructureTrellis2",
+    "display_name": "Trellis2 VAE Decode Structure",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/latent/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "Trellis2UpsampleStage": {
+    "input": {
+      "required": {
+        "positive": [
+          "CONDITIONING",
+          {}
+        ],
+        "negative": [
+          "CONDITIONING",
+          {}
+        ],
+        "shape_latent": [
+          "LATENT",
+          {
+            "tooltip": "The 512-resolution shape latent output from the first shape-stage KSampler."
+          }
+        ],
+        "vae": [
+          "VAE",
+          {}
+        ],
+        "target_resolution": [
+          "INT",
+          {
+            "tooltip": "Voxel resolution of the upsampled shape. Higher = more detail, more VRAM.",
+            "default": 1024,
+            "min": 1024,
+            "max": 2048,
+            "step": 128
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "positive",
+        "negative",
+        "shape_latent",
+        "vae",
+        "target_resolution"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "CONDITIONING",
+      "CONDITIONING",
+      "LATENT"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "positive",
+      "negative",
+      "LATENT"
+    ],
+    "output_tooltips": [
+      null,
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "Trellis2UpsampleStage",
+    "display_name": "Trellis2 Upsample Stage",
+    "description": "",
+    "python_module": "comfy_extras.nodes_trellis2",
+    "category": "model/conditioning/trellis",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": false,
+    "price_badge": null,
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "MeshyTextureMultiViewNode": {
+    "input": {
+      "required": {
+        "model": [
+          "COMBO",
+          {
+            "multiselect": false,
+            "options": [
+              "meshy-7"
+            ]
+          }
+        ],
+        "meshy_task_id": [
+          "MESHY_TASK_ID",
+          {}
+        ],
+        "multiview_images": [
+          "COMFY_AUTOGROW_V3",
+          {
+            "tooltip": "Reference views of the same object. The first image is the primary (front) view; the order of the remaining views does not matter.",
+            "template": {
+              "input": {
+                "required": {
+                  "image": [
+                    "IMAGE",
+                    {}
+                  ]
+                }
+              },
+              "prefix": "image",
+              "min": 1,
+              "max": 4
+            }
+          }
+        ],
+        "enable_original_uv": [
+          "BOOLEAN",
+          {
+            "tooltip": "Use the original UV of the model instead of generating new UVs. When enabled, Meshy preserves existing textures from the uploaded model. If the model has no original UV, the quality of the output might not be as good.",
+            "advanced": true,
+            "default": true
+          }
+        ],
+        "pbr": [
+          "BOOLEAN",
+          {
+            "advanced": true,
+            "default": false
+          }
+        ],
+        "texture_resolution": [
+          "COMBO",
+          {
+            "tooltip": "Base color texture resolution. Higher resolutions capture more surface detail.",
+            "multiselect": false,
+            "options": [
+              "2k",
+              "4k",
+              "8k"
+            ]
+          }
+        ]
+      },
+      "hidden": {
+        "auth_token_comfy_org": [
+          "AUTH_TOKEN_COMFY_ORG"
+        ],
+        "api_key_comfy_org": [
+          "API_KEY_COMFY_ORG"
+        ],
+        "unique_id": [
+          "UNIQUE_ID"
+        ],
+        "comfy_usage_source": [
+          "COMFY_USAGE_SOURCE"
+        ],
+        "prompt": [
+          "PROMPT"
+        ],
+        "extra_pnginfo": [
+          "EXTRA_PNGINFO"
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "model",
+        "meshy_task_id",
+        "multiview_images",
+        "enable_original_uv",
+        "pbr",
+        "texture_resolution"
+      ],
+      "hidden": [
+        "auth_token_comfy_org",
+        "api_key_comfy_org",
+        "unique_id",
+        "comfy_usage_source",
+        "prompt",
+        "extra_pnginfo"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "STRING",
+      "MESHY_TASK_ID",
+      "FILE_3D_GLB",
+      "FILE_3D_FBX"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "model_file",
+      "meshy_task_id",
+      "GLB",
+      "FBX"
+    ],
+    "output_tooltips": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "MeshyTextureMultiViewNode",
+    "display_name": "Meshy: Texture Model (Multi-View)",
+    "description": "Texture a previously created model using 1 to 4 reference views of the same object.",
+    "python_module": "comfy_api_nodes.nodes_meshy",
+    "category": "partner/3d/Meshy",
+    "output_node": true,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": true,
+    "price_badge": {
+      "engine": "jsonata",
+      "depends_on": {
+        "widgets": [
+          {
+            "name": "texture_resolution",
+            "type": "COMBO"
+          }
+        ],
+        "inputs": [],
+        "input_groups": []
+      },
+      "expr": "\n                (\n                  $credits := widgets.texture_resolution = \"8k\" ? 15 : 10;\n                  {\"type\":\"usd\",\"usd\": $credits * 0.0572}\n                )\n                "
+    },
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "TripoMultiviewToModelNode": {
+    "input": {
+      "required": {
+        "image": [
+          "IMAGE",
+          {}
+        ]
+      },
+      "optional": {
+        "image_left": [
+          "IMAGE",
+          {}
+        ],
+        "image_back": [
+          "IMAGE",
+          {}
+        ],
+        "image_right": [
+          "IMAGE",
+          {}
+        ],
+        "model_version": [
+          "COMBO",
+          {
+            "tooltip": "The model version to use for generation",
+            "multiselect": false,
+            "options": [
+              "v3.1-20260211",
+              "v3.0-20250812",
+              "v2.5-20250123"
+            ]
+          }
+        ],
+        "orientation": [
+          "COMBO",
+          {
+            "advanced": true,
+            "default": "default",
+            "multiselect": false,
+            "options": [
+              "align_image",
+              "default"
+            ]
+          }
+        ],
+        "texture": [
+          "BOOLEAN",
+          {
+            "tooltip": "Generate texture maps. Off returns bare geometry and ignores pbr.",
+            "default": true
+          }
+        ],
+        "pbr": [
+          "BOOLEAN",
+          {
+            "tooltip": "PBR material maps (base color, metallic, roughness, normal). Requires texture.",
+            "default": true
+          }
+        ],
+        "model_seed": [
+          "INT",
+          {
+            "advanced": true,
+            "default": 42,
+            "min": 0,
+            "max": 2147483647
+          }
+        ],
+        "texture_seed": [
+          "INT",
+          {
+            "advanced": true,
+            "default": 42,
+            "min": 0,
+            "max": 2147483647
+          }
+        ],
+        "texture_quality": [
+          "COMBO",
+          {
+            "tooltip": "detailed = HD textures, extreme = 8K Ultra textures.",
+            "advanced": true,
+            "default": "standard",
+            "multiselect": false,
+            "options": [
+              "standard",
+              "detailed",
+              "extreme"
+            ]
+          }
+        ],
+        "texture_alignment": [
+          "COMBO",
+          {
+            "advanced": true,
+            "default": "original_image",
+            "multiselect": false,
+            "options": [
+              "original_image",
+              "geometry"
+            ]
+          }
+        ],
+        "face_limit": [
+          "INT",
+          {
+            "tooltip": "Maximum face count. -1 lets Tripo pick adaptively (about 1.4M faces on v3.x standard, 2M on detailed). Tripo clamps silently: v2.5 at 500,000, quad meshes at 150,000.",
+            "advanced": true,
+            "default": -1,
+            "min": -1,
+            "max": 2000000
+          }
+        ],
+        "quad": [
+          "BOOLEAN",
+          {
+            "tooltip": "Quad mesh output. Tripo delivers quad meshes as FBX, so the result arrives on the FBX output and the GLB output stays empty.",
+            "advanced": true,
+            "default": false
+          }
+        ],
+        "geometry_quality": [
+          "COMBO",
+          {
+            "advanced": true,
+            "default": "standard",
+            "multiselect": false,
+            "options": [
+              "standard",
+              "detailed"
+            ]
+          }
+        ],
+        "smart_low_poly": [
+          "BOOLEAN",
+          {
+            "tooltip": "Low-poly mesh with clean, hand-crafted style topology (500-20,000 faces, quad 500-10,000). Best for simple subjects; complex ones may fail.",
+            "advanced": true,
+            "default": false
+          }
+        ],
+        "auto_size": [
+          "BOOLEAN",
+          {
+            "tooltip": "Scale textured models to their real-world size in meters. Tripo stores the size as the model's scene transform and bakes it in when the model is converted, rigged or retargeted; ignored without texture.",
+            "advanced": true,
+            "default": false
+          }
+        ]
+      },
+      "hidden": {
+        "auth_token_comfy_org": [
+          "AUTH_TOKEN_COMFY_ORG"
+        ],
+        "api_key_comfy_org": [
+          "API_KEY_COMFY_ORG"
+        ],
+        "unique_id": [
+          "UNIQUE_ID"
+        ],
+        "comfy_usage_source": [
+          "COMFY_USAGE_SOURCE"
+        ],
+        "prompt": [
+          "PROMPT"
+        ],
+        "extra_pnginfo": [
+          "EXTRA_PNGINFO"
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "image"
+      ],
+      "optional": [
+        "image_left",
+        "image_back",
+        "image_right",
+        "model_version",
+        "orientation",
+        "texture",
+        "pbr",
+        "model_seed",
+        "texture_seed",
+        "texture_quality",
+        "texture_alignment",
+        "face_limit",
+        "quad",
+        "geometry_quality",
+        "smart_low_poly",
+        "auto_size"
+      ],
+      "hidden": [
+        "auth_token_comfy_org",
+        "api_key_comfy_org",
+        "unique_id",
+        "comfy_usage_source",
+        "prompt",
+        "extra_pnginfo"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "STRING",
+      "MODEL_TASK_ID",
+      "FILE_3D_GLB",
+      "FILE_3D_FBX"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "model_file",
+      "model task_id",
+      "GLB",
+      "FBX"
+    ],
+    "output_tooltips": [
+      null,
+      null,
+      "Empty when quad is enabled.",
+      "Only populated when quad is enabled."
+    ],
+    "output_matchtypes": null,
+    "name": "TripoMultiviewToModelNode",
+    "display_name": "Tripo: Multiview to Model",
+    "description": "",
+    "python_module": "comfy_api_nodes.nodes_tripo",
+    "category": "partner/3d/Tripo",
+    "output_node": true,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": true,
+    "price_badge": {
+      "engine": "jsonata",
+      "depends_on": {
+        "widgets": [
+          {
+            "name": "model_version",
+            "type": "COMBO"
+          },
+          {
+            "name": "texture",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "quad",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "smart_low_poly",
+            "type": "BOOLEAN"
+          },
+          {
+            "name": "texture_quality",
+            "type": "COMBO"
+          },
+          {
+            "name": "geometry_quality",
+            "type": "COMBO"
+          }
+        ],
+        "inputs": [],
+        "input_groups": []
+      },
+      "expr": "\n                (\n                  $isV3OrLater := $contains(widgets.model_version,\"v3.\");\n                  $tq := widgets.texture_quality;\n                  $textureAddon := widgets.texture ? ($tq = \"extreme\" ? 20 : ($tq = \"detailed\" ? 10 : 0)) : 0;\n                  $geometryAddon := (widgets.geometry_quality = \"detailed\" and $isV3OrLater) ? 20 : 0;\n                  $credits := (widgets.texture ? 30 : 20)\n                    + (widgets.quad ? 5 : 0)\n                    + (widgets.smart_low_poly ? 10 : 0)\n                    + $textureAddon\n                    + $geometryAddon;\n                  {\"type\":\"usd\",\"usd\": $credits * 0.01, \"format\": {\"approximate\": true}}\n                )\n                "
+    },
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "TripoP1MultiviewToModelNode": {
+    "input": {
+      "required": {
+        "image": [
+          "IMAGE",
+          {
+            "tooltip": "Front view (0\u00b0). Required."
+          }
+        ],
+        "output_mode": [
+          "COMFY_DYNAMICCOMBO_V3",
+          {
+            "tooltip": "\"Geometry only\" returns an untextured mesh. \"Textured\" adds color/PBR maps.",
+            "options": [
+              {
+                "key": "Geometry only",
+                "inputs": {
+                  "required": {}
+                }
+              },
+              {
+                "key": "Textured",
+                "inputs": {
+                  "required": {
+                    "pbr": [
+                      "BOOLEAN",
+                      {
+                        "tooltip": "Include PBR maps. When on, base texture is forced on too.",
+                        "default": true
+                      }
+                    ],
+                    "texture_quality": [
+                      "COMBO",
+                      {
+                        "tooltip": "detailed = HD textures, extreme = 8K Ultra textures.",
+                        "default": "standard",
+                        "multiselect": false,
+                        "options": [
+                          "standard",
+                          "detailed",
+                          "extreme"
+                        ]
+                      }
+                    ],
+                    "texture_alignment": [
+                      "COMBO",
+                      {
+                        "tooltip": "Prioritize visual fidelity to the source image, or alignment to the mesh geometry.",
+                        "default": "original_image",
+                        "multiselect": false,
+                        "options": [
+                          "original_image",
+                          "geometry"
+                        ]
+                      }
+                    ],
+                    "orientation": [
+                      "COMBO",
+                      {
+                        "tooltip": "Rotate the output to match the source image. Only applies when textured.",
+                        "default": "default",
+                        "multiselect": false,
+                        "options": [
+                          "default",
+                          "align_image"
+                        ]
+                      }
+                    ],
+                    "texture_seed": [
+                      "INT",
+                      {
+                        "advanced": true,
+                        "default": 42,
+                        "min": 0,
+                        "max": 2147483647
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "optional": {
+        "image_left": [
+          "IMAGE",
+          {
+            "tooltip": "Left view (90\u00b0), i.e. the subject's left side."
+          }
+        ],
+        "image_back": [
+          "IMAGE",
+          {
+            "tooltip": "Back view (180\u00b0)."
+          }
+        ],
+        "image_right": [
+          "IMAGE",
+          {
+            "tooltip": "Right view (270\u00b0), i.e. the subject's right side."
+          }
+        ],
+        "face_limit": [
+          "INT",
+          {
+            "tooltip": "Target face count, 48-20000. -1 lets Tripo pick adaptively.",
+            "advanced": true,
+            "default": -1,
+            "min": -1,
+            "max": 20000
+          }
+        ],
+        "model_seed": [
+          "INT",
+          {
+            "advanced": true,
+            "default": 42,
+            "min": 0,
+            "max": 2147483647
+          }
+        ],
+        "auto_size": [
+          "BOOLEAN",
+          {
+            "tooltip": "Scale the output to approximate real-world meters.",
+            "advanced": true,
+            "default": false
+          }
+        ],
+        "export_uv": [
+          "BOOLEAN",
+          {
+            "tooltip": "UV unwrap during generation. Turn off for faster geometry-only runs.",
+            "advanced": true,
+            "default": true
+          }
+        ],
+        "compress_geometry": [
+          "BOOLEAN",
+          {
+            "tooltip": "Apply meshopt geometry compression (EXT_meshopt_compression). Smaller files, but ComfyUI's 3D preview cannot display them; decompress before editing.",
+            "advanced": true,
+            "default": false
+          }
+        ]
+      },
+      "hidden": {
+        "auth_token_comfy_org": [
+          "AUTH_TOKEN_COMFY_ORG"
+        ],
+        "api_key_comfy_org": [
+          "API_KEY_COMFY_ORG"
+        ],
+        "unique_id": [
+          "UNIQUE_ID"
+        ],
+        "comfy_usage_source": [
+          "COMFY_USAGE_SOURCE"
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "image",
+        "output_mode"
+      ],
+      "optional": [
+        "image_left",
+        "image_back",
+        "image_right",
+        "face_limit",
+        "model_seed",
+        "auto_size",
+        "export_uv",
+        "compress_geometry"
+      ],
+      "hidden": [
+        "auth_token_comfy_org",
+        "api_key_comfy_org",
+        "unique_id",
+        "comfy_usage_source"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "STRING",
+      "MODEL_TASK_ID",
+      "FILE_3D_GLB"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "model_file",
+      "model task_id",
+      "GLB"
+    ],
+    "output_tooltips": [
+      null,
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "TripoP1MultiviewToModelNode",
+    "display_name": "Tripo P1: Multiview to Model",
+    "description": "Tripo P1 multiview-to-3D from 2-4 reference images in [front, left, back, right] order. Front is required; any combination of the other three may be omitted.",
+    "python_module": "comfy_api_nodes.nodes_tripo",
+    "category": "partner/3d/Tripo",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": true,
+    "price_badge": {
+      "engine": "jsonata",
+      "depends_on": {
+        "widgets": [
+          {
+            "name": "output_mode",
+            "type": "COMFY_DYNAMICCOMBO_V3"
+          },
+          {
+            "name": "output_mode.texture_quality",
+            "type": "COMBO"
+          }
+        ],
+        "inputs": [],
+        "input_groups": []
+      },
+      "expr": "(  $mode := widgets.output_mode;  $tq := $lookup(widgets, \"output_mode.texture_quality\");  $textured := $tq = \"extreme\" ? 70 : ($tq = \"detailed\" ? 60 : 50);  $credits := $mode = \"geometry only\" ? 40 : $textured;  {\"type\":\"usd\",\"usd\": $credits * 0.01, \"format\": {\"approximate\": true}})"
+    },
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "TripoPSeriesMultiviewToModelNode": {
+    "input": {
+      "required": {
+        "model": [
+          "COMFY_DYNAMICCOMBO_V3",
+          {
+            "tooltip": "Tripo P-series model.",
+            "options": [
+              {
+                "key": "P2",
+                "inputs": {
+                  "required": {
+                    "image": [
+                      "IMAGE",
+                      {
+                        "tooltip": "Front view (0\u00b0). Required."
+                      }
+                    ],
+                    "quad": [
+                      "BOOLEAN",
+                      {
+                        "tooltip": "Quad-dominant mesh, returned as FBX on the FBX output. Off returns a triangle mesh as GLB on the GLB output.",
+                        "default": false
+                      }
+                    ],
+                    "face_limit": [
+                      "INT",
+                      {
+                        "tooltip": "Target face count: 48-50,000, or 48-25,000 with quad. -1 lets Tripo choose. Tripo treats it as a target, so the result can exceed it.",
+                        "default": -1,
+                        "min": -1,
+                        "max": 50000
+                      }
+                    ],
+                    "texture": [
+                      "COMBO",
+                      {
+                        "tooltip": "Base color texture resolution: standard 2K, detailed 4K, extreme 8K. none returns an untextured mesh.",
+                        "default": "standard",
+                        "multiselect": false,
+                        "options": [
+                          "standard",
+                          "detailed",
+                          "extreme",
+                          "none"
+                        ]
+                      }
+                    ],
+                    "pbr": [
+                      "BOOLEAN",
+                      {
+                        "tooltip": "Metallic, roughness and normal maps in addition to the base color. Ignored when texture is none.",
+                        "default": true
+                      }
+                    ],
+                    "model_seed": [
+                      "INT",
+                      {
+                        "tooltip": "Seed for the geometry.",
+                        "default": 42,
+                        "min": 0,
+                        "max": 2147483647,
+                        "control_after_generate": true
+                      }
+                    ],
+                    "texture_alignment": [
+                      "COMBO",
+                      {
+                        "tooltip": "Match the colors of the input image, or fit the textures to the generated geometry. Ignored when texture is none.",
+                        "advanced": true,
+                        "default": "original_image",
+                        "multiselect": false,
+                        "options": [
+                          "original_image",
+                          "geometry"
+                        ]
+                      }
+                    ],
+                    "orientation": [
+                      "COMBO",
+                      {
+                        "tooltip": "align_image rotates the model to the viewpoint of the input image. Ignored when texture is none.",
+                        "advanced": true,
+                        "default": "default",
+                        "multiselect": false,
+                        "options": [
+                          "default",
+                          "align_image"
+                        ]
+                      }
+                    ],
+                    "texture_seed": [
+                      "INT",
+                      {
+                        "tooltip": "Seed for the textures. Ignored when texture is none.",
+                        "advanced": true,
+                        "default": 42,
+                        "min": 0,
+                        "max": 2147483647
+                      }
+                    ],
+                    "auto_size": [
+                      "BOOLEAN",
+                      {
+                        "tooltip": "Scale the model to its real-world size in meters through its scene transform. Ignored when texture is none.",
+                        "advanced": true,
+                        "default": false
+                      }
+                    ],
+                    "export_uv": [
+                      "BOOLEAN",
+                      {
+                        "tooltip": "UV unwrap an untextured mesh. Off returns it without texture coordinates. Textured meshes are always unwrapped.",
+                        "advanced": true,
+                        "default": true
+                      }
+                    ],
+                    "compress_geometry": [
+                      "BOOLEAN",
+                      {
+                        "tooltip": "Meshopt geometry compression (EXT_meshopt_compression): much smaller files, but ComfyUI's 3D preview cannot display them. Ignored for quad meshes.",
+                        "advanced": true,
+                        "default": false
+                      }
+                    ]
+                  },
+                  "optional": {
+                    "image_left": [
+                      "IMAGE",
+                      {
+                        "tooltip": "Left view (90\u00b0), i.e. the subject's left side."
+                      }
+                    ],
+                    "image_back": [
+                      "IMAGE",
+                      {
+                        "tooltip": "Back view (180\u00b0)."
+                      }
+                    ],
+                    "image_right": [
+                      "IMAGE",
+                      {
+                        "tooltip": "Right view (270\u00b0), i.e. the subject's right side."
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "hidden": {
+        "auth_token_comfy_org": [
+          "AUTH_TOKEN_COMFY_ORG"
+        ],
+        "api_key_comfy_org": [
+          "API_KEY_COMFY_ORG"
+        ],
+        "unique_id": [
+          "UNIQUE_ID"
+        ],
+        "dynprompt": [
+          "DYNPROMPT"
+        ],
+        "comfy_usage_source": [
+          "COMFY_USAGE_SOURCE"
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "model"
+      ],
+      "hidden": [
+        "auth_token_comfy_org",
+        "api_key_comfy_org",
+        "unique_id",
+        "dynprompt",
+        "comfy_usage_source"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "MODEL_TASK_ID",
+      "FILE_3D_GLB",
+      "FILE_3D_FBX"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "model task_id",
+      "GLB",
+      "FBX"
+    ],
+    "output_tooltips": [
+      null,
+      "Empty when quad is enabled.",
+      "Only populated when quad is enabled."
+    ],
+    "output_matchtypes": null,
+    "name": "TripoPSeriesMultiviewToModelNode",
+    "display_name": "Tripo P2: Multiview to Model",
+    "description": "Generates a low-poly 3D model with clean topology from a front view plus one to three of the left, back and right views, as a triangle mesh (GLB) or a quad-dominant mesh (FBX).",
+    "python_module": "comfy_api_nodes.nodes_tripo",
+    "category": "partner/3d/Tripo",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": true,
+    "price_badge": {
+      "engine": "jsonata",
+      "depends_on": {
+        "widgets": [
+          {
+            "name": "model.texture",
+            "type": "COMBO"
+          }
+        ],
+        "inputs": [],
+        "input_groups": []
+      },
+      "expr": "\n        (\n          $texture := $lookup(widgets, \"model.texture\");\n          $credits := $texture = \"none\" ? 100 : ($texture = \"extreme\" ? 130 : ($texture = \"detailed\" ? 120 : 110));\n          {\"type\":\"usd\",\"usd\": $credits * 0.01, \"format\": {\"approximate\": true}}\n        )\n        "
+    },
+    "search_aliases": [
+      "tripo p2",
+      "quad mesh",
+      "low poly"
+    ],
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "TripoImageToMultiviewNode": {
+    "input": {
+      "required": {
+        "image": [
+          "IMAGE",
+          {}
+        ]
+      },
+      "hidden": {
+        "auth_token_comfy_org": [
+          "AUTH_TOKEN_COMFY_ORG"
+        ],
+        "api_key_comfy_org": [
+          "API_KEY_COMFY_ORG"
+        ],
+        "unique_id": [
+          "UNIQUE_ID"
+        ],
+        "comfy_usage_source": [
+          "COMFY_USAGE_SOURCE"
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "image"
+      ],
+      "hidden": [
+        "auth_token_comfy_org",
+        "api_key_comfy_org",
+        "unique_id",
+        "comfy_usage_source"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "MULTIVIEW_TASK_ID",
+      "IMAGE",
+      "IMAGE",
+      "IMAGE",
+      "IMAGE"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "multiview task_id",
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "output_tooltips": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "TripoImageToMultiviewNode",
+    "display_name": "Tripo: Image to Multiview",
+    "description": "Generates front, left, back and right views of the subject. Feed them into Tripo: Multiview to Model, or refine them first with Tripo: Edit Multiview.",
+    "python_module": "comfy_api_nodes.nodes_tripo",
+    "category": "partner/3d/Tripo",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": true,
+    "price_badge": {
+      "engine": "jsonata",
+      "depends_on": {
+        "widgets": [],
+        "inputs": [],
+        "input_groups": []
+      },
+      "expr": "{\"type\":\"usd\",\"usd\":0.1, \"format\": {\"approximate\": true}}"
+    },
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "TripoEditMultiviewNode": {
+    "input": {
+      "required": {
+        "multiview_task_id": [
+          "MULTIVIEW_TASK_ID",
+          {}
+        ]
+      },
+      "optional": {
+        "front_prompt": [
+          "STRING",
+          {
+            "default": "",
+            "multiline": true
+          }
+        ],
+        "left_prompt": [
+          "STRING",
+          {
+            "default": "",
+            "multiline": true
+          }
+        ],
+        "back_prompt": [
+          "STRING",
+          {
+            "default": "",
+            "multiline": true
+          }
+        ],
+        "right_prompt": [
+          "STRING",
+          {
+            "default": "",
+            "multiline": true
+          }
+        ]
+      },
+      "hidden": {
+        "auth_token_comfy_org": [
+          "AUTH_TOKEN_COMFY_ORG"
+        ],
+        "api_key_comfy_org": [
+          "API_KEY_COMFY_ORG"
+        ],
+        "unique_id": [
+          "UNIQUE_ID"
+        ],
+        "comfy_usage_source": [
+          "COMFY_USAGE_SOURCE"
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "multiview_task_id"
+      ],
+      "optional": [
+        "front_prompt",
+        "left_prompt",
+        "back_prompt",
+        "right_prompt"
+      ],
+      "hidden": [
+        "auth_token_comfy_org",
+        "api_key_comfy_org",
+        "unique_id",
+        "comfy_usage_source"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "IMAGE",
+      "IMAGE",
+      "IMAGE",
+      "IMAGE"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "output_tooltips": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "output_matchtypes": null,
+    "name": "TripoEditMultiviewNode",
+    "display_name": "Tripo: Edit Multiview",
+    "description": "Edits the views of a Tripo: Image to Multiview result with per-view text instructions. Views without an instruction stay unchanged. Feed the images into Tripo: Multiview to Model; an edited set cannot be edited again.",
+    "python_module": "comfy_api_nodes.nodes_tripo",
+    "category": "partner/3d/Tripo",
+    "output_node": false,
+    "deprecated": false,
+    "experimental": false,
+    "dev_only": false,
+    "api_node": true,
+    "price_badge": {
+      "engine": "jsonata",
+      "depends_on": {
+        "widgets": [
+          {
+            "name": "front_prompt",
+            "type": "STRING"
+          },
+          {
+            "name": "left_prompt",
+            "type": "STRING"
+          },
+          {
+            "name": "back_prompt",
+            "type": "STRING"
+          },
+          {
+            "name": "right_prompt",
+            "type": "STRING"
+          }
+        ],
+        "inputs": [],
+        "input_groups": []
+      },
+      "expr": "\n                (\n                  $prompts := [widgets.front_prompt, widgets.left_prompt, widgets.back_prompt, widgets.right_prompt];\n                  $edited := $count($filter($prompts, function($p) { $length($trim($p)) > 0 }));\n                  {\"type\":\"usd\",\"usd\": $edited * 0.05, \"format\": {\"approximate\": true}}\n                )\n                "
+    },
+    "search_aliases": null,
+    "essentials_category": null,
+    "has_intermediate_output": false
+  },
+  "UltraTexLoraLoader": {
+    "input": {
+      "required": {
+        "model": [
+          "MODEL"
+        ],
+        "lora_name": [
+          [
+            "Krea 2\\krea2_darkbrush.safetensors",
+            "Minimax h3\\pika_h3_flex_ref2va_v1_bf16.safetensors",
+            "ph3 IMAGE\\p-h3-image_lora_bf16.safetensors"
+          ]
+        ],
+        "strength": [
+          "FLOAT",
+          {
+            "default": 1.0,
+            "min": -10.0,
+            "max": 10.0,
+            "step": 0.01
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "model",
+        "lora_name",
+        "strength"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "MODEL"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "MODEL"
+    ],
+    "name": "UltraTexLoraLoader",
+    "display_name": "UltraTex Load LoRA",
+    "description": "Load an UltraTex LoRA (flux2/lora, flux2_mr/lora or flux1/lora dit_lora.safetensors). The stock LoRA loader cannot read these key formats.",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "search_aliases": []
+  },
+  "UltraTexForegroundDecoder": {
+    "input": {
+      "required": {
+        "vae": [
+          "VAE"
+        ],
+        "decoder_name": [
+          [
+            "ultratex_flux2_decoder.pt",
+            "ph3 IMAGE\\p-h3-image_vae_int8_convrot.safetensors",
+            "qwen_image_vae.safetensors",
+            "trellis_2_shape_vae_bf16.safetensors",
+            "trellis_2_texture_vae_bf16.safetensors"
+          ]
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "vae",
+        "decoder_name"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "VAE"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "VAE"
+    ],
+    "name": "UltraTexForegroundDecoder",
+    "display_name": "UltraTex Foreground VAE Decoder",
+    "description": "Put decoder.pt files in models/ultratex (or models/vae). FLUX.1 and FLUX.2 decoders are not interchangeable.",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "search_aliases": []
+  },
+  "UltraTexPrep": {
+    "input": {
+      "required": {
+        "reference_image": [
+          "IMAGE"
+        ],
+        "mesh_path": [
+          "STRING",
+          {
+            "default": "",
+            "tooltip": "Mesh file (glb/obj/ply/...), absolute or relative to the input folder. Ignored when a TRIMESH is connected."
+          }
+        ],
+        "render_size": [
+          "INT",
+          {
+            "default": 4096,
+            "min": 512,
+            "max": 4096,
+            "step": 512,
+            "tooltip": "TexVerse renders are 4096 px, then resized to the sampling resolution."
+          }
+        ],
+        "atlas_size": [
+          "INT",
+          {
+            "default": 4096,
+            "min": 512,
+            "max": 8192,
+            "step": 512,
+            "tooltip": "Texture resolution the xatlas charts are packed for."
+          }
+        ],
+        "uv_mode": [
+          [
+            "comfy_gpu",
+            "xatlas",
+            "keep_existing"
+          ],
+          {
+            "default": "comfy_gpu",
+            "tooltip": "comfy_gpu: ComfyUI's GPU unwrapper (same as the 'Unwrap Mesh UVs' node), seconds instead of minutes. xatlas: CPU, slow on dense meshes. keep_existing: the mesh's own UVs."
+          }
+        ],
+        "reference_alignment": [
+          [
+            "fit_front_silhouette",
+            "center"
+          ],
+          {
+            "tooltip": "fit_front_silhouette: crop the reference to its mask and fit it on the front view's silhouette."
+          }
+        ],
+        "mask_meaning": [
+          [
+            "background (LoadImage)",
+            "foreground"
+          ],
+          {
+            "tooltip": "LoadImage's MASK is 1 on transparent pixels; background-removal nodes usually output 1 on the object."
+          }
+        ]
+      },
+      "optional": {
+        "reference_mask": [
+          "MASK"
+        ],
+        "trimesh": [
+          "TRIMESH"
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "reference_image",
+        "mesh_path",
+        "render_size",
+        "atlas_size",
+        "uv_mode",
+        "reference_alignment",
+        "mask_meaning"
+      ],
+      "optional": [
+        "reference_mask",
+        "trimesh"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "ULTRATEX_PREP",
+      "IMAGE",
+      "IMAGE"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "prep",
+      "normal_views",
+      "reference"
+    ],
+    "name": "UltraTexPrep",
+    "display_name": "UltraTex Prep (mesh + reference)",
+    "description": "",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "search_aliases": []
+  },
+  "UltraTexSampler": {
+    "input": {
+      "required": {
+        "model": [
+          "MODEL",
+          {
+            "tooltip": "FLUX.2-Klein base 9B or FLUX.1-dev with an UltraTex LoRA applied."
+          }
+        ],
+        "vae": [
+          "VAE",
+          {
+            "tooltip": "Matching VAE, ideally with the UltraTex foreground decoder applied."
+          }
+        ],
+        "positive": [
+          "CONDITIONING",
+          {
+            "tooltip": "CLIP Text Encode with an EMPTY prompt (UltraTex is image-guided)."
+          }
+        ],
+        "prep": [
+          "ULTRATEX_PREP"
+        ],
+        "resolution": [
+          "INT",
+          {
+            "default": 2048,
+            "min": 256,
+            "max": 4096,
+            "step": 16,
+            "tooltip": "Per-view resolution. UltraTex is trained at 2048."
+          }
+        ],
+        "steps": [
+          "INT",
+          {
+            "default": 25,
+            "min": 1,
+            "max": 200
+          }
+        ],
+        "seed": [
+          "INT",
+          {
+            "default": 42,
+            "min": 0,
+            "max": 18446744073709551615
+          }
+        ],
+        "guidance": [
+          "FLOAT",
+          {
+            "default": 2.0,
+            "min": 0.0,
+            "max": 30.0,
+            "step": 0.1,
+            "tooltip": "FLUX.1: distilled guidance. 2 = balanced; 1 = colours closest to the reference but softer details; 4 = UltraTex's FLUX.1 default, crisper but more saturated. FLUX.2: text CFG scale, only used when a different negative prompt is connected (UltraTex uses 4)."
+          }
+        ],
+        "drop_background_tokens": [
+          "BOOLEAN",
+          {
+            "default": true,
+            "tooltip": "UltraTex Background Token Dropping (huge speed-up, as trained)."
+          }
+        ]
+      },
+      "optional": {
+        "negative": [
+          "CONDITIONING"
+        ],
+        "memory_factor": [
+          "FLOAT",
+          {
+            "default": 0.0,
+            "min": 0.0,
+            "max": 200.0,
+            "step": 1.0,
+            "tooltip": "VRAM kept free for activations, per token (x hidden x dtype). 0 = auto (12 with token chunking, 28 without). Raise it on out-of-memory errors."
+          }
+        ],
+        "attention": [
+          [
+            "ultratex_sparse",
+            "comfy_default"
+          ],
+          {
+            "default": "ultratex_sparse",
+            "tooltip": "ultratex_sparse: UltraTex's block-sparse top-k attention (Triton), the attention UltraTex was trained with; ~4x faster than flash attention at 2048. comfy_default: dense attention from ComfyUI's backend."
+          }
+        ],
+        "sparse_topk": [
+          "FLOAT",
+          {
+            "default": 0.2,
+            "min": 0.05,
+            "max": 1.0,
+            "step": 0.05,
+            "tooltip": "Fraction of key blocks each query block attends to (UltraTex default 0.2; 1.0 = dense)."
+          }
+        ],
+        "token_chunk": [
+          "INT",
+          {
+            "default": 8192,
+            "min": 0,
+            "max": 131072,
+            "step": 1024,
+            "tooltip": "Compute the DiT MLPs in chunks of this many tokens to cut activation memory (0 = off). Same result, keeps the whole model on the GPU at 2048."
+          }
+        ],
+        "denoise": [
+          "FLOAT",
+          {
+            "default": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "step": 0.01,
+            "tooltip": "With init_views: 1 = from pure noise, lower keeps more of the init views (only the last part of the schedule runs). ~0.6 for a refining second pass."
+          }
+        ],
+        "init_views": [
+          "IMAGE",
+          {
+            "tooltip": "6 starting views (UltraTex Render Views) for a refining second pass."
+          }
+        ],
+        "keep_mask": [
+          "MASK",
+          {
+            "tooltip": "6 masks (UltraTex Render Views): 1 = keep the init content exactly, 0 = regenerate."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "model",
+        "vae",
+        "positive",
+        "prep",
+        "resolution",
+        "steps",
+        "seed",
+        "guidance",
+        "drop_background_tokens"
+      ],
+      "optional": [
+        "negative",
+        "memory_factor",
+        "attention",
+        "sparse_topk",
+        "token_chunk",
+        "denoise",
+        "init_views",
+        "keep_mask"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "IMAGE",
+      "MASK",
+      "IMAGE"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "views",
+      "masks",
+      "atlas"
+    ],
+    "name": "UltraTexSampler",
+    "display_name": "UltraTex Sampler",
+    "description": "",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "search_aliases": []
+  },
+  "UltraTexBake": {
+    "input": {
+      "required": {
+        "prep": [
+          "ULTRATEX_PREP"
+        ],
+        "albedo_views": [
+          "IMAGE"
+        ],
+        "texture_size": [
+          "INT",
+          {
+            "default": 4096,
+            "min": 512,
+            "max": 8192,
+            "step": 512
+          }
+        ],
+        "filename_prefix": [
+          "STRING",
+          {
+            "default": "UltraTex/mesh"
+          }
+        ],
+        "view_weight_power": [
+          "FLOAT",
+          {
+            "default": 4.0,
+            "min": 0.0,
+            "max": 16.0,
+            "step": 0.5,
+            "tooltip": "Blend weight = cos(normal, view)^power."
+          }
+        ],
+        "best_view_mix": [
+          "FLOAT",
+          {
+            "default": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "step": 0.05,
+            "tooltip": "0 = pure weighted blend, 1 = best view only (sharper, more visible seams)."
+          }
+        ],
+        "edge_feather_px": [
+          "FLOAT",
+          {
+            "default": 6.0,
+            "min": 0.0,
+            "max": 64.0,
+            "step": 1.0,
+            "tooltip": "Down-weight pixels near silhouettes / occlusion edges."
+          }
+        ]
+      },
+      "optional": {
+        "metallic_roughness_views": [
+          "IMAGE",
+          {
+            "tooltip": "Views from the MR LoRA: G = roughness, B = metallic."
+          }
+        ],
+        "prep_2": [
+          "ULTRATEX_PREP",
+          {
+            "tooltip": "Extra rig(s) baked together with the first: UltraTex Rotate Rig (one) or UltraTex Custom Rig (a list, one per group of 4 views)."
+          }
+        ],
+        "albedo_views_2": [
+          "IMAGE",
+          {
+            "tooltip": "Albedo views generated with prep_2 (one set of 6 per rig)."
+          }
+        ],
+        "metallic_roughness_views_2": [
+          "IMAGE",
+          {
+            "tooltip": "Metallic-roughness views generated with prep_2 (one set of 6 per rig)."
+          }
+        ],
+        "views_2_use": [
+          [
+            "all",
+            "front only",
+            "back only",
+            "front + back",
+            "no top/bottom"
+          ],
+          {
+            "default": "all",
+            "tooltip": "Which views of the second rig to bake (e.g. drop poor views). With elevation_mode 'rigid' and elevation != 0 only the front (> 0) or back (< 0) view is raised; the side views are rolled."
+          }
+        ],
+        "fusion": [
+          [
+            "two_band",
+            "legacy"
+          ],
+          {
+            "default": "two_band",
+            "tooltip": "two_band: colours blended smoothly across views (low band) while fine detail comes from the best view with a continuous hand-over - no ghosting, no seam lines. legacy: previous 50% average + 50% best view."
+          }
+        ],
+        "detail_sharpness": [
+          "FLOAT",
+          {
+            "default": 32.0,
+            "min": 1.0,
+            "max": 128.0,
+            "step": 1.0,
+            "tooltip": "two_band: how strongly the detail band prefers the best view ((q / q_max)^n). Higher = sharper, but view disagreements can show as seams."
+          }
+        ],
+        "exposure_match": [
+          "BOOLEAN",
+          {
+            "default": true,
+            "tooltip": "two_band: per-view colour gains (+-15%) estimated on overlaps, front view anchored, to remove brightness seams."
+          }
+        ],
+        "hole_fill": [
+          [
+            "mesh",
+            "nearest"
+          ],
+          {
+            "default": "mesh",
+            "tooltip": "Texels no view sees: mesh = smooth harmonic fill along the mesh surface (follows connectivity), nearest = average of the 4 nearest seen texels in 3D."
+          }
+        ],
+        "views_2_weight": [
+          "FLOAT",
+          {
+            "default": 0.6,
+            "min": 0.1,
+            "max": 1.0,
+            "step": 0.05,
+            "tooltip": "two_band: view-angle quality factor of the second-pass views. Below 1 a second-pass view paints a texel only where it sees it clearly better than the first pass (keeps the first pass crisp; a second pass at high denoise does not agree exactly with it). 1 = no preference."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "prep",
+        "albedo_views",
+        "texture_size",
+        "filename_prefix",
+        "view_weight_power",
+        "best_view_mix",
+        "edge_feather_px"
+      ],
+      "optional": [
+        "metallic_roughness_views",
+        "prep_2",
+        "albedo_views_2",
+        "metallic_roughness_views_2",
+        "views_2_use",
+        "fusion",
+        "detail_sharpness",
+        "exposure_match",
+        "hole_fill",
+        "views_2_weight"
+      ]
+    },
+    "is_input_list": true,
+    "output": [
+      "TRIMESH",
+      "IMAGE",
+      "IMAGE",
+      "STRING",
+      "FILE_3D_GLB",
+      "ULTRATEX_BAKE"
+    ],
+    "output_is_list": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "output_name": [
+      "trimesh",
+      "albedo_texture",
+      "preview",
+      "glb_path",
+      "model_3d",
+      "bake_state"
+    ],
+    "name": "UltraTexBake",
+    "display_name": "UltraTex Bake Texture",
+    "description": "",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": true,
+    "has_intermediate_output": false,
+    "output_tooltips": [
+      "Textured trimesh (original scale and position).",
+      "Baked albedo texture.",
+      "Unlit renders from 8 azimuths.",
+      "GLB path relative to the output folder.",
+      "The saved GLB as a 3D file: connect to Preview 3D.",
+      "Textures + per-texel confidence, for UltraTex Render Views (second pass)."
+    ],
+    "search_aliases": []
+  },
+  "UltraTexLoadMesh": {
+    "input": {
+      "required": {
+        "glb_path": [
+          "STRING",
+          {
+            "default": "",
+            "tooltip": "The glb path with mesh to load."
+          }
+        ],
+        "only_vertices_and_faces": [
+          "BOOLEAN",
+          {
+            "default": false
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "glb_path",
+        "only_vertices_and_faces"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "TRIMESH"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "trimesh"
+    ],
+    "name": "UltraTexLoadMesh",
+    "display_name": "UltraText Load Mesh",
+    "description": "Loads a glb model from the given path.",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "output_tooltips": [
+      "The glb model with mesh to texturize."
+    ],
+    "search_aliases": []
+  },
+  "UltraTexRotateRig": {
+    "input": {
+      "required": {
+        "prep": [
+          "ULTRATEX_PREP"
+        ],
+        "azimuth": [
+          "FLOAT",
+          {
+            "default": 45.0,
+            "min": -180.0,
+            "max": 180.0,
+            "step": 1.0,
+            "tooltip": "Rig rotation around the vertical axis. 45 puts the side views at 45/135/225/315 degrees."
+          }
+        ],
+        "elevation": [
+          "FLOAT",
+          {
+            "default": 0.0,
+            "min": -60.0,
+            "max": 60.0,
+            "step": 1.0,
+            "tooltip": "Camera height above (> 0) or below (< 0) the object for the side views. See elevation_mode."
+          }
+        ],
+        "elevation_mode": [
+          [
+            "per view",
+            "rigid"
+          ],
+          {
+            "default": "per view",
+            "tooltip": "per view: each of the 4 side cameras is raised by `elevation` (all side views seen from above/below; non-canonical layout, kept consistent by the second pass's init views). rigid: the whole 6-camera rig is tilted - only the front camera rises, the back one drops and the left/right views are rolled sideways."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "prep",
+        "azimuth",
+        "elevation",
+        "elevation_mode"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "ULTRATEX_PREP",
+      "IMAGE"
+    ],
+    "output_is_list": [
+      false,
+      false
+    ],
+    "output_name": [
+      "prep",
+      "normal_views"
+    ],
+    "name": "UltraTexRotateRig",
+    "display_name": "UltraTex Rotate Rig (second pass)",
+    "description": "",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "search_aliases": []
+  },
+  "UltraTexCustomRig": {
+    "input": {
+      "required": {
+        "prep": [
+          "ULTRATEX_PREP"
+        ],
+        "azimuths": [
+          "STRING",
+          {
+            "default": "45,135,225,315",
+            "tooltip": "Camera azimuths in degrees, comma separated: 0 = front, 90 = right side, 180 = back, 270 = left side. A multiple of 4 values; each group of 4 is one second pass."
+          }
+        ],
+        "elevations": [
+          "STRING",
+          {
+            "default": "20",
+            "tooltip": "Camera elevations in degrees (> 0 from above, < 0 from below), one per azimuth, or a single value for all."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "prep",
+        "azimuths",
+        "elevations"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "ULTRATEX_PREP",
+      "IMAGE"
+    ],
+    "output_is_list": [
+      true,
+      true
+    ],
+    "output_name": [
+      "prep",
+      "normal_views"
+    ],
+    "name": "UltraTexCustomRig",
+    "display_name": "UltraTex Custom Rig (views list)",
+    "description": "",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "search_aliases": []
+  },
+  "UltraTexRenderViews": {
+    "input": {
+      "required": {
+        "prep": [
+          "ULTRATEX_PREP",
+          {
+            "tooltip": "The rotated rig (output of UltraTex Rotate Rig)."
+          }
+        ],
+        "source_prep": [
+          "ULTRATEX_PREP",
+          {
+            "tooltip": "The prep the first-pass views were generated with (UltraTex Prep)."
+          }
+        ],
+        "source_views": [
+          "IMAGE",
+          {
+            "tooltip": "The 6 views of the first UltraTex Sampler (NOT directly usable as init_views: they are seen from the other rig)."
+          }
+        ],
+        "resolution": [
+          "INT",
+          {
+            "default": 2048,
+            "min": 256,
+            "max": 4096,
+            "step": 16,
+            "tooltip": "Use the resolution of the sampler that refines these views."
+          }
+        ],
+        "keep_above": [
+          "FLOAT",
+          {
+            "default": 0.75,
+            "min": 0.0,
+            "max": 1.01,
+            "step": 0.01,
+            "tooltip": "Keep regions the first pass saw at least this head-on (cosine of the view angle, 0.75 ~ 41 deg). 1.01 = keep nothing (plain refine)."
+          }
+        ],
+        "keep_feather": [
+          "FLOAT",
+          {
+            "default": 0.1,
+            "min": 0.0,
+            "max": 0.5,
+            "step": 0.01,
+            "tooltip": "Soft transition width of the keep mask, in cosine units."
+          }
+        ]
+      },
+      "optional": {
+        "bake_state": [
+          "ULTRATEX_BAKE",
+          {
+            "tooltip": "Alternative source: bake_state of a first UltraTex Bake Texture (used instead of source_views)."
+          }
+        ],
+        "texture": [
+          [
+            "albedo",
+            "metallic_roughness"
+          ],
+          {
+            "tooltip": "Which bake_state texture to render (only with bake_state)."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "prep",
+        "source_prep",
+        "source_views",
+        "resolution",
+        "keep_above",
+        "keep_feather"
+      ],
+      "optional": [
+        "bake_state",
+        "texture"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "IMAGE",
+      "MASK"
+    ],
+    "output_is_list": [
+      false,
+      false
+    ],
+    "output_name": [
+      "init_views",
+      "keep_mask"
+    ],
+    "name": "UltraTexRenderViews",
+    "display_name": "UltraTex Render Views (second pass)",
+    "description": "",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "search_aliases": []
+  },
+  "UltraTexTextEncode": {
+    "input": {
+      "required": {
+        "clip": [
+          "CLIP"
+        ],
+        "text": [
+          "STRING",
+          {
+            "default": "",
+            "multiline": true,
+            "tooltip": "Leave empty: UltraTex is image-guided and was trained with empty prompts."
+          }
+        ]
+      }
+    },
+    "input_order": {
+      "required": [
+        "clip",
+        "text"
+      ]
+    },
+    "is_input_list": false,
+    "output": [
+      "CONDITIONING"
+    ],
+    "output_is_list": [
+      false
+    ],
+    "output_name": [
+      "CONDITIONING"
+    ],
+    "name": "UltraTexTextEncode",
+    "display_name": "UltraTex Text Encode",
+    "description": "ComfyUI pads FLUX.1's T5 context to 256 tokens; UltraTex's FLUX.1 LoRA was trained with 512. This node encodes with 512 (no effect for FLUX.2, whose 512-token context already matches).",
+    "python_module": "custom_nodes.comfyui-workflow-encrypt",
+    "category": "UltraTex",
+    "output_node": false,
+    "has_intermediate_output": false,
+    "search_aliases": []
+  }
+}

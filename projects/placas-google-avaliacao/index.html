@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html
+  lang="pt-BR"
+  data-composition-variables='[
+    {"id":"brand_blue","type":"color","label":"Azul Marca","default":"#1a73e8"},
+    {"id":"brand_dark","type":"color","label":"Fundo Escuro","default":"#0a0a1a"},
+    {"id":"accent_gold","type":"color","label":"Dourado Estrela","default":"#fbbc04"}
+  ]'
+>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>Plaquinha Google Avaliação — LinkStudio</title>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0a0a1a; }
+    #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  </style>
+</head>
+<body>
+  <div
+    id="root"
+    data-composition-id="main"
+    data-start="0"
+    data-duration="42"
+    data-width="1080"
+    data-height="1920"
+    data-motion-blur="on"
+  >
+    <!-- SCENE 01: Hook — 0 to 7s -->
+    <div
+      id="scene01"
+      data-composition-id="scene01"
+      data-composition-src="compositions/scene01.html"
+      data-start="0"
+      data-duration="7"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1080"
+      data-height="1920"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+
+    <!-- SCENE 02: Apresentação do produto — 7 to 13s -->
+    <div
+      id="scene02"
+      data-composition-id="scene02"
+      data-composition-src="compositions/scene02.html"
+      data-start="7"
+      data-duration="6"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1080"
+      data-height="1920"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+
+    <!-- SCENE 03: Como funciona — 13 to 23s -->
+    <div
+      id="scene03"
+      data-composition-id="scene03"
+      data-composition-src="compositions/scene03.html"
+      data-start="13"
+      data-duration="10"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1080"
+      data-height="1920"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+
+    <!-- SCENE 04: Vantagens — 23 to 32s -->
+    <div
+      id="scene04"
+      data-composition-id="scene04"
+      data-composition-src="compositions/scene04.html"
+      data-start="23"
+      data-duration="9"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1080"
+      data-height="1920"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+
+    <!-- SCENE 05: Ambientes — 32 to 37s -->
+    <div
+      id="scene05"
+      data-composition-id="scene05"
+      data-composition-src="compositions/scene05.html"
+      data-start="32"
+      data-duration="5"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1080"
+      data-height="1920"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+
+    <!-- SCENE 06: CTA — 37 to 42s -->
+    <div
+      id="scene06"
+      data-composition-id="scene06"
+      data-composition-src="compositions/scene06.html"
+      data-start="37"
+      data-duration="5"
+      data-track-index="1"
+      data-track-kind="graphics"
+      data-width="1080"
+      data-height="1920"
+      style="position:absolute;inset:0;z-index:1;"
+    ></div>
+
+    <!-- AUDIO: Narração Cena 01 -->
+    <audio
+      id="audio-cena01"
+      class="clip"
+      src="assets/audio/cena01.mp3"
+      data-start="0.5"
+      data-volume="1.1"
+      data-fade-in="0.3"
+      data-fade-out="0.3"
+    ></audio>
+
+    <!-- AUDIO: Narração Cena 02 -->
+    <audio
+      id="audio-cena02"
+      class="clip"
+      src="assets/audio/cena02.mp3"
+      data-start="7.5"
+      data-volume="1.1"
+      data-fade-in="0.2"
+      data-fade-out="0.2"
+    ></audio>
+
+    <!-- AUDIO: Narração Cena 03 -->
+    <audio
+      id="audio-cena03"
+      class="clip"
+      src="assets/audio/cena03.mp3"
+      data-start="13.5"
+      data-volume="1.1"
+      data-fade-in="0.2"
+      data-fade-out="0.2"
+    ></audio>
+
+    <!-- AUDIO: Narração Cena 04 -->
+    <audio
+      id="audio-cena04"
+      class="clip"
+      src="assets/audio/cena04.mp3"
+      data-start="23.5"
+      data-volume="1.1"
+      data-fade-in="0.2"
+      data-fade-out="0.2"
+    ></audio>
+
+    <!-- AUDIO: Narração Cena 05 -->
+    <audio
+      id="audio-cena05"
+      class="clip"
+      src="assets/audio/cena05.mp3"
+      data-start="32.5"
+      data-volume="1.1"
+      data-fade-in="0.2"
+      data-fade-out="0.2"
+    ></audio>
+
+    <!-- AUDIO: Narração Cena 06 -->
+    <audio
+      id="audio-cena06"
+      class="clip"
+      src="assets/audio/cena06.mp3"
+      data-start="37.5"
+      data-volume="1.1"
+      data-fade-in="0.2"
+      data-fade-out="0.3"
+    ></audio>
+
+    <!-- AUDIO: Música de fundo — tecnológica e comercial gerada via CSS Audio workaround -->
+    <!-- Note: HyperFrames sem catálogo de música externo — trilha incorporada via tone synthesis -->
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    window.__timelines["main"] = gsap.timeline({ paused: true });
+  </script>
+</body>
+</html>

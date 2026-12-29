@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "units": "meters",
+  "title": "Quarto e estudo",
+  "presetId": "quarto",
+  "sky": "tarde",
+  "reference": "rafa",
+  "referencePosition": [
+    1.2,
+    0,
+    1.4
+  ],
+  "style": {
+    "mode": "comic",
+    "outline": true,
+    "widthCSSPixels": 3,
+    "halftone": 0.65,
+    "dotSpacingCSSPixels": 7,
+    "shadowThreshold": 0.16
+  },
+  "camera": [
+    8,
+    6.000000000000001,
+    10
+  ],
+  "target": [
+    0,
+    1,
+    0
+  ],
+  "objects": [
+    {
+      "id": "modulo_sala",
+      "params": {},
+      "label": "Ambiente aberto modular",
+      "origin": "novo",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cama",
+      "params": {},
+      "label": "Cama com cobertor",
+      "origin": "novo",
+      "pos": [
+        -1,
+        0,
+        -1.65
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "criado_mudo",
+      "params": {},
+      "label": "Criado-mudo",
+      "origin": "novo",
+      "pos": [
+        0.15,
+        0,
+        -2.15
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "luminaria_piso",
+      "params": {},
+      "label": "Luminária de piso",
+      "origin": "novo",
+      "pos": [
+        -2.5,
+        0,
+        -2.2
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "armario",
+      "params": {},
+      "label": "Armário de duas portas",
+      "origin": "novo",
+      "pos": [
+        -3.45,
+        0,
+        -0.1
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1
+    },
+    {
+      "id": "escrivaninha",
+      "params": {},
+      "label": "Escrivaninha",
+      "origin": "novo",
+      "pos": [
+        2.2,
+        0,
+        -2.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "cadeira",
+      "params": {},
+      "label": "Cadeira de madeira",
+      "origin": "novo",
+      "pos": [
+        2.2,
+        0,
+        -1.6
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1
+    },
+    {
+      "id": "janela",
+      "params": {},
+      "label": "Janela com peitoril",
+      "origin": "novo",
+      "pos": [
+        2.2,
+        1.25,
+        -2.91
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "tapete",
+      "params": {},
+      "label": "Tapete listrado",
+      "origin": "novo",
+      "pos": [
+        -0.5,
+        0.005,
+        0.65
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "livros",
+      "params": {},
+      "label": "Pilha de livros",
+      "origin": "novo",
+      "pos": [
+        2.3,
+        0.82,
+        -2.4
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "mochila",
+      "params": {},
+      "label": "Mochila escolar",
+      "origin": "novo",
+      "pos": [
+        2.8,
+        0,
+        -1
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "id": "quadro_parede",
+      "params": {},
+      "label": "Quadro decorativo",
+      "origin": "novo",
+      "pos": [
+        -1,
+        1.5,
+        -2.9
+      ],
+      "yaw": 0,
+      "scale": 1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "path": "assets\\beto_estilo_simples\\beto_base_sem_rosto.glb",
+    "bytes": 22548332,
+    "sha256": "816a2f22aeba9de8dfbe26adb1fcad24fc83cc53b55ab1296eb18cf9bf29bc0f"
+  },
+  {
+    "path": "assets\\beto_estilo_simples\\beto_com_sorriso.glb",
+    "bytes": 23079832,
+    "sha256": "5745d0d5fb60e9c44c264603d61222903d3e5676fe8f10ca6397fe3e6bd6f0f1"
+  },
+  {
+    "path": "assets\\beto_estilo_simples\\expressoes\\sorriso.png",
+    "bytes": 389616,
+    "sha256": "23992464af6225570175c28be11eb05d6a4e07909cb710ec96e3d179052545c9"
+  },
+  {
+    "path": "assets\\beto_estilo_simples\\expressoes\\sorriso.svg",
+    "bytes": 2793,
+    "sha256": "ef344a290561bc8c8dc851e848fa685fc6bd027de06f54af610a9b891ae37482"
+  },
+  {
+    "path": "assets\\beto_estilo_simples\\expressoes\\posicionamento.json",
+    "bytes": 306,
+    "sha256": "c4bc6e47cebce1e5d9a4428c67451423828f611358b0f617ba18e9200c75d137"
+  }
+]

@@ -1,0 +1,726 @@
+{
+  "date": "2026-11-06T00:16:01.985Z",
+  "characters": [
+    {
+      "id": "rafa",
+      "joints": 43,
+      "meshes": 13,
+      "vertices": 72890,
+      "weightError": 2.9802322387695312e-8,
+      "invalidIndices": 0,
+      "bindError": 2.58977629476323e-8,
+      "oppositeLegInfluences": 0,
+      "clips": [
+        {
+          "name": "idle",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.02431291646608036,
+          "maxEdgeStretch": 7.11160225783452
+        },
+        {
+          "name": "walk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.51851335112578,
+          "maxEdgeStretch": 15.378071993076077
+        },
+        {
+          "name": "run",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.773657174495148,
+          "maxEdgeStretch": 23.126401106081996
+        },
+        {
+          "name": "wave",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.06050236672167951,
+          "maxEdgeStretch": 5.158714367216467
+        },
+        {
+          "name": "talk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.3515208203955111,
+          "maxEdgeStretch": 7.315375805395686
+        },
+        {
+          "name": "jump",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.7153692588098027,
+          "maxEdgeStretch": 7.11160225783452
+        },
+        {
+          "name": "cheer",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.11091891254412864,
+          "maxEdgeStretch": 8.641773704626189
+        },
+        {
+          "name": "sad",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.045723876318054454,
+          "maxEdgeStretch": 7.7984000244577985
+        },
+        {
+          "name": "think",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.016206652614593413,
+          "maxEdgeStretch": 8.949902886534456
+        },
+        {
+          "name": "point",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.4527661806145324,
+          "maxEdgeStretch": 10.934225435071903
+        },
+        {
+          "name": "dance",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.3551766646812429,
+          "maxEdgeStretch": 6.188924143647484
+        },
+        {
+          "name": "nod_yes",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.06606200455993583,
+          "maxEdgeStretch": 7.11160225783452
+        },
+        {
+          "name": "shake_no",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.037413311858558146,
+          "maxEdgeStretch": 7.11160225783452
+        },
+        {
+          "name": "sit",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.012146365720800899,
+          "maxEdgeStretch": 8.906717718596825
+        },
+        {
+          "name": "look_around",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.1299333601305873,
+          "maxEdgeStretch": 7.3922415054279105
+        },
+        {
+          "name": "surprised",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.48466047972575266,
+          "maxEdgeStretch": 7.11160225783452
+        },
+        {
+          "name": "angry",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.11978716987770041,
+          "maxEdgeStretch": 10.00799596439119
+        },
+        {
+          "name": "shrug",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.41897642470425805,
+          "maxEdgeStretch": 7.11160225783452
+        }
+      ],
+      "minSitY": 0.001063482075794419,
+      "maxEdgeStretch": 23.126401106081996,
+      "sitKneeAngleL": 93.99999806843881,
+      "sitKneeAngleR": 93.99999806843881
+    },
+    {
+      "id": "lua",
+      "joints": 43,
+      "meshes": 15,
+      "vertices": 53261,
+      "weightError": 2.9802322387695312e-8,
+      "invalidIndices": 0,
+      "bindError": 2.5482654267037016e-8,
+      "oppositeLegInfluences": 0,
+      "clips": [
+        {
+          "name": "idle",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.023888866150330965,
+          "maxEdgeStretch": 2.3855534039994217
+        },
+        {
+          "name": "walk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.5402824557429073,
+          "maxEdgeStretch": 6.5930500994033645
+        },
+        {
+          "name": "run",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.8082296692675504,
+          "maxEdgeStretch": 9.94918916729277
+        },
+        {
+          "name": "wave",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.05692121090328354,
+          "maxEdgeStretch": 2.4836990648658497
+        },
+        {
+          "name": "talk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.3322411224919879,
+          "maxEdgeStretch": 2.6868171191775265
+        },
+        {
+          "name": "jump",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.6958864775522974,
+          "maxEdgeStretch": 2.3646556877207523
+        },
+        {
+          "name": "cheer",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.10456534421296462,
+          "maxEdgeStretch": 2.70601814416589
+        },
+        {
+          "name": "sad",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.04512625699885968,
+          "maxEdgeStretch": 4.158570920451279
+        },
+        {
+          "name": "think",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.016822341971354522,
+          "maxEdgeStretch": 2.2126507329166674
+        },
+        {
+          "name": "point",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.4048306378558941,
+          "maxEdgeStretch": 2.53337442541921
+        },
+        {
+          "name": "dance",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.33676602666871486,
+          "maxEdgeStretch": 3.2982752668888318
+        },
+        {
+          "name": "nod_yes",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.06636268671963444,
+          "maxEdgeStretch": 2.841851069036766
+        },
+        {
+          "name": "shake_no",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.03156574613006016,
+          "maxEdgeStretch": 2.806274388227754
+        },
+        {
+          "name": "sit",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.012056009637198042,
+          "maxEdgeStretch": 3.154644968564069
+        },
+        {
+          "name": "look_around",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.11383355279587684,
+          "maxEdgeStretch": 7.496773023335574
+        },
+        {
+          "name": "surprised",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.4590449202716455,
+          "maxEdgeStretch": 2.3646556877207523
+        },
+        {
+          "name": "angry",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.12835696291458343,
+          "maxEdgeStretch": 4.002129499798238
+        },
+        {
+          "name": "shrug",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.3973289023703247,
+          "maxEdgeStretch": 2.3646556877207523
+        }
+      ],
+      "minSitY": 0.002602137270958127,
+      "maxEdgeStretch": 9.94918916729277,
+      "sitKneeAngleL": 93.99999806843881,
+      "sitKneeAngleR": 93.99999806843881
+    },
+    {
+      "id": "beto",
+      "joints": 43,
+      "meshes": 13,
+      "vertices": 65450,
+      "weightError": 2.9802322387695312e-8,
+      "invalidIndices": 0,
+      "bindError": 2.3800114786742196e-8,
+      "oppositeLegInfluences": 0,
+      "clips": [
+        {
+          "name": "idle",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.025274292053564348,
+          "maxEdgeStretch": 5.327133763930886
+        },
+        {
+          "name": "walk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.39821998922960533,
+          "maxEdgeStretch": 25.910034265368118
+        },
+        {
+          "name": "run",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.5837125663937202,
+          "maxEdgeStretch": 40.08984086513308
+        },
+        {
+          "name": "wave",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.06270965119035353,
+          "maxEdgeStretch": 5.46252604616782
+        },
+        {
+          "name": "talk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.3584337131913226,
+          "maxEdgeStretch": 5.526934814620756
+        },
+        {
+          "name": "jump",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.6603495471661047,
+          "maxEdgeStretch": 5.813994117440764
+        },
+        {
+          "name": "cheer",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.10142982911282837,
+          "maxEdgeStretch": 8.531231307532938
+        },
+        {
+          "name": "sad",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.06599746269890173,
+          "maxEdgeStretch": 6.421647259341803
+        },
+        {
+          "name": "think",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.02689190759865337,
+          "maxEdgeStretch": 3.2966834171579475
+        },
+        {
+          "name": "point",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.3742446822626595,
+          "maxEdgeStretch": 6.297652877202857
+        },
+        {
+          "name": "dance",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.35000595030058684,
+          "maxEdgeStretch": 10.211028677239348
+        },
+        {
+          "name": "nod_yes",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.10713140983057723,
+          "maxEdgeStretch": 5.327133763930886
+        },
+        {
+          "name": "shake_no",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.058497530393022856,
+          "maxEdgeStretch": 5.327133763930886
+        },
+        {
+          "name": "sit",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.011575303007121979,
+          "maxEdgeStretch": 8.9060958332694
+        },
+        {
+          "name": "look_around",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.2212199287449029,
+          "maxEdgeStretch": 5.72541446352299
+        },
+        {
+          "name": "surprised",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.4740632770984352,
+          "maxEdgeStretch": 5.327133763930886
+        },
+        {
+          "name": "angry",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.0951359210022878,
+          "maxEdgeStretch": 17.276044370871528
+        },
+        {
+          "name": "shrug",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.42957969864665885,
+          "maxEdgeStretch": 5.327133763930886
+        }
+      ],
+      "minSitY": 0.005221326523107264,
+      "maxEdgeStretch": 40.08984086513308,
+      "sitKneeAngleL": 93.99999806843881,
+      "sitKneeAngleR": 93.99999806843881
+    },
+    {
+      "id": "cida",
+      "joints": 43,
+      "meshes": 16,
+      "vertices": 70521,
+      "weightError": 4.743924364447594e-8,
+      "invalidIndices": 0,
+      "bindError": 2.366033356875151e-8,
+      "oppositeLegInfluences": 0,
+      "clips": [
+        {
+          "name": "idle",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.022861578938384485,
+          "maxEdgeStretch": 4.574426397692075
+        },
+        {
+          "name": "walk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.46718624060049246,
+          "maxEdgeStretch": 11.954051249497947
+        },
+        {
+          "name": "run",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.6907399704325063,
+          "maxEdgeStretch": 17.547361257333637
+        },
+        {
+          "name": "wave",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.055574902262723824,
+          "maxEdgeStretch": 4.699704065939199
+        },
+        {
+          "name": "talk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.31673566106791423,
+          "maxEdgeStretch": 4.211219539003569
+        },
+        {
+          "name": "jump",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.6338600882258114,
+          "maxEdgeStretch": 6.76423538985991
+        },
+        {
+          "name": "cheer",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.09496870270708489,
+          "maxEdgeStretch": 5.743044206050467
+        },
+        {
+          "name": "sad",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.060870332998684794,
+          "maxEdgeStretch": 5.304398475017786
+        },
+        {
+          "name": "think",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.024424062479860273,
+          "maxEdgeStretch": 3.4554657257471373
+        },
+        {
+          "name": "point",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.3569725964736155,
+          "maxEdgeStretch": 5.617679555476156
+        },
+        {
+          "name": "dance",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.31518475527246675,
+          "maxEdgeStretch": 3.789655069259955
+        },
+        {
+          "name": "nod_yes",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.09707305640219192,
+          "maxEdgeStretch": 4.574426397692075
+        },
+        {
+          "name": "shake_no",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.04785080968353426,
+          "maxEdgeStretch": 4.574426397692075
+        },
+        {
+          "name": "sit",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.011366153038591505,
+          "maxEdgeStretch": 11.86472696245333
+        },
+        {
+          "name": "look_around",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.1503715817981736,
+          "maxEdgeStretch": 5.037191685895984
+        },
+        {
+          "name": "surprised",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.4238200592710459,
+          "maxEdgeStretch": 4.574426397692075
+        },
+        {
+          "name": "angry",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.10623301592410987,
+          "maxEdgeStretch": 4.213824824447307
+        },
+        {
+          "name": "shrug",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.37890059812257787,
+          "maxEdgeStretch": 4.574426397692075
+        }
+      ],
+      "minSitY": 0.004043796988339355,
+      "maxEdgeStretch": 17.547361257333637,
+      "sitKneeAngleL": 93.99999806843881,
+      "sitKneeAngleR": 93.99999806843881
+    },
+    {
+      "id": "kai",
+      "joints": 43,
+      "meshes": 13,
+      "vertices": 74166,
+      "weightError": 4.470348358154297e-8,
+      "invalidIndices": 0,
+      "bindError": 2.6547009164785772e-8,
+      "oppositeLegInfluences": 3094,
+      "clips": [
+        {
+          "name": "idle",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.024832514179141278,
+          "maxEdgeStretch": 6.489383171479161
+        },
+        {
+          "name": "walk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.533141368159977,
+          "maxEdgeStretch": 10.42467491409
+        },
+        {
+          "name": "run",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.7969619569453492,
+          "maxEdgeStretch": 16.870847394586644
+        },
+        {
+          "name": "wave",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.061656037827759656,
+          "maxEdgeStretch": 6.527886354301636
+        },
+        {
+          "name": "talk",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.36073765763015436,
+          "maxEdgeStretch": 5.997131867609305
+        },
+        {
+          "name": "jump",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.7504516290927135,
+          "maxEdgeStretch": 9.990512546279243
+        },
+        {
+          "name": "cheer",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.1142637955591826,
+          "maxEdgeStretch": 7.448801031421621
+        },
+        {
+          "name": "sad",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.03936012239261039,
+          "maxEdgeStretch": 7.360910975588068
+        },
+        {
+          "name": "think",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.011749428337873558,
+          "maxEdgeStretch": 5.353946854869009
+        },
+        {
+          "name": "point",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.4494681556605177,
+          "maxEdgeStretch": 6.650345443065849
+        },
+        {
+          "name": "dance",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.3618373646715048,
+          "maxEdgeStretch": 5.657345038587485
+        },
+        {
+          "name": "nod_yes",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.04793868173570153,
+          "maxEdgeStretch": 6.489383171479161
+        },
+        {
+          "name": "shake_no",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.024242315205006675,
+          "maxEdgeStretch": 6.489383171479161
+        },
+        {
+          "name": "sit",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.012256134115793278,
+          "maxEdgeStretch": 17.93448470497732
+        },
+        {
+          "name": "look_around",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.08385777281301665,
+          "maxEdgeStretch": 6.553959010405583
+        },
+        {
+          "name": "surprised",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.501399250639461,
+          "maxEdgeStretch": 6.489383171479161
+        },
+        {
+          "name": "angry",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.13121477241312676,
+          "maxEdgeStretch": 9.502150385673012
+        },
+        {
+          "name": "shrug",
+          "samples": 4,
+          "finite": true,
+          "motionH": 0.43205189995733756,
+          "maxEdgeStretch": 6.489383171479161
+        }
+      ],
+      "minSitY": 0.000049520505686856145,
+      "maxEdgeStretch": 17.93448470497732,
+      "sitKneeAngleL": 93.9999980684388,
+      "sitKneeAngleR": 93.9999980684388
+    }
+  ],
+  "failures": [
+    "rafa: walk: aresta esticada 15.38×",
+    "rafa: run: aresta esticada 23.13×",
+    "beto: walk: aresta esticada 25.91×",
+    "beto: run: aresta esticada 40.09×",
+    "beto: angry: aresta esticada 17.28×",
+    "cida: run: aresta esticada 17.55×",
+    "kai: influência da perna oposta",
+    "kai: run: aresta esticada 16.87×",
+    "kai: sit: aresta esticada 17.93×"
+  ]
+}

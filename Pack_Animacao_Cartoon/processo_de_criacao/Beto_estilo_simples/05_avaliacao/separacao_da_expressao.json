@@ -1,0 +1,13 @@
+{
+  "expression_mode": "RGBA",
+  "expression_size": [
+    2048,
+    1200
+  ],
+  "alpha_min": 0,
+  "alpha_max": 255,
+  "transparent_fraction": 0.746488037109375,
+  "base_position_parity": true,
+  "base_uv_parity": true,
+  "base_index_parity": true
+}

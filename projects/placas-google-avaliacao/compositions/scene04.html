@@ -1,0 +1,345 @@
+<template>
+<style>
+  #root {
+    position: absolute;
+    inset: 0;
+    background: #060b18;
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  #s4-bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 100% 80% at 50% 50%, #071a40 0%, #060b18 65%);
+  }
+
+  /* ===== CENTRAL PLAQUE (3D ACRYLIC) ===== */
+  #s4-plaque-center {
+    position: absolute;
+    top: calc(50% - 195px);
+    left: calc(50% - 130px);
+    width: 260px;
+    height: 390px;
+    perspective: 1200px;
+  }
+
+  .s4-3d-body {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transform: rotateY(-8deg) rotateX(4deg);
+  }
+
+  .s4-acrylic-layer {
+    position: absolute;
+    inset: 0;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.9);
+    border: 2px solid rgba(255,255,255,0.6);
+  }
+
+  .s4-card-print {
+    position: absolute;
+    inset: 0;
+    transform: translateZ(4px);
+    border-radius: 24px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.7), 0 0 50px rgba(26,115,232,0.5);
+  }
+
+  .s4-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .s4-sheen {
+    position: absolute;
+    inset: 0;
+    transform: translateZ(6px);
+    background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.1) 30%, transparent 60%);
+    border-radius: 24px;
+    border: 2px solid rgba(255,255,255,0.8);
+    pointer-events: none;
+  }
+
+  .s4-stand {
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%) translateZ(-2px) rotateX(85deg);
+    width: 170px;
+    height: 60px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.5);
+    border: 2px solid rgba(255,255,255,0.7);
+    pointer-events: none;
+  }
+
+  /* ===== BENEFIT CARDS ===== */
+  .s4-benefit {
+    position: absolute;
+    width: 320px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 20px;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .s4-benefit-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .s4-benefit-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    text-transform: uppercase;
+    line-height: 1.1;
+  }
+
+  .s4-benefit-desc {
+    font-size: 18px;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.35;
+    font-weight: 400;
+  }
+
+  /* Position the 4 cards around the plaque */
+  /* Top-left */
+  #s4-b1 { top: 168px; left: 60px; }
+  /* Top-right */
+  #s4-b2 { top: 168px; right: 60px; }
+  /* Bottom-left */
+  #s4-b3 { bottom: 220px; left: 60px; }
+  /* Bottom-right */
+  #s4-b4 { bottom: 220px; right: 60px; }
+
+  /* Connecting lines from plaque to cards */
+  #s4-lines {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  /* ===== HEADLINE ===== */
+  #s4-title {
+    position: absolute;
+    top: 168px;
+    left: 60px;
+    right: 60px;
+    text-align: center;
+  }
+  #s4-title h2 {
+    font-size: 54px;
+    font-weight: 900;
+    color: #fff;
+    text-transform: uppercase;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+  }
+  #s4-title h2 span { color: #34a853; }
+
+  /* Number badges on cards */
+  .s4-num {
+    position: absolute;
+    top: -14px;
+    left: 20px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 900;
+    color: white;
+  }
+</style>
+
+<div id="root" data-composition-id="scene04" data-width="1080" data-height="1920">
+
+  <div id="s4-bg"></div>
+
+  <!-- TITLE (shown first, then fades out when cards appear) -->
+  <div id="s4-title" class="clip" data-start="0.2" data-duration="2.0">
+    <div id="s4-title-inner">
+      <h2>AS <span>VANTAGENS</span><br/>PARA O<br/>SEU NEGÓCIO</h2>
+    </div>
+  </div>
+
+  <!-- CENTRAL PLAQUE (3D Physical Model) -->
+  <div id="s4-plaque-center" class="clip" data-start="1.5" data-duration="7.5" data-layout-ignore>
+    <div id="s4-pc-inner" class="s4-3d-body">
+      <div class="s4-stand"></div>
+      <div class="s4-acrylic-layer" style="transform:translateZ(-4px);"></div>
+      <div class="s4-acrylic-layer" style="transform:translateZ(0px);"></div>
+      <div class="s4-card-print">
+        <img src="assets/images/placa_azul_clean.png" class="s4-card-img" alt="Plaquinha Google Avaliação 3D" />
+      </div>
+      <div class="s4-sheen"></div>
+    </div>
+  </div>
+
+  <!-- BENEFIT 1: MAIS FACILIDADE -->
+  <div class="s4-benefit" id="s4-b1" data-layout-allow-overlap>
+    <div class="clip" id="s4-b1-clip" data-start="2.0" data-duration="7.0">
+      <div id="s4-b1-inner" style="position:relative;">
+        <div class="s4-num" style="background:#1a73e8;">1</div>
+        <div class="s4-benefit-icon" style="background:rgba(26,115,232,0.2);">
+          <!-- Lightning / Easy icon -->
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M18 2L6 18h10l-2 12 14-16H18L18 2z" fill="#1a73e8"/>
+          </svg>
+        </div>
+        <div class="s4-benefit-title">MAIS FACILIDADE</div>
+        <div class="s4-benefit-desc">O cliente acessa a avaliação sem precisar procurar o negócio.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENEFIT 2: MAIS OPORTUNIDADES -->
+  <div class="s4-benefit" id="s4-b2" data-layout-allow-overlap>
+    <div class="clip" id="s4-b2-clip" data-start="3.2" data-duration="5.8">
+      <div id="s4-b2-inner" style="position:relative;">
+        <div class="s4-num" style="background:#ea4335;">2</div>
+        <div class="s4-benefit-icon" style="background:rgba(234,67,53,0.2);">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="12" fill="none" stroke="#ea4335" stroke-width="2.5"/>
+            <path d="M16 10v6l4 4" stroke="#ea4335" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="s4-benefit-title">MAIS OPORTUNIDADES</div>
+        <div class="s4-benefit-desc">Facilita o momento de pedir uma avaliação após um bom atendimento.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENEFIT 3: MAIS CREDIBILIDADE -->
+  <div class="s4-benefit" id="s4-b3" data-layout-allow-overlap>
+    <div class="clip" id="s4-b3-clip" data-start="4.4" data-duration="4.6">
+      <div id="s4-b3-inner" style="position:relative;">
+        <div class="s4-num" style="background:#fbbc04;">3</div>
+        <div class="s4-benefit-icon" style="background:rgba(251,188,4,0.2);">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <polygon points="16,3 20,12 30,12 22,18 25,28 16,22 7,28 10,18 2,12 12,12" fill="#fbbc04"/>
+          </svg>
+        </div>
+        <div class="s4-benefit-title">MAIS CREDIBILIDADE</div>
+        <div class="s4-benefit-desc">Avaliações reais ajudam novos clientes a confiar no seu negócio.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENEFIT 4: MAIS PRATICIDADE -->
+  <div class="s4-benefit" id="s4-b4" data-layout-allow-overlap>
+    <div class="clip" id="s4-b4-clip" data-start="5.6" data-duration="3.4">
+      <div id="s4-b4-inner" style="position:relative;">
+        <div class="s4-num" style="background:#34a853;">4</div>
+        <div class="s4-benefit-icon" style="background:rgba(52,168,83,0.2);">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="4" y="6" width="24" height="20" rx="4" fill="none" stroke="#34a853" stroke-width="2.5"/>
+            <path d="M10 16l4 4 8-8" stroke="#34a853" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="s4-benefit-title">MAIS PRATICIDADE</div>
+        <div class="s4-benefit-desc">Coloque no balcão, recepção ou mesa. Pronto para usar.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const tl = gsap.timeline({ paused: true });
+
+  tl.fromTo("#s4-bg", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0);
+
+  // Title
+  tl.fromTo("#s4-title-inner",
+    { opacity: 0, filter: "blur(10px)", y: -20 },
+    { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.5, ease: "power4.out" },
+    0.2
+  );
+
+  // Title exits as plaque appears
+  tl.to("#s4-title-inner",
+    { opacity: 0, scale: 0.8, duration: 0.3, ease: "power2.in" },
+    1.8
+  );
+
+  // Central plaque zooms in
+  tl.fromTo("#s4-pc-inner",
+    { scale: 0, opacity: 0, rotation: -15 },
+    { scale: 1, opacity: 1, rotation: 0, duration: 0.6, ease: "back.out(1.5)" },
+    1.5
+  );
+
+  // Plaque hover animation
+  tl.to("#s4-plaque-center",
+    { y: -10, duration: 1.5, ease: "sine.inOut", yoyo: false },
+    2.5
+  );
+  tl.to("#s4-plaque-center",
+    { y: 0, duration: 1.5, ease: "sine.inOut" },
+    4.0
+  );
+  tl.to("#s4-plaque-center",
+    { y: -8, duration: 1.5, ease: "sine.inOut", yoyo: false },
+    5.5
+  );
+  tl.to("#s4-plaque-center",
+    { y: 0, duration: 1.5, ease: "sine.inOut" },
+    7.0
+  );
+
+  // Benefit 1: slides from top-left
+  tl.fromTo("#s4-b1-inner",
+    { opacity: 0, x: -50, y: -30 },
+    { opacity: 1, x: 0, y: 0, duration: 0.5, ease: "power3.out" },
+    2.0
+  );
+
+  // Benefit 2: slides from top-right
+  tl.fromTo("#s4-b2-inner",
+    { opacity: 0, x: 50, y: -30 },
+    { opacity: 1, x: 0, y: 0, duration: 0.5, ease: "power3.out" },
+    3.2
+  );
+
+  // Benefit 3: slides from bottom-left
+  tl.fromTo("#s4-b3-inner",
+    { opacity: 0, x: -50, y: 30 },
+    { opacity: 1, x: 0, y: 0, duration: 0.5, ease: "power3.out" },
+    4.4
+  );
+
+  // Benefit 4: slides from bottom-right
+  tl.fromTo("#s4-b4-inner",
+    { opacity: 0, x: 50, y: 30 },
+    { opacity: 1, x: 0, y: 0, duration: 0.5, ease: "power3.out" },
+    5.6
+  );
+
+  // Exit: all zooms out to white
+  tl.to("#root",
+    { opacity: 0, scale: 1.05, duration: 0.4, ease: "power2.inOut" },
+    8.6
+  );
+
+  window.__timelines["scene04"] = tl;
+</script>
+</template>
+

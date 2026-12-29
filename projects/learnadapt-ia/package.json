@@ -1,0 +1,14 @@
+{
+  "name": "learnadapt-ia",
+  "version": "1.0.0",
+  "description": "Vídeo acadêmico institucional LearnAdapt IA - Microsoft Learn Caso 3",
+  "scripts": {
+    "check": "hyperframes check",
+    "render": "hyperframes render -o renders/learnadapt_ia_microsoft_learn.mp4 --fps 60",
+    "preview": "hyperframes preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5"
+  }
+}
+
