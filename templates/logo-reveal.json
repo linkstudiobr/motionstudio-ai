@@ -1,0 +1,29 @@
+{
+  "id": "tpl-logo-reveal",
+  "titulo": "Vinheta / Logo Reveal (Template)",
+  "tipo": "logo-reveal",
+  "brandId": "linkstudio",
+  "styleId": "editorial-comercial",
+  "formato": "16:9",
+  "plataforma": "youtube",
+  "fps": 60,
+  "elenco": [],
+  "cenas": [
+    {
+      "id": "cena-1-abertura",
+      "tipo": "texto-cinetico",
+      "duracao_segundos": 2.5,
+      "conteudo": { "linhas": ["MOTION STUDIO"], "subtitulo": "Produção Audiovisual" },
+      "camera": { "plano": "close", "movimento": "zoom-out" },
+      "transicao_entrada": "fade"
+    },
+    {
+      "id": "cena-2-assinatura",
+      "tipo": "assinatura-marca",
+      "duracao_segundos": 3.5,
+      "conteudo": { "usar_brand_kit": true },
+      "camera": { "plano": "aberto", "movimento": "zoom-in" },
+      "transicao_entrada": "zoom"
+    }
+  ]
+}

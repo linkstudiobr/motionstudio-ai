@@ -1,0 +1,45 @@
+{
+  "id": "tpl-depoimento-5-estrelas",
+  "titulo": "Depoimento 5 Estrelas (Template)",
+  "tipo": "social",
+  "brandId": "linkstudio",
+  "styleId": "editorial-comercial",
+  "formato": "9:16",
+  "plataforma": "instagram-reels",
+  "fps": 60,
+  "elenco": [],
+  "cenas": [
+    {
+      "id": "cena-1-gancho",
+      "tipo": "texto-cinetico",
+      "duracao_segundos": 3.0,
+      "conteudo": { "linhas": ["O QUE NOSSOS", "CLIENTES DIZEM"], "subtitulo": "Avaliação verificada" },
+      "camera": { "plano": "close", "movimento": "zoom-in" },
+      "transicao_entrada": "fade"
+    },
+    {
+      "id": "cena-2-depoimento",
+      "tipo": "depoimento",
+      "duracao_segundos": 5.5,
+      "conteudo": { "titulo": "PREENCHER", "autor": "PREENCHER", "nota_estrelas": 5 },
+      "camera": { "plano": "medio", "movimento": "fixo" },
+      "transicao_entrada": "slide"
+    },
+    {
+      "id": "cena-3-cta",
+      "tipo": "cta",
+      "duracao_segundos": 3.5,
+      "conteudo": { "titulo": "Agende o seu horário", "usar_brand_kit": true, "qr_code": true },
+      "camera": { "plano": "medio", "movimento": "zoom-in" },
+      "transicao_entrada": "zoom"
+    },
+    {
+      "id": "cena-4-assinatura",
+      "tipo": "assinatura-marca",
+      "duracao_segundos": 3.0,
+      "conteudo": { "usar_brand_kit": true },
+      "camera": { "plano": "aberto", "movimento": "fixo" },
+      "transicao_entrada": "fade"
+    }
+  ]
+}

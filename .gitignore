@@ -9,6 +9,7 @@ Thumbs.db
 *.bak
 .env
 dist/
+dist-studio/
 .cache/
 temp_*
 scratch_*

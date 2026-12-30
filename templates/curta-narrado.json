@@ -1,0 +1,42 @@
+{
+  "id": "tpl-curta-narrado",
+  "titulo": "Curta Narrado Vertical (Template)",
+  "tipo": "curta-narrado",
+  "brandId": "linkstudio",
+  "styleId": "cartoon-pintado",
+  "formato": "9:16",
+  "plataforma": "tiktok",
+  "fps": 60,
+  "elenco": ["elena", "teo"],
+  "voz_narrador": "Narrator",
+  "cenas": [
+    {
+      "id": "cena-1-gancho",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "bairro",
+      "fala": { "texto": "Você não vai acreditar no que aconteceu na esquina hoje.", "characterId": "elena" },
+      "personagens": [{ "characterId": "elena", "posicao": "centro", "acao": "talk", "expressao": "surprised" }],
+      "camera": { "plano": "medio", "movimento": "zoom-in" },
+      "transicao_entrada": "fade"
+    },
+    {
+      "id": "cena-2-desenvolvimento",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "praca",
+      "fala": { "texto": "Eu avisei que essa ideia ia dar o que falar!", "characterId": "teo" },
+      "personagens": [{ "characterId": "teo", "posicao": "centro", "acao": "point", "expressao": "happy" }],
+      "camera": { "plano": "close", "movimento": "pan-right" },
+      "transicao_entrada": "slide"
+    },
+    {
+      "id": "cena-3-assinatura",
+      "tipo": "assinatura-marca",
+      "duracao_segundos": 2.5,
+      "conteudo": { "usar_brand_kit": true },
+      "camera": { "plano": "aberto", "movimento": "fixo" },
+      "transicao_entrada": "fade"
+    }
+  ]
+}
