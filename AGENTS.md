@@ -10,7 +10,7 @@ Este arquivo serve como manual operacional, constituição técnica e memória p
 5. **Integração OpenMontage**: Blueprints declarativos de produção em YAML (`pipeline_defs/`), orquestrador de estágios (`scripts/openmontage-pipeline-runner.js`), skills de orquestração (`openmontage-production-orchestrator`) e planejamento visual (`storyboard-visual-planner`).
 6. **Integração HyperFrames**: Motor de renderização seekable frame a frame em HTML/CSS/GSAP (`hyperframes@0.8.214`), renderização acelerada por GPU hardware, portão de qualidade (`npx hyperframes check`), e suíte de skills (`hyperframes`, `hyperframes-cli`, `remotion-to-hyperframes`, `media-use`, `slideshow`, `figma`).
 7. **Meta Runtime Selector (`meta-runtime-selector`)**: Seleção contextual automática do motor de renderização (Remotion vs HyperFrames vs Híbrido) sem exigir comandos manuais do usuário.
-8. **Arquitetura das Skills Especializadas**: 48 skills registradas em `.agents/skills/` e 66 skills no diretório `skills/`.
+8. **Arquitetura das Skills Especializadas**: 132 skills unificadas na fonte canônica `.agents/skills/`.
 9. **Motores Nativos de Segurança e Física**: `layoutSafety.ts`, `cameraGuard.ts`, `organicMotion.ts`, `characterIK.ts`, `walkCycleKinematics.ts`, `sceneContinuity.ts`, `proceduralAudioSynth.ts`, `svgExplainerEngine.ts`, `procedural3DWorld.ts`, e `fableLaunchTrailer.ts`.
 10. **Pipeline Obrigatório de Produção em 10 Etapas**: Do briefing à entrega com testes de qualidade antes de aprovar.
 11. **Motor de Voz Local VoiceStudio (`debpalash/VoiceStudio`)**: Síntese vocal local (TTS), clonagem de voz (*voice cloning*), *voice design* personalizado e decupagem fonética WhisperX integrado via `voicestudio-cli` e [`scripts/voicestudio-bridge.js`](file:///c:/Users/kevin_loka7ve/OneDrive/Desktop/LinkStudio/Motion%20desing/scripts/voicestudio-bridge.js).
@@ -204,13 +204,13 @@ Todo projeto novo ou atualização deve seguir rigorosamente as 10 etapas:
 | **15**| `professional-motion-design` | `.agents/skills/professional-motion-design/` | Cenários em perspectiva, zero cards/slides, câmera 3D |
 | **16**| `scene-continuity-storytelling`| `.agents/skills/scene-continuity-storytelling/`| Continuidade de ação, abertura 3D de portas, travessia |
 | **17**| `animation-quality-assurance` | `.agents/skills/animation-quality-assurance/` | Auditoria automatizada biomecânica pré-render |
-| **18**| `smart-layout-text-safety` | `skills/smart-layout-text-safety/` | Bounding boxes, auto-fit e zero texto cortado |
-| **19**| `camera-safe-guard` | `skills/camera-safe-guard/` | Proteção contra cortes em zooms e enquadramentos |
-| **20**| `organic-motion-physics` | `skills/organic-motion-physics/` | Molas físicas calibradas, antecipação, inércia |
-| **21**| `motion-art-director` | `skills/motion-art-director/` | Conceito visual, paletas cromáticas, iluminação |
-| **22**| `audio-motion-sync` | `skills/audio-motion-sync/` | Sincronia áudio-visual milimétrica a 60 FPS |
-| **23**| `motion-quality-auditor` | `skills/motion-quality-auditor/` | Auditoria estática e visual via script automatizado |
-| **24**| `render-performance-engineer` | `skills/render-performance-engineer/` | ANGLE flags, FFmpeg, exportação H.264 acelerada |
+| **18**| `smart-layout-text-safety` | `.agents/skills/smart-layout-text-safety/` | Bounding boxes, auto-fit e zero texto cortado |
+| **19**| `camera-safe-guard` | `.agents/skills/camera-safe-guard/` | Proteção contra cortes em zooms e enquadramentos |
+| **20**| `organic-motion-physics` | `.agents/skills/organic-motion-physics/` | Molas físicas calibradas, antecipação, inércia |
+| **21**| `motion-art-director` | `.agents/skills/motion-art-director/` | Conceito visual, paletas cromáticas, iluminação |
+| **22**| `audio-motion-sync` | `.agents/skills/audio-motion-sync/` | Sincronia áudio-visual milimétrica a 60 FPS |
+| **23**| `motion-quality-auditor` | `.agents/skills/motion-quality-auditor/` | Auditoria estática e visual via script automatizado |
+| **24**| `render-performance-engineer` | `.agents/skills/render-performance-engineer/` | ANGLE flags, FFmpeg, exportação H.264 acelerada |
 | **25**| `voicestudio-voiceover-engine` | `.agents/skills/voicestudio-voiceover-engine/` | Síntese de voz local, clonagem vocal, voice design e decupagem WhisperX |
 | **26**| `opus-motion-prompts-engine` | `.agents/skills/opus-motion-prompts-engine/` | Expansão de prompts de alta abstração do Claude Opus 5.5 |
 | **27**| `opus-math-physics-simulations` | `.agents/skills/opus-math-physics-simulations/` | Atratores estranhos (Lorenz/Aizawa), N-corpos e campos de fluxo |

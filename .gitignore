@@ -1,10 +1,15 @@
 node_modules/
+**/node_modules/
 renders/
+Referencias/
 .DS_Store
 Thumbs.db
 *.log
+*.tmp
+*.bak
 .env
 dist/
 .cache/
-Referencias/
+temp_*
+scratch_*
 

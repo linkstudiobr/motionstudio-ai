@@ -10,9 +10,8 @@
 
 O ecossistema do **MotionStudio AI** organiza suas capacidades em três diretórios, com priorização hierárquica clara para garantir retrocompatibilidade e evitar execuções conflitantes:
 
-- `.agents/skills/`: **Diretório Canônico do Agente Antigravity** (93 skills registradas). Contém a suíte mestra de auditorias, o controlador master v5.0, motores Remotion, HyperFrames e prompts Claude Opus 5.5 / Gemini 4 Argon.
-- `skills/`: **Repositório Histórico de Capacidades e Blocos de Construção** (98 pastas). Mantido intacto para preservar compatibilidade com composições e referências de projetos anteriores.
-- `agent/skills/`: **Configuração Especializada de Direção e Padrões** (`motion-design` com subpastas `director/`, `patterns/`, `reference/`).
+- `.agents/skills/`: **Diretório Canônico Único do Agente Antigravity** (132 skills unificadas). Contém a suíte mestra de auditorias, o controlador master v5.0, motores Remotion, HyperFrames, Fable 5.5, Claude Opus 5.5 / Gemini 4 Argon e skills base de motion.
+- `agent/`: **Configuração Especializada de Direção e Padrões** (`director/`, `patterns/`, `reference/`).
 
 ### Estatísticas de Inventário
 - **Pastas em `.agents/skills`:** 93
@@ -69,8 +68,7 @@ flowchart TD
 
 Para cumprir rigorosamente a **Regra de Segurança 1**, nenhuma pasta pré-existente foi apagada. A camada de governança central segue a regra de priorização determinística:
 
-1. Se a capacidade existe em `.agents/skills/<id>`, este caminho é o executor canônico.
-2. Se a capacidade existe apenas em `skills/<id>` ou `agent/skills/<id>`, ela é executada a partir de sua localização de origem sem alterações.
+1. Todas as skills executáveis residem exclusivamente na fonte canônica `.agents/skills/<id>`.
 3. Se houver divergência de nomes de arquivos ou casing (ex: `Referencias` vs `referencias`), o resolvedor multiplataforma (`scripts/asset-resolver.js`) localiza a entrada real em disco passo a passo.
 
 ---

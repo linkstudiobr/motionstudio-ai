@@ -50,9 +50,8 @@ node scripts/validate-video.js renders/LinkStudioFilm/filme_publicitario_60s.mp4
 │   ├── production-manifest.json                # Contrato declarativo do projeto ativo
 │   ├── skill-registry.json                     # Registry central com 131 capacidades
 │   └── last-audit-report.json                  # Relatório consolidado da última auditoria
-├── .agents/skills/                             # Diretório canônico de execução do agente Antigravity (93 skills)
-├── skills/                                     # Repositório de capacidades históricas preservadas (98 pastas)
-├── agent/skills/                               # Padrões e diretrizes complementares
+├── .agents/skills/                             # Diretório canônico único de execução do agente Antigravity (132 skills)
+├── agent/                                      # Padrões e diretrizes complementares (director/patterns/reference)
 ├── scripts/                                    # Suíte de governança, validadores e render
 │   ├── universal-master-quality-controller.js  # Supervisor master v5.0
 │   ├── asset-resolver.js                       # Resolução case-sensitive multiplataforma
