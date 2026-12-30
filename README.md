@@ -37,7 +37,24 @@ node scripts/render-video.js LinkStudioFilm renders/LinkStudioFilm/filme_publici
 
 # 6. Validar conformidade técnica do arquivo MP4 com FFprobe
 node scripts/validate-video.js renders/LinkStudioFilm/filme_publicitario_60s.mp4
+
+# 7. Iniciar o Studio Web Local (Editor, Timeline, Player, Pedido em Texto e Campanha)
+npm run studio:api   # Terminal 1: API local (porta 4173)
+npm run studio       # Terminal 2: Interface Vite + Remotion Player (porta 5173)
+
+# 8. Validar todo o sistema declarativo (personagens, marcas, estilos, formatos, áudio, Studio)
+npm run validate:registry && npm run test:registry && npm run test:formats && npm run test:video && npm run test:audio && npm run test:studio && npm run typecheck
 ```
+
+---
+
+## 🎬 Como Criar Qualquer Vídeo do Zero em 5 Passos (Sem Escrever Código)
+
+1. **Configure seu Brand Kit (`brands/linkstudio.json` ou aba Brand Kits no Studio):** informe logo, cores, fontes, WhatsApp, endereço, horário, Instagram e CTA padrão.
+2. **Escolha ou crie seus Personagens (`characters/`):** use o elenco Pixal V3 (5 personagens), o novo elenco 2D (12 personagens em 3 famílias) ou crie um novo no Studio.
+3. **Escolha o Estilo e Formato (`styles/` + `src/formats/safeZones.ts`):** selecione `flat-chibi`, `poster-limitado`, `cartoon-pintado` ou `editorial-comercial` e adapte automaticamente para `9:16`, `4:5`, `1:1` ou `16:9` com zonas seguras versionadas.
+4. **Gere o Roteiro Declarativo (`projects/<id>/video.json`):** cole uma história/brief em texto ou parta de um dos 5 templates em `templates/`, ajuste na timeline/inspetor ou peça em texto com Diff validado.
+5. **Gere Voz/Lip-Sync e Exporte:** rode `npm run audio:build -- projects/<id>/video.json` (VoiceStudio + visemas 60fps + trilha com ducking + `.srt`) e exporte no Studio após liberar o **Gate F**.
 
 ---
 
