@@ -38,7 +38,10 @@
 
 | Repositório | Papel | Licença | Uso Comercial | Hardware | Integração | Plano B |
 |---|---|---|---|---|---|---|
-| `Comfy-Org/ComfyUI` | Orquestrador de workflows IA | GPL-3.0 | Sim (serviço separado) | GPU 12–24GB VRAM | Serviço HTTP local/nuvem via API | Rig determinístico / assets estáticos |
+| `Comfy-Org/ComfyUI` (`v0.50.0` + PyTorch ROCm `2.12.0a0+rocm7.13`) | Orquestrador local de workflows IA | GPL-3.0 | Sim (serviço separado em `C:\ComfyUI`) | RX 7600 8GB VRAM + 16GB RAM (`--lowvram`) | Serviço HTTP `127.0.0.1:8188` via `scripts/comfyui-client.js` | Rig determinístico / assets estáticos |
+| `city96/ComfyUI-GGUF` | Carregamento de modelos quantizados Q4/Q5 | Apache-2.0 | Sim | 8GB VRAM + 16GB RAM | Custom node em `C:\ComfyUI\custom_nodes\` | Checkpoints fp16 (SDXL) |
+| `ltdrdata/ComfyUI-Manager` | Gerenciador de nós do ComfyUI | GPL-3.0 | Sim (ferramenta externa) | Leve | Custom node em `C:\ComfyUI\custom_nodes\` | Instalação manual via `git` |
+| `cubiq/ComfyUI_IPAdapter_plus` | Consistência de identidade por referência | GPL-3.0 | Sim (nó externo ComfyUI) | 8GB VRAM (com SDXL) | Custom node em `C:\ComfyUI\custom_nodes\` | LoRA treinada (`ostris/ai-toolkit`) |
 | `Wan-Video/Wan2.2` | Image-to-Video aberto de alta qualidade | Apache-2.0 | Sim | GPU 24GB+ VRAM (ou nuvem) | Node no ComfyUI via API | Parallax 2.5D + rig 2D |
 | `tencent-ailab/IP-Adapter` | Consistência de identidade por folha | Apache-2.0 | Sim | GPU 12GB+ VRAM | Node no ComfyUI | LoRA do personagem |
 | `instantX-research/InstantID` | Preservação facial por referência | Apache-2.0 | Sim | GPU 12GB+ VRAM | Node no ComfyUI | IP-Adapter + LoRA |

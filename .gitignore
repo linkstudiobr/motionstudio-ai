@@ -13,4 +13,8 @@ dist-studio/
 .cache/
 temp_*
 scratch_*
+*.safetensors
+*.gguf
+*.ckpt
+*.pth
 

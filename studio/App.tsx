@@ -839,3 +839,4 @@ function btnStyle(bg: string, color = '#fafaf9'): React.CSSProperties {
     cursor: 'pointer',
   };
 }
+

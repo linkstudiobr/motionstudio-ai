@@ -39,3 +39,4 @@ for (const rel of [
 }
 
 console.log('[PASS] test-studio-engines.js: 5 templates e módulos do Studio validados.');
+

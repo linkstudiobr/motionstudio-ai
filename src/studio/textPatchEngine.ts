@@ -158,3 +158,4 @@ export function proposeTextPatch(
     patchedDocument: next,
   };
 }
+

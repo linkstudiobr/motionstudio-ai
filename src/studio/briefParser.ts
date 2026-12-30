@@ -158,3 +158,4 @@ export function generateVideoFromBrief(input: BriefInput): VideoDocument {
     cenas,
   };
 }
+

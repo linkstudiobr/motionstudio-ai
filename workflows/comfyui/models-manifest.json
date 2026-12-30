@@ -1,0 +1,48 @@
+{
+  "versao": "1.0.0",
+  "local_comfyui_dir": "C:/ComfyUI",
+  "hardware_alvo": "AMD Radeon RX 7600 (8 GB VRAM, RDNA 3 gfx1102) + 16 GB RAM",
+  "modelos": [
+    {
+      "id": "sdxl-base-1.0",
+      "arquivo": "models/checkpoints/sd_xl_base_1.0.safetensors",
+      "fonte": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+      "licenca": "CreativeML Open RAIL++-M (uso comercial permitido)",
+      "tamanho_gb": 6.46,
+      "papel": "Geração base + compatibilidade madura com IP-Adapter Plus"
+    },
+    {
+      "id": "flux1-schnell-q4-gguf",
+      "arquivo": "models/unet/flux1-schnell-Q4_0.gguf",
+      "fonte": "https://huggingface.co/city96/FLUX.1-schnell-gguf",
+      "licenca": "Apache-2.0 (uso comercial permitido)",
+      "tamanho_gb": 6.33,
+      "papel": "Geração rápida em 4 passos com alta aderência ao prompt em 8 GB VRAM"
+    },
+    {
+      "id": "t5-xxl-q4-gguf",
+      "arquivo": "models/clip/t5-v1_1-xxl-encoder-Q4_K_M.gguf",
+      "fonte": "https://huggingface.co/city96/t5-v1_1-xxl-encoder-gguf",
+      "licenca": "Apache-2.0",
+      "tamanho_gb": 2.9,
+      "papel": "Encoder T5 quantizado para caber em 16 GB RAM"
+    },
+    {
+      "id": "flux-ae-vae",
+      "arquivo": "models/vae/ae.safetensors",
+      "fonte": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+      "licenca": "Apache-2.0",
+      "tamanho_gb": 0.31,
+      "papel": "VAE do FLUX.1-schnell"
+    },
+    {
+      "id": "realesrgan-x4plus-anime-6b",
+      "arquivo": "models/upscale_models/RealESRGAN_x4plus_anime_6B.pth",
+      "fonte": "https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.2.4",
+      "licenca": "BSD-3-Clause (uso comercial permitido)",
+      "tamanho_gb": 0.017,
+      "papel": "Upscale 4x otimizado para ilustração 2D/cartoon"
+    }
+  ]
+}
+

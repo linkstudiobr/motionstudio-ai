@@ -29,7 +29,9 @@
     "studio": "vite",
     "studio:api": "node scripts/studio-server.js",
     "studio:build": "vite build",
-    "test:studio": "node scripts/test-studio-engines.js"
+    "test:studio": "node scripts/test-studio-engines.js",
+    "comfy:status": "node scripts/comfyui-client.js status",
+    "test:comfy": "node scripts/test-comfyui-integration.js"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",

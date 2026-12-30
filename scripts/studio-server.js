@@ -179,3 +179,4 @@ const server = http.createServer(async (req, res) => {
 server.listen(PORT, () => {
   console.log(`[Studio API] Rodando em http://localhost:${PORT}`);
 });
+
