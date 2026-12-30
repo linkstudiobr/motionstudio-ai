@@ -28,15 +28,16 @@
     "calcado": "#3f271e",
     "contorno": "#201923"
   },
-  "figurino": "Camisa casual azul vibrante com calça escura e sapatos confortáveis.",
-  "cabelo": "Cabelo curto castanho.",
-  "acessorios": [],
+  "figurino": "Colete azul sobre camisa branca e gravata, bolsa tiracolo marrom, calça cinza e sapatos pretos.",
+  "cabelo": "Cabelo curto escuro repartido.",
+  "acessorios": ["gravata", "bolsa_tiracolo"],
   "modelo": {
     "glb_3d": "Pack_Animacao_Cartoon/assets/v3_pixal/export/beto/beto_v3.glb",
     "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/beto.json",
     "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/beto/metadata.json",
     "rig_23_ossos": true,
-    "componente_2d": "Universal2DCharacter23Bones"
+    "componente_2d": "Universal2DCharacter23Bones",
+    "preview_png": "public/images/characters/beto_preview.png"
   },
   "atlas_facial": {
     "grade": "4x4",

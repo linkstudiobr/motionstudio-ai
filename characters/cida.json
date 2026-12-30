@@ -36,7 +36,8 @@
     "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/cida.json",
     "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/cida/metadata.json",
     "rig_23_ossos": true,
-    "componente_2d": "Universal2DCharacter23Bones"
+    "componente_2d": "Universal2DCharacter23Bones",
+    "preview_png": "public/images/characters/cida_preview.png"
   },
   "atlas_facial": {
     "grade": "4x4",

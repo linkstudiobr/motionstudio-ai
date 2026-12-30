@@ -28,15 +28,16 @@
     "calcado": "#0f172a",
     "contorno": "#201923"
   },
-  "figurino": "Moletom urbano verde-esmeralda com detalhes laranja, calça escura e tênis esportivos.",
-  "cabelo": "Cabelo escuro sob gorro urbano.",
-  "acessorios": ["gorro"],
+  "figurino": "Casaco preto sobre moletom cinza com capuz, calça preta ajustada e tênis brancos.",
+  "cabelo": "Cabelo escuro sob gorro bordô e fone de ouvido branco no pescoço.",
+  "acessorios": ["gorro", "fone_ouvido"],
   "modelo": {
     "glb_3d": "Pack_Animacao_Cartoon/assets/v3_pixal/export/kai/kai_v3.glb",
     "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/kai.json",
     "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/kai/metadata.json",
     "rig_23_ossos": true,
-    "componente_2d": "Universal2DCharacter23Bones"
+    "componente_2d": "Universal2DCharacter23Bones",
+    "preview_png": "public/images/characters/kai_preview.png"
   },
   "atlas_facial": {
     "grade": "4x4",

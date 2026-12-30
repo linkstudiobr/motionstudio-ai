@@ -100,7 +100,8 @@
         "rig_json": { "type": ["string", "null"] },
         "metadata_json": { "type": ["string", "null"] },
         "rig_23_ossos": { "type": "boolean", "const": true },
-        "componente_2d": { "type": "string" }
+        "componente_2d": { "type": "string" },
+        "preview_png": { "type": ["string", "null"] }
       }
     },
     "atlas_facial": {

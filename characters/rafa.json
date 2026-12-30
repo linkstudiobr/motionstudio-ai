@@ -36,7 +36,8 @@
     "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/rafa.json",
     "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/rafa/metadata.json",
     "rig_23_ossos": true,
-    "componente_2d": "RafaCartoonCharacter"
+    "componente_2d": "RafaCartoonCharacter",
+    "preview_png": "public/images/characters/rafa_preview.png"
   },
   "atlas_facial": {
     "grade": "4x4",

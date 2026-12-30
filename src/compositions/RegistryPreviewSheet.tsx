@@ -211,13 +211,30 @@ export const RegistryPreviewSheet: React.FC = () => {
           >
             <div
               style={{
-                backgroundColor: '#141210',
+                backgroundColor: '#ebe7e1',
                 borderRadius: 16,
-                padding: '6px 10px',
-                border: `1.5px solid ${char.paleta.primaria}`,
+                padding: 4,
+                border: `2px solid ${char.paleta.primaria}`,
+                width: 142,
+                height: 204,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                overflow: 'hidden',
               }}
             >
-              <CharacterAvatar2D char={char} />
+              {char.modelo.preview_png ? (
+                <Img
+                  src={staticFile(char.modelo.preview_png.replace(/^public\//, ''))}
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'contain',
+                  }}
+                />
+              ) : (
+                <CharacterAvatar2D char={char} />
+              )}
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8, flex: 1 }}>

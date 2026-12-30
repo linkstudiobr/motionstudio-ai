@@ -32,6 +32,7 @@ export interface CharacterModelRef {
   metadata_json?: string | null;
   rig_23_ossos: true;
   componente_2d?: string;
+  preview_png?: string | null;
 }
 
 export interface CharacterFacialAtlas {

@@ -78,6 +78,9 @@ function validateCharacter(data) {
   if (data.modelo?.rig_json && !fs.existsSync(path.join(root, data.modelo.rig_json))) {
     errors.push(`modelo.rig_json não encontrado: ${data.modelo.rig_json}`);
   }
+  if (data.modelo?.preview_png && !fs.existsSync(path.join(root, data.modelo.preview_png))) {
+    errors.push(`modelo.preview_png não encontrado: ${data.modelo.preview_png}`);
+  }
   if (!isObj(data.atlas_facial) || !GRADE_REGEX.test(data.atlas_facial.grade || '')) {
     errors.push('atlas_facial.grade inválido');
   }
