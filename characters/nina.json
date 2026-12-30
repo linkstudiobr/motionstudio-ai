@@ -1,0 +1,120 @@
+{
+  "id": "nina",
+  "nome": "Nina",
+  "papel": "Parceira — Botânica Gentil",
+  "familia_estilo": "flat-chibi",
+  "rota_animacao": "hibrida",
+  "descricao": "Chibi parceira (1,42 m) com macacão verde-menta, chapéu de palha e presilha de folha.",
+  "altura_m": 1.42,
+  "proporcoes": {
+    "hip": 0.48,
+    "knee": 0.27,
+    "ankle": 0.06,
+    "chest": 0.7,
+    "neck": 0.77,
+    "head": 0.62,
+    "shoulderX": 0.12,
+    "face": {
+      "eyeY": 0.87,
+      "mouthY": 0.82,
+      "browY": 0.89,
+      "width": 0.34
+    }
+  },
+  "paleta": {
+    "pele": "#f5c7a3",
+    "cabelo": "#2b1b1a",
+    "primaria": "#6ee7b7",
+    "secundaria": "#93c5fd",
+    "detalhe": "#f472b6",
+    "calcado": "#78350f",
+    "contorno": "#001858"
+  },
+  "figurino": "Macacão menta sobre blusa branca.",
+  "cabelo": "Maria-chiquinha curta.",
+  "acessorios": [
+    "presilha_folha"
+  ],
+  "modelo": {
+    "glb_3d": null,
+    "rig_json": null,
+    "metadata_json": null,
+    "rig_23_ossos": true,
+    "componente_2d": "Universal2DCharacter23Bones",
+    "preview_png": null
+  },
+  "atlas_facial": {
+    "grade": "3x3",
+    "olhos_png": null,
+    "boca_png": null,
+    "celulas_olhos": [
+      "neutro",
+      "feliz",
+      "triste",
+      "raiva",
+      "surpreso",
+      "medo",
+      "apaixonado",
+      "determinado",
+      "envergonhado",
+      "rindo"
+    ],
+    "celulas_boca": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "X"
+    ]
+  },
+  "expressoes_disponiveis": [
+    "neutro",
+    "feliz",
+    "triste",
+    "raiva",
+    "surpreso",
+    "medo",
+    "apaixonado",
+    "determinado",
+    "envergonhado",
+    "rindo"
+  ],
+  "animacoes_disponiveis": [
+    "idle",
+    "walk",
+    "run",
+    "wave",
+    "talk",
+    "jump",
+    "cheer",
+    "sad",
+    "think",
+    "point",
+    "dance",
+    "nod_yes",
+    "shake_no",
+    "sit",
+    "look_around",
+    "surprised",
+    "angry",
+    "shrug"
+  ],
+  "cenarios_compativeis": [
+    "bairro",
+    "praca",
+    "quarto",
+    "sala",
+    "escola"
+  ],
+  "voz_vinculada": {
+    "engine": "voicestudio",
+    "idioma": "pt-BR",
+    "perfil": "Nina",
+    "profile_id": null,
+    "design_prompt": "Voz feminina suave, doce e clara em português brasileiro."
+  }
+}

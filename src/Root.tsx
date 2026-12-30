@@ -25,6 +25,11 @@ import { PlaquinhaGoogleLinkStudio } from './compositions/PlaquinhaGoogleLinkStu
 import { RegistryPreviewSheet } from './compositions/RegistryPreviewSheet';
 import { FormatStylePreview } from './compositions/FormatStylePreview';
 import { StoryReel } from './compositions/StoryReel';
+import {
+  Biblia2DVisualSheet,
+  Consistencia6CenasSheet,
+  TesteAtuacaoClip,
+} from './compositions/Biblia2DShowcase';
 import { getTotalDurationFrames, type VideoDocument } from './video/types';
 import exemploVampiraDoc from '../projects/exemplo-vampira/video.json';
 import exemploAnuncioDoc from '../projects/exemplo-anuncio/video.json';
@@ -335,6 +340,53 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{ document: exemploAnuncioDoc as VideoDocument }}
+      />
+
+      {/* 9. Fase 5: Bíblias Visuais 2D, Teste de Consistência e Teste de Atuação */}
+      <Composition
+        id="Biblia2D-CartoonPintado"
+        component={Biblia2DVisualSheet}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ familyId: 'cartoon-pintado' }}
+      />
+      <Composition
+        id="Biblia2D-FlatChibi"
+        component={Biblia2DVisualSheet}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ familyId: 'flat-chibi' }}
+      />
+      <Composition
+        id="Biblia2D-PosterLimitado"
+        component={Biblia2DVisualSheet}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ familyId: 'poster-limitado' }}
+      />
+      <Composition
+        id="Biblia2D-Consistencia6Cenas"
+        component={Consistencia6CenasSheet}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{}}
+      />
+      <Composition
+        id="Biblia2D-TesteAtuacao"
+        component={TesteAtuacaoClip}
+        durationInFrames={360}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{}}
       />
     </>
   );

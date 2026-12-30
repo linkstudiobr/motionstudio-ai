@@ -1,0 +1,121 @@
+{
+  "id": "corvo",
+  "nome": "Corvo",
+  "papel": "Misterioso / Antagonista — Ilusionista",
+  "familia_estilo": "cartoon-pintado",
+  "rota_animacao": "hibrida",
+  "descricao": "Figura alta e enigmática (1,88 m) com sobretudo roxo escuro, gola alta e olhar calculista.",
+  "altura_m": 1.88,
+  "proporcoes": {
+    "hip": 0.48,
+    "knee": 0.27,
+    "ankle": 0.06,
+    "chest": 0.7,
+    "neck": 0.77,
+    "head": 0.8,
+    "shoulderX": 0.12,
+    "face": {
+      "eyeY": 0.87,
+      "mouthY": 0.82,
+      "browY": 0.89,
+      "width": 0.22
+    }
+  },
+  "paleta": {
+    "pele": "#e2d4c8",
+    "cabelo": "#0f172a",
+    "primaria": "#4c1d95",
+    "secundaria": "#09090b",
+    "detalhe": "#a855f7",
+    "calcado": "#09090b",
+    "contorno": "#201923"
+  },
+  "figurino": "Sobretudo longo roxo escuro com gola alta e luvas.",
+  "cabelo": "Franja longa cobrindo um olho.",
+  "acessorios": [
+    "sobretudo",
+    "luvas"
+  ],
+  "modelo": {
+    "glb_3d": null,
+    "rig_json": null,
+    "metadata_json": null,
+    "rig_23_ossos": true,
+    "componente_2d": "Universal2DCharacter23Bones",
+    "preview_png": null
+  },
+  "atlas_facial": {
+    "grade": "3x3",
+    "olhos_png": null,
+    "boca_png": null,
+    "celulas_olhos": [
+      "neutro",
+      "feliz",
+      "triste",
+      "raiva",
+      "surpreso",
+      "medo",
+      "apaixonado",
+      "determinado",
+      "envergonhado",
+      "rindo"
+    ],
+    "celulas_boca": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "X"
+    ]
+  },
+  "expressoes_disponiveis": [
+    "neutro",
+    "feliz",
+    "triste",
+    "raiva",
+    "surpreso",
+    "medo",
+    "apaixonado",
+    "determinado",
+    "envergonhado",
+    "rindo"
+  ],
+  "animacoes_disponiveis": [
+    "idle",
+    "walk",
+    "run",
+    "wave",
+    "talk",
+    "jump",
+    "cheer",
+    "sad",
+    "think",
+    "point",
+    "dance",
+    "nod_yes",
+    "shake_no",
+    "sit",
+    "look_around",
+    "surprised",
+    "angry",
+    "shrug"
+  ],
+  "cenarios_compativeis": [
+    "bairro",
+    "praca",
+    "quarto",
+    "sala",
+    "escola"
+  ],
+  "voz_vinculada": {
+    "engine": "voicestudio",
+    "idioma": "pt-BR",
+    "perfil": "Corvo",
+    "profile_id": null,
+    "design_prompt": "Voz masculina grave e misteriosa em português brasileiro, cadência pausada."
+  }
+}

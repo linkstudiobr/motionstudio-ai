@@ -1,0 +1,27 @@
+{
+  "versao": "1.0.0",
+  "familias": {
+    "cartoon-pintado": {
+      "estiloId": "cartoon-pintado",
+      "prompt_mestre": "2D painted cartoon illustration, thick clean ink outline #201923, two-tone cel shading with warm sunset key light and cool purple shadows, expressive proportions, detailed painterly background, vertical 9:16 framing, no text, no watermark",
+      "negative_prompt": "3d render, photorealistic, blurry, deformed hands, extra fingers, watermark, text, lowres",
+      "workflow_recomendado": "ComfyUI + Flux Dev/Schnell + IP-Adapter + LoRA (ostris/ai-toolkit) + Wan2.2 i2v + SAM2",
+      "personagens": ["elena", "teo", "corvo", "dona-marta"]
+    },
+    "flat-chibi": {
+      "estiloId": "flat-chibi",
+      "prompt_mestre": "2D flat chibi vector illustration, large expressive head (1:2.2 ratio), big glossy eyes, soft pastel palette, clean thin outline #001858, cozy storybook atmosphere, no text, no watermark",
+      "negative_prompt": "realistic, dark gritty, 3d, sharp shadows, extra limbs, text",
+      "workflow_recomendado": "ComfyUI + Flux + IP-Adapter + Rig 2D (DragonBones/Remotion) + Rhubarb Lip-Sync",
+      "personagens": ["pipo", "nina", "sombra", "mestre-bambu"]
+    },
+    "poster-limitado": {
+      "estiloId": "poster-limitado",
+      "prompt_mestre": "Bold graphic novel poster art, strictly limited 4-color palette, heavy black ink contour 5px, high contrast dramatic shadows, screenprint paper grain texture, dynamic silhouette, no text",
+      "negative_prompt": "soft gradients, pastel, photorealistic, low contrast, 3d",
+      "workflow_recomendado": "ComfyUI + Flux + ControlNet/IP-Adapter + Parallax 2.5D",
+      "personagens": ["kora", "zig", "vulto", "tio-joca"]
+    }
+  }
+}
+

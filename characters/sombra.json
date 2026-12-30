@@ -1,0 +1,120 @@
+{
+  "id": "sombra",
+  "nome": "Sombra",
+  "papel": "Misterioso — Vulto Encapuzado",
+  "familia_estilo": "flat-chibi",
+  "rota_animacao": "hibrida",
+  "descricao": "Chibi misterioso (1,50 m) com capuz índigo grande cobrindo a testa e olhos brilhantes amarelos.",
+  "altura_m": 1.5,
+  "proporcoes": {
+    "hip": 0.48,
+    "knee": 0.27,
+    "ankle": 0.06,
+    "chest": 0.7,
+    "neck": 0.77,
+    "head": 0.62,
+    "shoulderX": 0.12,
+    "face": {
+      "eyeY": 0.87,
+      "mouthY": 0.82,
+      "browY": 0.89,
+      "width": 0.34
+    }
+  },
+  "paleta": {
+    "pele": "#d6d3d1",
+    "cabelo": "#1e1b4b",
+    "primaria": "#4338ca",
+    "secundaria": "#1e1b4b",
+    "detalhe": "#fde047",
+    "calcado": "#0f172a",
+    "contorno": "#001858"
+  },
+  "figurino": "Capa com capuz índigo pastel.",
+  "cabelo": "Oculto sob capuz.",
+  "acessorios": [
+    "capuz"
+  ],
+  "modelo": {
+    "glb_3d": null,
+    "rig_json": null,
+    "metadata_json": null,
+    "rig_23_ossos": true,
+    "componente_2d": "Universal2DCharacter23Bones",
+    "preview_png": null
+  },
+  "atlas_facial": {
+    "grade": "3x3",
+    "olhos_png": null,
+    "boca_png": null,
+    "celulas_olhos": [
+      "neutro",
+      "feliz",
+      "triste",
+      "raiva",
+      "surpreso",
+      "medo",
+      "apaixonado",
+      "determinado",
+      "envergonhado",
+      "rindo"
+    ],
+    "celulas_boca": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "X"
+    ]
+  },
+  "expressoes_disponiveis": [
+    "neutro",
+    "feliz",
+    "triste",
+    "raiva",
+    "surpreso",
+    "medo",
+    "apaixonado",
+    "determinado",
+    "envergonhado",
+    "rindo"
+  ],
+  "animacoes_disponiveis": [
+    "idle",
+    "walk",
+    "run",
+    "wave",
+    "talk",
+    "jump",
+    "cheer",
+    "sad",
+    "think",
+    "point",
+    "dance",
+    "nod_yes",
+    "shake_no",
+    "sit",
+    "look_around",
+    "surprised",
+    "angry",
+    "shrug"
+  ],
+  "cenarios_compativeis": [
+    "bairro",
+    "praca",
+    "quarto",
+    "sala",
+    "escola"
+  ],
+  "voz_vinculada": {
+    "engine": "voicestudio",
+    "idioma": "pt-BR",
+    "perfil": "Sombra",
+    "profile_id": null,
+    "design_prompt": "Voz baixa e intrigante em português brasileiro, leve tom dramático."
+  }
+}

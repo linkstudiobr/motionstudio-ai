@@ -55,6 +55,8 @@ export interface CharacterSheet {
   id: string;
   nome: string;
   papel?: string;
+  familia_estilo?: 'pixal-v3' | 'cartoon-pintado' | 'flat-chibi' | 'poster-limitado';
+  rota_animacao?: 'rig-3d' | 'rig-2d' | 'ia-i2v' | 'hibrida';
   descricao: string;
   altura_m: number;
   proporcoes: CharacterProportions;

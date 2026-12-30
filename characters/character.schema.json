@@ -35,6 +35,14 @@
     "papel": {
       "type": "string"
     },
+    "familia_estilo": {
+      "type": "string",
+      "enum": ["pixal-v3", "cartoon-pintado", "flat-chibi", "poster-limitado"]
+    },
+    "rota_animacao": {
+      "type": "string",
+      "enum": ["rig-3d", "rig-2d", "ia-i2v", "hibrida"]
+    },
     "descricao": {
       "type": "string",
       "minLength": 5

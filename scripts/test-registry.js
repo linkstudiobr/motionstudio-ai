@@ -7,8 +7,10 @@ const path = require('path');
 
 const root = path.resolve(__dirname, '..');
 
-// Verify all 5 canonical characters exist and have distinct IDs
-const expectedIds = ['beto', 'cida', 'kai', 'lua', 'rafa'];
+const expectedIds = [
+  'beto', 'cida', 'corvo', 'dona-marta', 'elena', 'kai', 'kora', 'lua',
+  'mestre-bambu', 'nina', 'pipo', 'rafa', 'sombra', 'teo', 'tio-joca', 'vulto', 'zig'
+];
 const charFiles = fs
   .readdirSync(path.join(root, 'characters'))
   .filter((f) => f.endsWith('.json') && !f.endsWith('.schema.json'))
@@ -17,7 +19,7 @@ const charFiles = fs
 assert.deepStrictEqual(
   charFiles.map((f) => f.replace('.json', '')),
   expectedIds,
-  'Devem existir exatamente os 5 personagens canônicos'
+  'Devem existir os 17 personagens canônicos (5 Pixal V3 + 12 elenco 2D)'
 );
 
 for (const id of expectedIds) {
