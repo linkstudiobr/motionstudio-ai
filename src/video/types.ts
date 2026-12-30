@@ -18,7 +18,15 @@ export type SceneType =
   | 'cta'
   | 'assinatura-marca';
 
-export type ProductionRoute = 'rig-2d' | 'rig-3d' | 'ia-i2v' | 'hibrida';
+export type ProductionRoute =
+  | 'ai_video_colab'
+  | 'ai_video_local'
+  | 'rig_2d'
+  | 'static_motion'
+  | 'rig-2d'
+  | 'rig-3d'
+  | 'ia-i2v'
+  | 'hibrida';
 
 export interface SceneCharacterPlacement {
   characterId: string;
@@ -63,6 +71,8 @@ export interface VideoScene {
   id: string;
   tipo: SceneType;
   rota_producao?: ProductionRoute;
+  video_arquivo?: string | null;
+  cache_hash?: string;
   duracao_segundos?: number;
   respiro_segundos?: number;
   cenario?: string;

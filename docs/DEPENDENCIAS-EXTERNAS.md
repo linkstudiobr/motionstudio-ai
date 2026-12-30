@@ -61,7 +61,8 @@
 | `rhasspy/piper` | TTS offline ultraleve | MIT | Sim | CPU | Fallback offline | Windows SAPI |
 | `DanielSWolf/rhubarb-lip-sync` | Áudio → formas de boca A–H, X em JSON | MIT | Sim | CPU | CLI adaptador para 2D | Alinhador fonético `visemes.ts` |
 | `m-bain/whisperX` | Timestamps por palavra/fonema | BSD-4-Clause | Sim | GPU/CPU | Bridge Python / CLI | `buildWordTimestamps` |
-| `TMElyralab/MuseTalk` | Lip-sync em vídeo IA | MIT | Sim | GPU 8GB+ VRAM | Pós-processamento i2v | Rhubarb + atlas facial |
+| `TMElyralab/MuseTalk` (v1.5) | Lip-sync sobre vídeo animado (boca/mandíbula) | Código: **MIT**; Pesos `musetalkV15/unet.pth`: uso comercial permitido (nota: treino inclui HDTF); `DWPose`: **Apache-2.0**; `sd-vae-ft-mse`: **MIT**; `Whisper`: **MIT** | Sim (verificar direitos de voz/imagem) | 8–15 GB VRAM (25 fps CFR + WAV 16 kHz mono) | Serviço Colab T4 / CLI Python | Rhubarb Lip Sync (para rig 2D em camadas) |
+| `lightx2v/Wan2.2-Lightning` | LoRAs de destilação 4 passos (high/low) para Wan2.2 | **Apache-2.0** | Sim | Incluso no Wan2.2 GGUF | Folder `models/loras/` no ComfyUI | Wan2.2 sem LoRA (20+ passos) |
 | `MeiGen-AI/InfiniteTalk` | Personagem falante longo | Apache-2.0 | Sim | GPU 24GB+ VRAM | Serviço nuvem/local | MuseTalk / Rhubarb |
 | **Wav2Lip** | Lip-sync em vídeo | Não-comercial | **BLOQUEADO** | — | **Proibido em produção** | MuseTalk (MIT) / Rhubarb (MIT) |
 

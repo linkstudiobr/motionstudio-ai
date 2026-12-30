@@ -1,0 +1,124 @@
+{
+  "jobId": "8c-elena-full-scene",
+  "jobType": "full_scene",
+  "createdAt": "2026-12-30T04:09:48.980Z",
+  "gpuProfile": "T4",
+  "vramGB": 15,
+  "precision": "fp16",
+  "disableBf16Fp8": true,
+  "batchSize": 1,
+  "tiledVae": true,
+  "cpuOffload": true,
+  "characterId": "elena",
+  "styleId": "cartoon-pintado",
+  "inputs": {
+    "keyframe": {
+      "path": "public/images/cenas/elena/cena_6.png",
+      "sha256": "e9e258120971b9308f814aa993c14ce9c0ab2b6cd1ae0eb555ca8f00ef5d44f2"
+    },
+    "speechAudio": {
+      "path": "public/audio/projects/elena-atuacao-8c/cena-1-pista.mp3",
+      "sha256": "0ef18c5d1162d0c09f72bce839bd2f09844d04a48c0eb32bfb6d17cd7b930530"
+    },
+    "speechText": "Olha só o que eu encontrei escondido atrás daquela porta antiga!"
+  },
+  "stageA_i2v": {
+    "primaryRoute": {
+      "model": "Wan2.2-I2V-A14B-GGUF (HighNoise + LowNoise)",
+      "quantization": "Q4_K_M",
+      "textEncoder": "umt5-xxl-encoder-Q4_K_M.gguf",
+      "vae": "wan_2.1_vae.safetensors",
+      "loras": [
+        {
+          "name": "Wan2.2-Lightning-I2V-A14B-4steps-high.safetensors",
+          "strength": 1
+        },
+        {
+          "name": "Wan2.2-Lightning-I2V-A14B-4steps-low.safetensors",
+          "strength": 1
+        }
+      ],
+      "resolution": "480x832",
+      "framesPerSegment": 81,
+      "fps": 16,
+      "stepsTotal": 4,
+      "stepsSplit": "2 high + 2 low",
+      "cfg": 1,
+      "sampler": "euler",
+      "scheduler": "simple",
+      "seed": 2026801
+    },
+    "comparisonRoute": {
+      "model": "Wan2.2-TI2V-5B-GGUF",
+      "quantization": "Q5_K_M",
+      "resolution": "704x1280",
+      "frames": 81,
+      "fps": 24,
+      "note": "Sem LoRA de 4 passos equivalente; medir tempo real na T4 antes de adotar."
+    },
+    "segments": [
+      {
+        "id": "seg_1",
+        "prompt": "2D painted cartoon animation, female reporter Elena breathing naturally, subtle head tilt, natural eye blink, gentle hand gesture holding notebook, subtle wind moving hair and mustard scarf, living park background with soft light, subtle camera push-in, neutral closed mouth, keep exact identity outfit and cel shaded ink outline, no deformed hands, no text",
+        "negativePrompt": "static image, frozen body, deformed hands, extra fingers, changing character, 3d render, photorealistic, text, watermark, blurry"
+      },
+      {
+        "id": "seg_2",
+        "usePreviousLastFrame": true,
+        "prompt": "continuous 2D painted cartoon animation from previous frame, Elena smiling warmly and nodding slightly, subtle arm gesture, hair and scarf swaying gently, consistent sunset park lighting and identity, neutral mouth, no cuts, no deformed hands, no text",
+        "negativePrompt": "jump cut, changing face, deformed hands, extra fingers, static frozen body, text, watermark"
+      }
+    ],
+    "oomFallbackLadder": [
+      {
+        "step": 1,
+        "resolution": "480x832",
+        "frames": 81,
+        "quant": "Q4_K_M",
+        "steps": 4
+      },
+      {
+        "step": 2,
+        "resolution": "416x736",
+        "frames": 81,
+        "quant": "Q4_K_M",
+        "steps": 4
+      },
+      {
+        "step": 3,
+        "resolution": "416x736",
+        "frames": 49,
+        "quant": "Q4_K_M",
+        "steps": 4
+      },
+      {
+        "step": 4,
+        "resolution": "416x736",
+        "frames": 49,
+        "quant": "Q3_K_M",
+        "steps": 4
+      }
+    ]
+  },
+  "stageB_lipSync": {
+    "primaryTool": "MuseTalk 1.5 (MIT code + commercial-allowed weights)",
+    "targetVideoFpsCfr": 25,
+    "audioFormat": "WAV mono 16kHz",
+    "cartoonFaceFallback": {
+      "useManualBboxIfDetectionFails": true,
+      "bboxShift": 0
+    }
+  },
+  "stageC_upscale": {
+    "onlyAfterApproval": true,
+    "model": "RealESRGAN_x4plus_anime_6B.pth (BSD-3-Clause)"
+  },
+  "driveOutputDir": "/content/drive/MyDrive/MotionStudio_Jobs/8c-elena-full-scene",
+  "estimatedTimeMin": 18.5,
+  "estimatedComputeUnitsT4": 0.59,
+  "acceptanceCriteria": [
+    "Movimento contínuo de cabeça, tronco, olhos, mãos e cabelo/cachecol",
+    "Lip-sync sobre os frames em movimento sem congelar o resto do corpo",
+    "Clipe cru sem legenda/logo + folha de contato a cada 0.5s"
+  ]
+}

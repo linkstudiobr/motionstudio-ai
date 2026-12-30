@@ -119,3 +119,4 @@ if (require.main === module) {
 }
 
 module.exports = { generateWan22ColabJob };
+

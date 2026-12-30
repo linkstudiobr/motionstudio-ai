@@ -23,6 +23,14 @@ const FORMATS = new Set(['9:16', '4:5', '1:1', '16:9']);
 const TRANSITIONS = new Set(['corte', 'fade', 'slide', 'wipe', 'zoom']);
 const CAMERA_PLANS = new Set(['close', 'medio', 'aberto']);
 const CAMERA_MOVES = new Set(['zoom-in', 'zoom-out', 'pan-left', 'pan-right', 'shake', 'fixo']);
+const PRODUCTION_ROUTES = new Set([
+  'ai_video_colab',
+  'ai_video_local',
+  'rig_2d',
+  'static_motion',
+  'ia-i2v',
+  'hibrido',
+]);
 
 export function validateVideoDocument(doc: unknown): { valid: boolean; errors: string[] } {
   const errors: string[] = [];
@@ -56,6 +64,9 @@ export function validateVideoDocument(doc: unknown): { valid: boolean; errors: s
       }
       if (!c.transicao_entrada || !TRANSITIONS.has(c.transicao_entrada)) {
         errors.push(`cenas[${idx}].transicao_entrada inválido`);
+      }
+      if (c.rota_producao && !PRODUCTION_ROUTES.has(c.rota_producao)) {
+        errors.push(`cenas[${idx}].rota_producao inválido: ${c.rota_producao}`);
       }
     });
   }

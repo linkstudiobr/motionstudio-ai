@@ -65,8 +65,10 @@
           },
           "rota_producao": {
             "type": "string",
-            "enum": ["rig-2d", "rig-3d", "ia-i2v", "hibrida"]
+            "enum": ["ai_video_colab", "ai_video_local", "rig_2d", "static_motion", "rig-2d", "rig-3d", "ia-i2v", "hibrida"]
           },
+          "video_arquivo": { "type": ["string", "null"] },
+          "cache_hash": { "type": "string" },
           "duracao_segundos": { "type": "number", "minimum": 0.5, "maximum": 60 },
           "respiro_segundos": { "type": "number", "minimum": 0, "maximum": 3 },
           "cenario": { "type": "string" },

@@ -3,6 +3,7 @@ import {
   AbsoluteFill,
   Audio,
   Img,
+  OffthreadVideo,
   Series,
   continueRender,
   delayRender,
@@ -31,6 +32,8 @@ import { getSceneDurationFrames, type VideoDocument, type VideoScene } from '../
 
 export interface StoryReelProps {
   document: VideoDocument;
+  hideCaptions?: boolean;
+  hideLogo?: boolean;
 }
 
 function getCameraTransform(
@@ -143,11 +146,15 @@ const KineticWordCaption: React.FC<{
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'center',
-        gap: '10px 14px',
-        padding: '14px 22px',
-        backgroundColor: 'rgba(0,0,0,0.52)',
+        alignItems: 'center',
+        columnGap: 16,
+        rowGap: 10,
+        padding: '16px 24px',
+        backgroundColor: 'rgba(10,10,14,0.72)',
         borderRadius: 18,
         border: `2px solid ${style.paleta.primaria}`,
+        maxWidth: '100%',
+        boxSizing: 'border-box',
       }}
     >
       {visibleWords.map((word, idx) => {
@@ -157,13 +164,17 @@ const KineticWordCaption: React.FC<{
           <span
             key={`${globalIdx}-${word}`}
             style={{
-              fontSize: style.legenda.tamanho_px,
+              fontSize: Math.min(44, style.legenda.tamanho_px),
+              lineHeight: 1.25,
               fontWeight: 900,
               fontFamily: `${style.legenda.fonte}, sans-serif`,
               color: isCurrent ? style.legenda.cor_destaque : style.legenda.cor,
-              transform: isCurrent ? 'scale(1.1)' : 'scale(1)',
+              transform: isCurrent ? 'scale(1.06)' : 'scale(1)',
+              transformOrigin: 'center center',
               textShadow: `0 3px 10px ${style.paleta.sombra}`,
               display: 'inline-block',
+              whiteSpace: 'nowrap',
+              padding: '0 2px',
             }}
           >
             {word}
@@ -219,7 +230,9 @@ const SceneRenderer: React.FC<{
   brand: BrandKit;
   style: VisualStylePreset;
   durationInFrames: number;
-}> = ({ scene, doc, brand, style, durationInFrames }) => {
+  hideCaptions?: boolean;
+  hideLogo?: boolean;
+}> = ({ scene, doc, brand, style, durationInFrames, hideCaptions = false, hideLogo = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const layout = computeSafeLayout(doc.formato, doc.plataforma);
@@ -287,48 +300,37 @@ const SceneRenderer: React.FC<{
 
       {/* Camera Layer */}
       <AbsoluteFill style={cameraStyle}>
-        {/* Top Brand Badge inside safe zone */}
-        <div
-          style={{
-            position: 'absolute',
-            left: layout.safeRect.x,
-            top: layout.safeRect.y,
-            width: layout.safeRect.width,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-          }}
-        >
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <Img
-              src={staticFile(logoSrc)}
-              style={{
-                width: 54,
-                height: 54,
-                borderRadius: 12,
-                border: `2px solid ${style.paleta.primaria}`,
-                objectFit: 'cover',
-              }}
-            />
-            <span style={{ fontSize: 28, fontWeight: 800, color: style.paleta.primaria }}>
-              {brand.nome}
-            </span>
-          </div>
-          {scene.efeitos?.texto_impacto && (
-            <div
-              style={{
-                backgroundColor: style.paleta.primaria,
-                color: '#0c0a09',
-                padding: '6px 16px',
-                borderRadius: 999,
-                fontSize: 28,
-                fontWeight: 900,
-              }}
-            >
-              {scene.efeitos.texto_impacto}
+        {/* Top Brand Badge inside safe zone (hidden when hideLogo is true) */}
+        {!hideLogo && (
+          <div
+            style={{
+              position: 'absolute',
+              left: layout.safeRect.x,
+              top: layout.safeRect.y,
+              width: layout.safeRect.width,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              zIndex: 10,
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+              <Img
+                src={staticFile(logoSrc)}
+                style={{
+                  width: 54,
+                  height: 54,
+                  borderRadius: 12,
+                  border: `2px solid ${style.paleta.primaria}`,
+                  objectFit: 'cover',
+                }}
+              />
+              <span style={{ fontSize: 28, fontWeight: 800, color: style.paleta.primaria }}>
+                {brand.nome}
+              </span>
             </div>
-          )}
-        </div>
+          </div>
+        )}
 
         {/* Main Safe Stage Content */}
         <div
@@ -347,109 +349,56 @@ const SceneRenderer: React.FC<{
           {/* SCENE TYPE: fala-personagem */}
           {scene.tipo === 'fala-personagem' && (
             <>
-              <div
-                style={{
-                  flex: 1,
-                  backgroundColor: style.paleta.superficie,
-                  borderRadius: 28,
-                  border: `${Math.max(2, style.contorno.espessura_px)}px solid ${
-                    style.contorno.ativo ? style.contorno.cor : style.paleta.primaria
-                  }`,
-                  display: 'flex',
-                  flexDirection: 'column',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  padding: 24,
-                  gap: 16,
-                  position: 'relative',
-                  overflow: 'hidden',
-                }}
-              >
-                {scene.cenario && (
-                  <div
-                    style={{
-                      position: 'absolute',
-                      top: 16,
-                      left: 20,
-                      fontSize: 28,
-                      fontWeight: 700,
-                      color: style.paleta.destaque,
-                      opacity: 0.85,
-                    }}
-                  >
-                    Cenário: {scene.cenario}
-                  </div>
-                )}
-
-                <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'center', gap: 28, height: '78%' }}>
+              {scene.video_arquivo ? (
+                <AbsoluteFill style={{ zIndex: 1 }}>
+                  <OffthreadVideo
+                    src={staticFile(scene.video_arquivo.replace(/^public\//, ''))}
+                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                  />
+                </AbsoluteFill>
+              ) : (
+                <div
+                  style={{
+                    flex: 1,
+                    borderRadius: 28,
+                    overflow: 'hidden',
+                    display: 'flex',
+                    alignItems: 'flex-end',
+                    justifyContent: 'center',
+                    position: 'relative',
+                  }}
+                >
                   {(scene.personagens && scene.personagens.length > 0
                     ? scene.personagens
                     : [{ characterId: scene.fala?.characterId || doc.elenco[0] || 'rafa', posicao: 'centro', acao: 'talk', expressao: 'happy' }]
                   ).map((p, idx) => {
                     const sheet = getCharacterById(p.characterId);
-                    const imgSrc = (sheet.modelo.preview_png || 'public/images/characters/rafa_preview.png').replace(/^public\//, '');
-                    const isSpeaker = p.characterId === scene.fala?.characterId;
-                    const bob = isSpeaker ? Math.sin(frame * 0.25) * 6 : Math.sin(frame * 0.1 + idx) * 2;
+                    const rawPreview = sheet.modelo.preview_png || 'public/images/characters/rafa_preview.png';
+                    const singlePortrait = rawPreview.includes('elena_sheet.png')
+                      ? 'images/characters/elena_preview.png'
+                      : rawPreview.replace(/^public\//, '');
                     return (
-                      <div
+                      <Img
                         key={`${p.characterId}-${idx}`}
-                        style={{
-                          display: 'flex',
-                          flexDirection: 'column',
-                          alignItems: 'center',
-                          gap: 8,
-                          transform: `translateY(${bob}px) scale(${isSpeaker ? 1.04 : 0.94})`,
-                        }}
-                      >
-                        <div
-                          style={{
-                            backgroundColor: '#ebe7e1',
-                            borderRadius: 22,
-                            padding: 8,
-                            height: 440,
-                            aspectRatio: '300 / 455',
-                            border: `3px solid ${isSpeaker ? style.paleta.primaria : style.paleta.sombra}`,
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                          }}
-                        >
-                          <Img src={staticFile(imgSrc)} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
-                        </div>
-                        <div
-                          style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            gap: 8,
-                            backgroundColor: style.paleta.fundo,
-                            padding: '6px 14px',
-                            borderRadius: 999,
-                            fontSize: 28,
-                            fontWeight: 700,
-                            border: `1.5px solid ${style.paleta.primaria}`,
-                          }}
-                        >
-                          {isSpeaker && <Mic size={22} color={style.paleta.primaria} />}
-                          {isSpeaker && <LipSyncMouthSvg viseme={currentViseme} />}
-                          <span>
-                            {sheet.nome} · {p.acao} ({p.expressao})
-                          </span>
-                        </div>
-                      </div>
+                        src={staticFile(singlePortrait)}
+                        style={{ height: '92%', objectFit: 'contain' }}
+                      />
                     );
                   })}
                 </div>
-              </div>
+              )}
 
-              {scene.fala?.texto && (
-                <KineticWordCaption
-                  text={scene.fala.texto}
-                  frame={frame}
-                  fps={fps}
-                  durationInFrames={durationInFrames}
-                  style={style}
-                  wordTimings={wordTimings}
-                />
+              {!hideCaptions && scene.fala?.texto && (
+                <div style={{ position: 'relative', zIndex: 10 }}>
+                  <KineticWordCaption
+                    text={scene.fala.texto}
+                    frame={frame}
+                    fps={fps}
+                    durationInFrames={durationInFrames}
+                    style={style}
+                    wordTimings={wordTimings}
+                  />
+                </div>
               )}
             </>
           )}
@@ -732,7 +681,11 @@ const SceneRenderer: React.FC<{
   );
 };
 
-export const StoryReel: React.FC<StoryReelProps> = ({ document }) => {
+export const StoryReel: React.FC<StoryReelProps> = ({
+  document,
+  hideCaptions = false,
+  hideLogo = false,
+}) => {
   const brand = getBrandById(document.brandId);
   const style = getStyleById(document.styleId);
   const fps = document.fps || 60;
@@ -771,6 +724,8 @@ export const StoryReel: React.FC<StoryReelProps> = ({ document }) => {
                 brand={brand}
                 style={style}
                 durationInFrames={dur}
+                hideCaptions={hideCaptions}
+                hideLogo={hideLogo}
               />
             </Series.Sequence>
           );

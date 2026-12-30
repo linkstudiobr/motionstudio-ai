@@ -57,13 +57,13 @@ const INITIAL_TEMPLATES: VideoDocument[] = [
 ];
 
 const PIPELINE_STAGES = [
-  'Roteiro',
-  'Personagens',
-  'Styleframes',
-  'Voz',
-  'Animação',
-  'Legenda',
-  'Render',
+  'Aguardando Colab / Fila',
+  'Gerando Movimento (I2V)',
+  'Aplicando Lip-Sync (MuseTalk)',
+  'Ampliando (Upscale)',
+  'Importado no Studio',
+  'Montagem & Legenda',
+  'Aprovado / Render Final',
 ];
 
 export const App: React.FC = () => {
@@ -549,6 +549,24 @@ export const App: React.FC = () => {
                             <option value="corte">corte</option>
                           </select>
                         </label>
+
+                        <label style={labelStyle}>
+                          Rota de Produção:
+                          <select
+                            value={activeScene.rota_producao || 'ai_video_colab'}
+                            onChange={(e) => {
+                              const next = JSON.parse(JSON.stringify(activeDoc)) as VideoDocument;
+                              next.cenas[selectedSceneIdx].rota_producao = e.target.value as VideoScene['rota_producao'];
+                              updateActiveDoc(next, `Rota de ${activeScene.id}: ${e.target.value}`);
+                            }}
+                            style={selectStyle}
+                          >
+                            <option value="ai_video_colab">ai_video_colab (Wan2.2 + MuseTalk T4)</option>
+                            <option value="ai_video_local">ai_video_local (RX 7600)</option>
+                            <option value="rig_2d">rig_2d (23 ossos + Rhubarb)</option>
+                            <option value="static_motion">static_motion (fallback explícito)</option>
+                          </select>
+                        </label>
                       </div>
                     </div>
                   )}
@@ -775,8 +793,16 @@ export const App: React.FC = () => {
           </div>
 
           {renderStatus && (
-            <div style={{ background: '#141417', border: '1px solid #fbbf24', borderRadius: 10, padding: 10, fontSize: 12 }}>
+            <div style={{ background: '#141417', border: `1px solid ${renderStatus.status === 'error' ? '#ef4444' : '#fbbf24'}`, borderRadius: 10, padding: 10, fontSize: 12 }}>
               <div>Render: {renderStatus.status} ({renderStatus.progress}%)</div>
+              {renderStatus.status === 'error' && (
+                <button
+                  onClick={handleStartRender}
+                  style={{ ...btnStyle('#ef4444', '#fff'), marginTop: 8, width: '100%', justifyContent: 'center' }}
+                >
+                  Tentar Novamente
+                </button>
+              )}
             </div>
           )}
 
