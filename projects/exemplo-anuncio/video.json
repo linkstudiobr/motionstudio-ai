@@ -7,22 +7,41 @@
   "formato": "9:16",
   "plataforma": "instagram-reels",
   "fps": 60,
-  "elenco": ["rafa"],
+  "elenco": [
+    "rafa"
+  ],
   "audio": {
-    "trilha": null,
+    "trilha": {
+      "caminho": "public/audio/projects/exemplo-anuncio/trilha_ambiente.wav",
+      "origem": "MotionStudio AI Procedural Audio Synth (gerado localmente)",
+      "licenca": "CC0 / Uso comercial livre (gerado no repositório)",
+      "volume": 0.22,
+      "ducking_db": -12
+    },
     "loudness_alvo_lufs": -14
   },
   "cenas": [
     {
       "id": "cena-1-gancho",
       "tipo": "texto-cinetico",
-      "duracao_segundos": 3.0,
+      "duracao_segundos": 3,
       "conteudo": {
-        "linhas": ["SEU NEGÓCIO", "PRECISA VENDER", "TODOS OS DIAS"],
+        "linhas": [
+          "SEU NEGÓCIO",
+          "PRECISA VENDER",
+          "TODOS OS DIAS"
+        ],
         "subtitulo": "Vídeos profissionais que chamam atenção em 3 segundos"
       },
-      "camera": { "plano": "close", "movimento": "zoom-in" },
-      "efeitos": { "particulas": false, "glow": true, "texto_impacto": "ATENÇÃO" },
+      "camera": {
+        "plano": "close",
+        "movimento": "zoom-in"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": true,
+        "texto_impacto": "ATENÇÃO"
+      },
       "transicao_entrada": "fade"
     },
     {
@@ -36,48 +55,89 @@
         "preco_promocional": "PREENCHER",
         "prazo": "PREENCHER"
       },
-      "camera": { "plano": "medio", "movimento": "zoom-out" },
-      "efeitos": { "particulas": false, "glow": true, "texto_impacto": null },
+      "camera": {
+        "plano": "medio",
+        "movimento": "zoom-out"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": true,
+        "texto_impacto": null
+      },
       "transicao_entrada": "slide"
     },
     {
       "id": "cena-3-infografico",
       "tipo": "infografico",
-      "duracao_segundos": 3.0,
+      "duracao_segundos": 3,
       "conteudo": {
         "titulo": "Padrão de Entrega",
         "metricas": [
-          { "label": "Fluidez Cinematográfica", "valor": "60", "unidade": "FPS" },
-          { "label": "Formatos Adaptados", "valor": "4", "unidade": "redes" },
-          { "label": "Zonas Seguras", "valor": "100%", "unidade": "validadas" }
+          {
+            "label": "Fluidez Cinematográfica",
+            "valor": "60",
+            "unidade": "FPS"
+          },
+          {
+            "label": "Formatos Adaptados",
+            "valor": "4",
+            "unidade": "redes"
+          },
+          {
+            "label": "Zonas Seguras",
+            "valor": "100%",
+            "unidade": "validadas"
+          }
         ]
       },
-      "camera": { "plano": "aberto", "movimento": "fixo" },
-      "efeitos": { "particulas": false, "glow": false, "texto_impacto": null },
+      "camera": {
+        "plano": "aberto",
+        "movimento": "fixo"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": false,
+        "texto_impacto": null
+      },
       "transicao_entrada": "wipe"
     },
     {
       "id": "cena-4-cta",
       "tipo": "cta",
-      "duracao_segundos": 3.0,
+      "duracao_segundos": 3,
       "conteudo": {
         "titulo": "Solicite seu orçamento",
         "usar_brand_kit": true,
         "qr_code": true
       },
-      "camera": { "plano": "medio", "movimento": "zoom-in" },
-      "efeitos": { "particulas": false, "glow": true, "texto_impacto": "WHATSAPP" },
+      "camera": {
+        "plano": "medio",
+        "movimento": "zoom-in"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": true,
+        "texto_impacto": "WHATSAPP"
+      },
       "transicao_entrada": "zoom"
     },
     {
       "id": "cena-5-assinatura",
       "tipo": "assinatura-marca",
       "duracao_segundos": 2.5,
-      "conteudo": { "usar_brand_kit": true },
-      "camera": { "plano": "aberto", "movimento": "fixo" },
-      "efeitos": { "particulas": false, "glow": true, "texto_impacto": null },
+      "conteudo": {
+        "usar_brand_kit": true
+      },
+      "camera": {
+        "plano": "aberto",
+        "movimento": "fixo"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": true,
+        "texto_impacto": null
+      },
       "transicao_entrada": "fade"
     }
   ]
 }
-

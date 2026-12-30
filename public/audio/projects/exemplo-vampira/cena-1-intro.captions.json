@@ -1,0 +1,65 @@
+{
+  "cenaId": "cena-1-intro",
+  "words": [
+    {
+      "word": "Todo",
+      "startSec": 0.04,
+      "endSec": 0.315
+    },
+    {
+      "word": "mundo",
+      "startSec": 0.315,
+      "endSec": 0.728
+    },
+    {
+      "word": "na",
+      "startSec": 0.728,
+      "endSec": 0.865
+    },
+    {
+      "word": "rua",
+      "startSec": 0.865,
+      "endSec": 1.14
+    },
+    {
+      "word": "jurava",
+      "startSec": 1.14,
+      "endSec": 1.691
+    },
+    {
+      "word": "que",
+      "startSec": 1.691,
+      "endSec": 1.966
+    },
+    {
+      "word": "a",
+      "startSec": 1.966,
+      "endSec": 2.103
+    },
+    {
+      "word": "casa",
+      "startSec": 2.103,
+      "endSec": 2.378
+    },
+    {
+      "word": "da",
+      "startSec": 2.378,
+      "endSec": 2.516
+    },
+    {
+      "word": "esquina",
+      "startSec": 2.516,
+      "endSec": 3.204
+    },
+    {
+      "word": "era",
+      "startSec": 3.204,
+      "endSec": 3.479
+    },
+    {
+      "word": "assombrada.",
+      "startSec": 3.479,
+      "endSec": 4.304
+    }
+  ]
+}

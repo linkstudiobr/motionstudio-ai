@@ -7,10 +7,19 @@
   "formato": "9:16",
   "plataforma": "instagram-reels",
   "fps": 60,
-  "elenco": ["lua", "beto"],
+  "elenco": [
+    "lua",
+    "beto"
+  ],
   "voz_narrador": "Narrator",
   "audio": {
-    "trilha": null,
+    "trilha": {
+      "caminho": "public/audio/projects/exemplo-vampira/trilha_ambiente.wav",
+      "origem": "MotionStudio AI Procedural Audio Synth (gerado localmente)",
+      "licenca": "CC0 / Uso comercial livre (gerado no repositório)",
+      "volume": 0.22,
+      "ducking_db": -12
+    },
     "loudness_alvo_lufs": -14
   },
   "cenas": [
@@ -23,13 +32,28 @@
       "fala": {
         "texto": "Todo mundo na rua jurava que a casa da esquina era assombrada.",
         "characterId": "lua",
-        "duracao_audio_segundos": 3.2
+        "duracao_audio_segundos": 4.344,
+        "audio_arquivo": "public/audio/projects/exemplo-vampira/cena-1-intro.mp3",
+        "visemas_arquivo": "public/audio/projects/exemplo-vampira/cena-1-intro.visemes.json",
+        "legenda_arquivo": "public/audio/projects/exemplo-vampira/cena-1-intro.captions.json"
       },
       "personagens": [
-        { "characterId": "lua", "posicao": "centro", "acao": "talk", "expressao": "surprised" }
+        {
+          "characterId": "lua",
+          "posicao": "centro",
+          "acao": "talk",
+          "expressao": "surprised"
+        }
       ],
-      "camera": { "plano": "medio", "movimento": "zoom-in" },
-      "efeitos": { "particulas": false, "glow": false, "texto_impacto": "MISTÉRIO" },
+      "camera": {
+        "plano": "medio",
+        "movimento": "zoom-in"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": false,
+        "texto_impacto": "MISTÉRIO"
+      },
       "transicao_entrada": "fade"
     },
     {
@@ -41,13 +65,28 @@
       "fala": {
         "texto": "Eu não entro lá nem por todo o café da padaria!",
         "characterId": "beto",
-        "duracao_audio_segundos": 3.0
+        "duracao_audio_segundos": 4.294,
+        "audio_arquivo": "public/audio/projects/exemplo-vampira/cena-2-beto-medo.mp3",
+        "visemas_arquivo": "public/audio/projects/exemplo-vampira/cena-2-beto-medo.visemes.json",
+        "legenda_arquivo": "public/audio/projects/exemplo-vampira/cena-2-beto-medo.captions.json"
       },
       "personagens": [
-        { "characterId": "beto", "posicao": "centro", "acao": "shake_no", "expressao": "worried" }
+        {
+          "characterId": "beto",
+          "posicao": "centro",
+          "acao": "shake_no",
+          "expressao": "worried"
+        }
       ],
-      "camera": { "plano": "close", "movimento": "shake" },
-      "efeitos": { "particulas": false, "glow": false, "texto_impacto": null },
+      "camera": {
+        "plano": "close",
+        "movimento": "shake"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": false,
+        "texto_impacto": null
+      },
       "transicao_entrada": "corte"
     },
     {
@@ -59,14 +98,34 @@
       "fala": {
         "texto": "Calma Beto, olha bem para aquela janela iluminada!",
         "characterId": "lua",
-        "duracao_audio_segundos": 3.0
+        "duracao_audio_segundos": 4.104,
+        "audio_arquivo": "public/audio/projects/exemplo-vampira/cena-3-lua-coragem.mp3",
+        "visemas_arquivo": "public/audio/projects/exemplo-vampira/cena-3-lua-coragem.visemes.json",
+        "legenda_arquivo": "public/audio/projects/exemplo-vampira/cena-3-lua-coragem.captions.json"
       },
       "personagens": [
-        { "characterId": "lua", "posicao": "esquerda", "acao": "point", "expressao": "happy" },
-        { "characterId": "beto", "posicao": "direita", "acao": "look_around", "expressao": "surprised" }
+        {
+          "characterId": "lua",
+          "posicao": "esquerda",
+          "acao": "point",
+          "expressao": "happy"
+        },
+        {
+          "characterId": "beto",
+          "posicao": "direita",
+          "acao": "look_around",
+          "expressao": "surprised"
+        }
       ],
-      "camera": { "plano": "aberto", "movimento": "pan-right" },
-      "efeitos": { "particulas": false, "glow": true, "texto_impacto": null },
+      "camera": {
+        "plano": "aberto",
+        "movimento": "pan-right"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": true,
+        "texto_impacto": null
+      },
       "transicao_entrada": "slide"
     },
     {
@@ -78,13 +137,28 @@
       "fala": {
         "texto": "Não era fantasma nenhum, era só o estúdio de animação da dona Cida!",
         "characterId": "lua",
-        "duracao_audio_segundos": 3.4
+        "duracao_audio_segundos": 4.8,
+        "audio_arquivo": "public/audio/projects/exemplo-vampira/cena-4-revelacao.mp3",
+        "visemas_arquivo": "public/audio/projects/exemplo-vampira/cena-4-revelacao.visemes.json",
+        "legenda_arquivo": "public/audio/projects/exemplo-vampira/cena-4-revelacao.captions.json"
       },
       "personagens": [
-        { "characterId": "lua", "posicao": "centro", "acao": "cheer", "expressao": "happy" }
+        {
+          "characterId": "lua",
+          "posicao": "centro",
+          "acao": "cheer",
+          "expressao": "happy"
+        }
       ],
-      "camera": { "plano": "medio", "movimento": "zoom-out" },
-      "efeitos": { "particulas": true, "glow": true, "texto_impacto": "PLOT TWIST" },
+      "camera": {
+        "plano": "medio",
+        "movimento": "zoom-out"
+      },
+      "efeitos": {
+        "particulas": true,
+        "glow": true,
+        "texto_impacto": "PLOT TWIST"
+      },
       "transicao_entrada": "zoom"
     },
     {
@@ -96,23 +170,44 @@
       "fala": {
         "texto": "Ufa! Então agora eu quero aprender a animar também!",
         "characterId": "beto",
-        "duracao_audio_segundos": 3.0
+        "duracao_audio_segundos": 4.872,
+        "audio_arquivo": "public/audio/projects/exemplo-vampira/cena-5-beto-alivio.mp3",
+        "visemas_arquivo": "public/audio/projects/exemplo-vampira/cena-5-beto-alivio.visemes.json",
+        "legenda_arquivo": "public/audio/projects/exemplo-vampira/cena-5-beto-alivio.captions.json"
       },
       "personagens": [
-        { "characterId": "beto", "posicao": "centro", "acao": "jump", "expressao": "happy" }
+        {
+          "characterId": "beto",
+          "posicao": "centro",
+          "acao": "jump",
+          "expressao": "happy"
+        }
       ],
-      "camera": { "plano": "medio", "movimento": "zoom-in" },
-      "efeitos": { "particulas": true, "glow": false, "texto_impacto": null },
+      "camera": {
+        "plano": "medio",
+        "movimento": "zoom-in"
+      },
+      "efeitos": {
+        "particulas": true,
+        "glow": false,
+        "texto_impacto": null
+      },
       "transicao_entrada": "corte"
     },
     {
       "id": "cena-6-assinatura",
       "tipo": "assinatura-marca",
       "duracao_segundos": 2.5,
-      "camera": { "plano": "aberto", "movimento": "fixo" },
-      "efeitos": { "particulas": false, "glow": true, "texto_impacto": null },
+      "camera": {
+        "plano": "aberto",
+        "movimento": "fixo"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": true,
+        "texto_impacto": null
+      },
       "transicao_entrada": "fade"
     }
   ]
 }
-

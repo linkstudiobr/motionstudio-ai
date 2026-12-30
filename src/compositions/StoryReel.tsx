@@ -1,8 +1,11 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   AbsoluteFill,
+  Audio,
   Img,
   Series,
+  continueRender,
+  delayRender,
   interpolate,
   spring,
   staticFile,
@@ -110,15 +113,27 @@ function getEntranceStyle(
 const KineticWordCaption: React.FC<{
   text: string;
   frame: number;
+  fps: number;
   durationInFrames: number;
   style: VisualStylePreset;
-}> = ({ text, frame, durationInFrames, style }) => {
-  const words = text.split(/\s+/).filter(Boolean);
-  const activeIdx = Math.min(
-    words.length - 1,
-    Math.floor((frame / Math.max(1, durationInFrames - 10)) * words.length)
-  );
-  // Show a sliding window of up to 5 words around activeIdx
+  wordTimings?: Array<{ word: string; startSec: number; endSec: number }>;
+}> = ({ text, frame, fps, durationInFrames, style, wordTimings }) => {
+  const words = wordTimings && wordTimings.length > 0 ? wordTimings.map((w) => w.word) : text.split(/\s+/).filter(Boolean);
+  let activeIdx = 0;
+  if (wordTimings && wordTimings.length > 0) {
+    const t = frame / fps;
+    const found = wordTimings.findIndex((w) => t >= w.startSec && t <= w.endSec);
+    if (found >= 0) activeIdx = found;
+    else {
+      const passed = wordTimings.filter((w) => t > w.endSec).length;
+      activeIdx = Math.min(words.length - 1, passed);
+    }
+  } else {
+    activeIdx = Math.min(
+      words.length - 1,
+      Math.floor((frame / Math.max(1, durationInFrames - 10)) * words.length)
+    );
+  }
   const windowStart = Math.max(0, Math.min(words.length - 5, activeIdx - 2));
   const visibleWords = words.slice(windowStart, windowStart + 5);
 
@@ -159,6 +174,44 @@ const KineticWordCaption: React.FC<{
   );
 };
 
+const LipSyncMouthSvg: React.FC<{ viseme: string }> = ({ viseme }) => {
+  if (viseme === 'A') {
+    return (
+      <svg width={36} height={24} viewBox="0 0 36 24">
+        <ellipse cx={18} cy={12} rx={12} ry={9} fill="#7f1d1d" stroke="#201923" strokeWidth={2} />
+        <path d="M 10 15 Q 18 19 26 15" fill="#f43f5e" />
+      </svg>
+    );
+  }
+  if (viseme === 'O') {
+    return (
+      <svg width={36} height={24} viewBox="0 0 36 24">
+        <circle cx={18} cy={12} r={8} fill="#7f1d1d" stroke="#201923" strokeWidth={2} />
+      </svg>
+    );
+  }
+  if (viseme === 'E') {
+    return (
+      <svg width={36} height={24} viewBox="0 0 36 24">
+        <rect x={6} y={7} width={24} height={10} rx={5} fill="#7f1d1d" stroke="#201923" strokeWidth={2} />
+        <line x1={8} y1={10} x2={28} y2={10} stroke="#ffffff" strokeWidth={2.5} />
+      </svg>
+    );
+  }
+  if (viseme === 'M') {
+    return (
+      <svg width={36} height={24} viewBox="0 0 36 24">
+        <line x1={7} y1={12} x2={29} y2={12} stroke="#201923" strokeWidth={3.5} strokeLinecap="round" />
+      </svg>
+    );
+  }
+  return (
+    <svg width={36} height={24} viewBox="0 0 36 24">
+      <path d="M 9 11 Q 18 16 27 11" fill="none" stroke="#201923" strokeWidth={2.5} strokeLinecap="round" />
+    </svg>
+  );
+};
+
 const SceneRenderer: React.FC<{
   scene: VideoScene;
   doc: VideoDocument;
@@ -169,6 +222,28 @@ const SceneRenderer: React.FC<{
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const layout = computeSafeLayout(doc.formato, doc.plataforma);
+
+  const [visemes, setVisemes] = useState<string[] | null>(null);
+  const [wordTimings, setWordTimings] = useState<Array<{ word: string; startSec: number; endSec: number }> | undefined>(undefined);
+
+  useEffect(() => {
+    const vFile = scene.fala?.visemas_arquivo;
+    const cFile = scene.fala?.legenda_arquivo;
+    if (!vFile && !cFile) return;
+
+    const handle = delayRender(`Carregando lip-sync e legenda de ${scene.id}`);
+    Promise.all([
+      vFile ? fetch(staticFile(vFile.replace(/^public\//, ''))).then((r) => r.json()).catch(() => null) : Promise.resolve(null),
+      cFile ? fetch(staticFile(cFile.replace(/^public\//, ''))).then((r) => r.json()).catch(() => null) : Promise.resolve(null),
+    ])
+      .then(([vData, cData]) => {
+        if (vData?.visemes) setVisemes(vData.visemes);
+        if (cData?.words) setWordTimings(cData.words);
+      })
+      .finally(() => continueRender(handle));
+  }, [scene.id, scene.fala?.visemas_arquivo, scene.fala?.legenda_arquivo]);
+
+  const currentViseme = visemes ? visemes[Math.min(visemes.length - 1, frame)] || 'neutral' : 'neutral';
 
   const bgColors = style.fundo.gradiente_cores || [style.paleta.fundo, style.paleta.superficie];
   const bgGradient = `linear-gradient(155deg, ${bgColors[0]} 0%, ${bgColors[1] || bgColors[0]} 100%)`;
@@ -188,6 +263,17 @@ const SceneRenderer: React.FC<{
         ...entranceStyle,
       }}
     >
+      {/* Per-scene Speech Audio & Transition SFX */}
+      {scene.fala?.audio_arquivo && (
+        <Audio src={staticFile(scene.fala.audio_arquivo.replace(/^public\//, ''))} volume={1.0} />
+      )}
+      {scene.transicao_entrada !== 'corte' && (
+        <Audio
+          src={staticFile(scene.tipo === 'oferta' || scene.tipo === 'cta' ? 'audio/sfx/pop.wav' : 'audio/sfx/whoosh.wav')}
+          volume={0.35}
+        />
+      )}
+
       {/* Background Vignette */}
       <div
         style={{
@@ -343,6 +429,7 @@ const SceneRenderer: React.FC<{
                           }}
                         >
                           {isSpeaker && <Mic size={22} color={style.paleta.primaria} />}
+                          {isSpeaker && <LipSyncMouthSvg viseme={currentViseme} />}
                           <span>
                             {sheet.nome} · {p.acao} ({p.expressao})
                           </span>
@@ -357,8 +444,10 @@ const SceneRenderer: React.FC<{
                 <KineticWordCaption
                   text={scene.fala.texto}
                   frame={frame}
+                  fps={fps}
                   durationInFrames={durationInFrames}
                   style={style}
+                  wordTimings={wordTimings}
                 />
               )}
             </>
@@ -646,24 +735,47 @@ export const StoryReel: React.FC<StoryReelProps> = ({ document }) => {
   const brand = getBrandById(document.brandId);
   const style = getStyleById(document.styleId);
   const fps = document.fps || 60;
+  const frame = useCurrentFrame();
+
+  // Compute ducking curve based on whether current global frame is inside a speech scene
+  const speechRanges: Array<{ start: number; end: number }> = [];
+  let cursor = 0;
+  for (const c of document.cenas) {
+    const dur = getSceneDurationFrames(c, fps);
+    if (c.tipo === 'fala-personagem') {
+      speechRanges.push({ start: cursor, end: cursor + dur });
+    }
+    cursor += dur;
+  }
+  const baseVol = document.audio?.trilha?.volume ?? 0.22;
+  const isSpeakingNow = speechRanges.some((r) => frame >= r.start && frame < r.end);
+  const musicVol = isSpeakingNow ? baseVol * 0.28 : baseVol;
 
   return (
-    <Series>
-      {document.cenas.map((scene) => {
-        const dur = getSceneDurationFrames(scene, fps);
-        return (
-          <Series.Sequence key={scene.id} durationInFrames={dur}>
-            <SceneRenderer
-              scene={scene}
-              doc={document}
-              brand={brand}
-              style={style}
-              durationInFrames={dur}
-            />
-          </Series.Sequence>
-        );
-      })}
-    </Series>
+    <AbsoluteFill>
+      {document.audio?.trilha?.caminho && (
+        <Audio
+          src={staticFile(document.audio.trilha.caminho.replace(/^public\//, ''))}
+          volume={musicVol}
+        />
+      )}
+      <Series>
+        {document.cenas.map((scene) => {
+          const dur = getSceneDurationFrames(scene, fps);
+          return (
+            <Series.Sequence key={scene.id} durationInFrames={dur}>
+              <SceneRenderer
+                scene={scene}
+                doc={document}
+                brand={brand}
+                style={style}
+                durationInFrames={dur}
+              />
+            </Series.Sequence>
+          );
+        })}
+      </Series>
+    </AbsoluteFill>
   );
 };
 

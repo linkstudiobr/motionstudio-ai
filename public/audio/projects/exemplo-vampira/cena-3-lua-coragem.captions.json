@@ -1,0 +1,45 @@
+{
+  "cenaId": "cena-3-lua-coragem",
+  "words": [
+    {
+      "word": "Calma",
+      "startSec": 0.04,
+      "endSec": 0.523
+    },
+    {
+      "word": "Beto,",
+      "startSec": 0.523,
+      "endSec": 0.845
+    },
+    {
+      "word": "olha",
+      "startSec": 0.845,
+      "endSec": 1.167
+    },
+    {
+      "word": "bem",
+      "startSec": 1.167,
+      "endSec": 1.328
+    },
+    {
+      "word": "para",
+      "startSec": 1.328,
+      "endSec": 1.65
+    },
+    {
+      "word": "aquela",
+      "startSec": 1.65,
+      "endSec": 2.454
+    },
+    {
+      "word": "janela",
+      "startSec": 2.454,
+      "endSec": 3.098
+    },
+    {
+      "word": "iluminada!",
+      "startSec": 3.098,
+      "endSec": 4.064
+    }
+  ]
+}

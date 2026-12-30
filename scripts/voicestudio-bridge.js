@@ -94,6 +94,7 @@ function generateVoiceover(options) {
     text,
     outputPath,
     voice = 'Narrator',
+    edgeVoice = 'pt-BR-AntonioNeural',
     profileId,
     designPrompt,
     fps = 60,
@@ -130,14 +131,22 @@ function generateVoiceover(options) {
     console.warn(`[VoiceStudio] Backend local indisponível (${status.error.trim().split('\n')[0]}).`);
     console.log(`[VoiceStudio] Ativando fallback de alta qualidade via edge-tts...`);
 
-    // Fallback gracioso com edge-tts
+    // Fallback gracioso com edge-tts (com retry e fallback offline Windows SAPI)
     const fallbackScript = `
 import asyncio
+import time
 import edge_tts
 
 async def main():
-    communicate = edge_tts.Communicate("""${text.replace(/"/g, '\\"')}""", "pt-BR-AntonioNeural")
-    await communicate.save("""${targetPath.replace(/\\/g, '/')}""")
+    for attempt in range(3):
+        try:
+            communicate = edge_tts.Communicate("""${text.replace(/"/g, '\\"')}""", "${edgeVoice}")
+            await communicate.save("""${targetPath.replace(/\\/g, '/')}""")
+            return
+        except Exception as e:
+            if attempt == 2:
+                raise e
+            await asyncio.sleep(0.8 * (attempt + 1))
 
 asyncio.run(main())
 `;
@@ -145,6 +154,14 @@ asyncio.run(main())
     fs.writeFileSync(tempPy, fallbackScript, 'utf-8');
     try {
       execSync(`python "${tempPy}"`, { stdio: 'inherit' });
+    } catch (ttsErr) {
+      console.warn('[VoiceStudio] edge-tts falhou, usando fallback offline Windows SAPI...');
+      const wavTmp = targetPath.replace(/\.mp3$/i, '_sapi.wav');
+      const safeText = text.replace(/'/g, "''");
+      const psCmd = `Add-Type -AssemblyName System.Speech; $s = New-Object System.Speech.Synthesis.SpeechSynthesizer; $s.SetOutputToWaveFile('${wavTmp}'); $s.Speak('${safeText}'); $s.Dispose()`;
+      execSync(`powershell -NoProfile -Command "${psCmd}"`, { stdio: 'inherit' });
+      execSync(`ffmpeg -y -i "${wavTmp}" -codec:a libmp3lame -qscale:a 2 "${targetPath}" -loglevel error`);
+      if (fs.existsSync(wavTmp)) fs.unlinkSync(wavTmp);
     } finally {
       if (fs.existsSync(tempPy)) fs.unlinkSync(tempPy);
     }

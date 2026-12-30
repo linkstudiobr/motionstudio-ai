@@ -23,7 +23,9 @@
     "validate:registry": "node scripts/validate-registry.js",
     "test:registry": "node scripts/test-registry.js",
     "test:formats": "node scripts/test-formats-styles.js",
-    "test:video": "node scripts/test-video-schema.js"
+    "test:video": "node scripts/test-video-schema.js",
+    "audio:build": "node scripts/audio-pipeline.js",
+    "test:audio": "node scripts/test-audio-lipsync.js"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",

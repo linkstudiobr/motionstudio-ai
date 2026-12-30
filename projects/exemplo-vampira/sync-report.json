@@ -1,0 +1,44 @@
+{
+  "projectId": "exemplo-vampira",
+  "fps": 60,
+  "totalDurationSec": 26.91,
+  "cacheHits": 1,
+  "generatedCount": 4,
+  "totalScenesWithSpeech": 5,
+  "totalWords": 53,
+  "maxDiffFrames": 0,
+  "avgDiffFrames": 0,
+  "minHoldFrames": 3,
+  "scenes": [
+    {
+      "cenaId": "cena-1-intro",
+      "words": 12,
+      "maxDiffFrames": 0,
+      "avgDiffFrames": 0
+    },
+    {
+      "cenaId": "cena-2-beto-medo",
+      "words": 11,
+      "maxDiffFrames": 0,
+      "avgDiffFrames": 0
+    },
+    {
+      "cenaId": "cena-3-lua-coragem",
+      "words": 8,
+      "maxDiffFrames": 0,
+      "avgDiffFrames": 0
+    },
+    {
+      "cenaId": "cena-4-revelacao",
+      "words": 13,
+      "maxDiffFrames": 0,
+      "avgDiffFrames": 0
+    },
+    {
+      "cenaId": "cena-5-beto-alivio",
+      "words": 9,
+      "maxDiffFrames": 0,
+      "avgDiffFrames": 0
+    }
+  ]
+}

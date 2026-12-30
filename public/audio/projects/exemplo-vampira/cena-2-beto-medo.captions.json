@@ -1,0 +1,60 @@
+{
+  "cenaId": "cena-2-beto-medo",
+  "words": [
+    {
+      "word": "Eu",
+      "startSec": 0.04,
+      "endSec": 0.441
+    },
+    {
+      "word": "não",
+      "startSec": 0.441,
+      "endSec": 0.843
+    },
+    {
+      "word": "entro",
+      "startSec": 0.843,
+      "endSec": 1.445
+    },
+    {
+      "word": "lá",
+      "startSec": 1.445,
+      "endSec": 1.645
+    },
+    {
+      "word": "nem",
+      "startSec": 1.645,
+      "endSec": 1.846
+    },
+    {
+      "word": "por",
+      "startSec": 1.846,
+      "endSec": 2.046
+    },
+    {
+      "word": "todo",
+      "startSec": 2.046,
+      "endSec": 2.448
+    },
+    {
+      "word": "o",
+      "startSec": 2.448,
+      "endSec": 2.648
+    },
+    {
+      "word": "café",
+      "startSec": 2.648,
+      "endSec": 3.05
+    },
+    {
+      "word": "da",
+      "startSec": 3.05,
+      "endSec": 3.25
+    },
+    {
+      "word": "padaria!",
+      "startSec": 3.25,
+      "endSec": 4.254
+    }
+  ]
+}

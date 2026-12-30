@@ -1,0 +1,50 @@
+{
+  "cenaId": "cena-5-beto-alivio",
+  "words": [
+    {
+      "word": "Ufa!",
+      "startSec": 0.04,
+      "endSec": 0.382
+    },
+    {
+      "word": "Então",
+      "startSec": 0.382,
+      "endSec": 1.067
+    },
+    {
+      "word": "agora",
+      "startSec": 1.067,
+      "endSec": 1.751
+    },
+    {
+      "word": "eu",
+      "startSec": 1.751,
+      "endSec": 2.094
+    },
+    {
+      "word": "quero",
+      "startSec": 2.094,
+      "endSec": 2.778
+    },
+    {
+      "word": "aprender",
+      "startSec": 2.778,
+      "endSec": 3.463
+    },
+    {
+      "word": "a",
+      "startSec": 3.463,
+      "endSec": 3.634
+    },
+    {
+      "word": "animar",
+      "startSec": 3.634,
+      "endSec": 4.319
+    },
+    {
+      "word": "também!",
+      "startSec": 4.319,
+      "endSec": 4.832
+    }
+  ]
+}

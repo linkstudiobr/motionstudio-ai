@@ -1,0 +1,70 @@
+{
+  "cenaId": "cena-4-revelacao",
+  "words": [
+    {
+      "word": "Não",
+      "startSec": 0.04,
+      "endSec": 0.335
+    },
+    {
+      "word": "era",
+      "startSec": 0.335,
+      "endSec": 0.63
+    },
+    {
+      "word": "fantasma",
+      "startSec": 0.63,
+      "endSec": 1.22
+    },
+    {
+      "word": "nenhum,",
+      "startSec": 1.22,
+      "endSec": 1.662
+    },
+    {
+      "word": "era",
+      "startSec": 1.662,
+      "endSec": 1.957
+    },
+    {
+      "word": "só",
+      "startSec": 1.957,
+      "endSec": 2.105
+    },
+    {
+      "word": "o",
+      "startSec": 2.105,
+      "endSec": 2.252
+    },
+    {
+      "word": "estúdio",
+      "startSec": 2.252,
+      "endSec": 2.99
+    },
+    {
+      "word": "de",
+      "startSec": 2.99,
+      "endSec": 3.137
+    },
+    {
+      "word": "animação",
+      "startSec": 3.137,
+      "endSec": 4.022
+    },
+    {
+      "word": "da",
+      "startSec": 4.022,
+      "endSec": 4.17
+    },
+    {
+      "word": "dona",
+      "startSec": 4.17,
+      "endSec": 4.465
+    },
+    {
+      "word": "Cida!",
+      "startSec": 4.465,
+      "endSec": 4.76
+    }
+  ]
+}

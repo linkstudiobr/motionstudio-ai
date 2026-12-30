@@ -1,0 +1,13 @@
+{
+  "projectId": "exemplo-anuncio",
+  "fps": 60,
+  "totalDurationSec": 15,
+  "cacheHits": 0,
+  "generatedCount": 0,
+  "totalScenesWithSpeech": 0,
+  "totalWords": 0,
+  "maxDiffFrames": 0,
+  "avgDiffFrames": 0,
+  "minHoldFrames": 3,
+  "scenes": []
+}
