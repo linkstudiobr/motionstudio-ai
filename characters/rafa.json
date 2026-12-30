@@ -1,0 +1,68 @@
+{
+  "id": "rafa",
+  "nome": "Rafa",
+  "papel": "Viajante / Apresentador Principal",
+  "descricao": "Personagem adulto viajante (1,85 m), cabelo cacheado castanho escuro, bigode marcante, jaqueta de camurça caramelo, camiseta clara, calça verde-oliva e botas de couro.",
+  "altura_m": 1.85,
+  "proporcoes": {
+    "hip": 0.505,
+    "knee": 0.282,
+    "ankle": 0.06,
+    "chest": 0.702,
+    "neck": 0.775,
+    "head": 0.803,
+    "shoulderX": 0.118,
+    "face": {
+      "eyeY": 0.874,
+      "mouthY": 0.819,
+      "browY": 0.894,
+      "width": 0.22
+    }
+  },
+  "paleta": {
+    "pele": "#f1c29b",
+    "cabelo": "#2b1b1a",
+    "primaria": "#9e4c2b",
+    "secundaria": "#636e38",
+    "detalhe": "#f0e4c8",
+    "calcado": "#4b2a1f",
+    "contorno": "#201923"
+  },
+  "figurino": "Jaqueta de camurça marrom/caramelo sobre camiseta clara, calça verde-oliva e botas de couro.",
+  "cabelo": "Cabelo cacheado volumoso castanho escuro e bigode estiloso.",
+  "acessorios": ["bigode"],
+  "modelo": {
+    "glb_3d": "public/models/rafa_v3.glb",
+    "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/rafa.json",
+    "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/rafa/metadata.json",
+    "rig_23_ossos": true,
+    "componente_2d": "RafaCartoonCharacter"
+  },
+  "atlas_facial": {
+    "grade": "4x4",
+    "olhos_png": "public/models/eyes.png",
+    "boca_png": "public/models/mouth.png",
+    "celulas_olhos": [
+      "neutral", "blink", "happy", "sad", "angry", "surprised", "sleepy", "worried",
+      "wink", "look_left", "look_right", "smug", "shocked", "love", "dizzy", "cry"
+    ],
+    "celulas_boca": [
+      "neutral", "smile", "grin", "laugh", "frown", "flat", "smirk", "o",
+      "A", "E", "U", "M", "surprised", "grit", "wavy", "tongue"
+    ]
+  },
+  "expressoes_disponiveis": ["neutral", "happy", "sad", "angry", "surprised", "worried", "confident", "shocked"],
+  "animacoes_disponiveis": [
+    "idle", "walk", "run", "wave", "talk", "jump", "cheer", "sad", "think",
+    "point", "dance", "nod_yes", "shake_no", "sit", "look_around", "surprised", "angry", "shrug"
+  ],
+  "cenarios_compativeis": ["bairro", "praca", "quarto", "sala", "aula", "escola", "composicao"],
+  "voz_vinculada": {
+    "engine": "voicestudio",
+    "idioma": "pt-BR",
+    "perfil": "Narrator",
+    "profile_id": null,
+    "design_prompt": "Voz masculina adulta brasileira, tom caloroso, energético e claro para narração e apresentação."
+  }
+}
+

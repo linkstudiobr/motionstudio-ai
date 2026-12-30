@@ -22,6 +22,7 @@ import { ComoCriarVideosIAComposition } from './projects/ComoCriarVideosIA/ComoC
 import { Hybrid2D3DReferenceDemo } from './compositions/Hybrid2D3DReferenceDemo';
 import { RafaSegurancaDigital } from './compositions/RafaSegurancaDigital';
 import { PlaquinhaGoogleLinkStudio } from './compositions/PlaquinhaGoogleLinkStudio';
+import { RegistryPreviewSheet } from './compositions/RegistryPreviewSheet';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -260,6 +261,17 @@ export const RemotionRoot: React.FC = () => {
           speed: 1.0,
           scale: 1.0,
         }}
+      />
+
+      {/* 6. Folha de Preview da Fase 1: 5 Personagens Canônicos + Brand Kit LinkStudio */}
+      <Composition
+        id="RegistryPreviewSheet"
+        component={RegistryPreviewSheet}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{}}
       />
     </>
   );

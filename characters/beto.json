@@ -1,0 +1,68 @@
+{
+  "id": "beto",
+  "nome": "Beto",
+  "papel": "Comerciante / Amigo Simpático",
+  "descricao": "Personagem baixinho e redondo (1,48 m), proporções cartoon compactas, postura alegre e gestos expressivos.",
+  "altura_m": 1.48,
+  "proporcoes": {
+    "hip": 0.341,
+    "knee": 0.196,
+    "ankle": 0.064,
+    "chest": 0.58,
+    "neck": 0.666,
+    "head": 0.696,
+    "shoulderX": 0.167,
+    "face": {
+      "eyeY": 0.837,
+      "mouthY": 0.755,
+      "browY": 0.864,
+      "width": 0.32
+    }
+  },
+  "paleta": {
+    "pele": "#eeb88d",
+    "cabelo": "#3b2314",
+    "primaria": "#2563eb",
+    "secundaria": "#475569",
+    "detalhe": "#fbbf24",
+    "calcado": "#3f271e",
+    "contorno": "#201923"
+  },
+  "figurino": "Camisa casual azul vibrante com calça escura e sapatos confortáveis.",
+  "cabelo": "Cabelo curto castanho.",
+  "acessorios": [],
+  "modelo": {
+    "glb_3d": "Pack_Animacao_Cartoon/assets/v3_pixal/export/beto/beto_v3.glb",
+    "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/beto.json",
+    "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/beto/metadata.json",
+    "rig_23_ossos": true,
+    "componente_2d": "Universal2DCharacter23Bones"
+  },
+  "atlas_facial": {
+    "grade": "4x4",
+    "olhos_png": "Pack_Animacao_Cartoon/assets/v3_pixal/export/beto/eyes.png",
+    "boca_png": "public/models/mouth.png",
+    "celulas_olhos": [
+      "neutral", "blink", "happy", "sad", "angry", "surprised", "sleepy", "worried",
+      "wink", "look_left", "look_right", "smug", "shocked", "love", "dizzy", "cry"
+    ],
+    "celulas_boca": [
+      "neutral", "smile", "grin", "laugh", "frown", "flat", "smirk", "o",
+      "A", "E", "U", "M", "surprised", "grit", "wavy", "tongue"
+    ]
+  },
+  "expressoes_disponiveis": ["neutral", "happy", "sad", "angry", "surprised", "worried", "shocked"],
+  "animacoes_disponiveis": [
+    "idle", "walk", "run", "wave", "talk", "jump", "cheer", "sad", "think",
+    "point", "dance", "nod_yes", "shake_no", "sit", "look_around", "surprised", "angry", "shrug"
+  ],
+  "cenarios_compativeis": ["bairro", "praca", "sala", "quarto", "composicao"],
+  "voz_vinculada": {
+    "engine": "voicestudio",
+    "idioma": "pt-BR",
+    "perfil": "Beto",
+    "profile_id": null,
+    "design_prompt": "Voz masculina brasileira amigável, ritmo animado e bem-humorado."
+  }
+}
+

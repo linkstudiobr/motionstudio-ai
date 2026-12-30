@@ -1,0 +1,38 @@
+{
+  "id": "linkstudio",
+  "nome": "LinkStudio",
+  "padrao": true,
+  "slogan": "PREENCHER",
+  "logo": {
+    "caminho": "public/images/logo.jpg",
+    "fundo_recomendado": "#0c0a09"
+  },
+  "cores": {
+    "primaria": "#fbbf24",
+    "secundaria": "#f59e0b",
+    "destaque": "#fef08a",
+    "fundo": "#0c0a09",
+    "superficie": "#1c1917",
+    "texto": "#fafaf9",
+    "neutro": "#78716c"
+  },
+  "fontes": {
+    "titulo": "Plus Jakarta Sans",
+    "corpo": "Inter",
+    "destaque": "Plus Jakarta Sans"
+  },
+  "tom_de_voz": "Profissional, direto, confiante e acessível",
+  "contato": {
+    "whatsapp": "PREENCHER",
+    "endereco": "PREENCHER",
+    "horario": "PREENCHER",
+    "instagram": "PREENCHER",
+    "site": "PREENCHER"
+  },
+  "assinatura_padrao": {
+    "texto_cta": "PREENCHER",
+    "duracao_segundos": 3,
+    "animacao": "gold-frame-reveal"
+  }
+}
+

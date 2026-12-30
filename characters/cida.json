@@ -1,0 +1,68 @@
+{
+  "id": "cida",
+  "nome": "Cida",
+  "papel": "Avó Acolhedora / Mentora",
+  "descricao": "Avó simpática (1,58 m) com óculos redondos, cabelo grisalho em coque, cardigã aconchegante e postura serena.",
+  "altura_m": 1.58,
+  "proporcoes": {
+    "hip": 0.432,
+    "knee": 0.245,
+    "ankle": 0.064,
+    "chest": 0.621,
+    "neck": 0.69,
+    "head": 0.713,
+    "shoulderX": 0.143,
+    "face": {
+      "eyeY": 0.812,
+      "mouthY": 0.746,
+      "browY": 0.835,
+      "width": 0.255
+    }
+  },
+  "paleta": {
+    "pele": "#efc19d",
+    "cabelo": "#cbd5e1",
+    "primaria": "#9333ea",
+    "secundaria": "#64748b",
+    "detalhe": "#fde68a",
+    "calcado": "#475569",
+    "contorno": "#201923"
+  },
+  "figurino": "Cardigã roxo suave sobre blusa clara, saia/calça confortável e sapatos baixos.",
+  "cabelo": "Cabelo grisalho prateado preso em coque.",
+  "acessorios": ["oculos_redondos"],
+  "modelo": {
+    "glb_3d": "Pack_Animacao_Cartoon/assets/v3_pixal/export/cida/cida_v3.glb",
+    "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/cida.json",
+    "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/cida/metadata.json",
+    "rig_23_ossos": true,
+    "componente_2d": "Universal2DCharacter23Bones"
+  },
+  "atlas_facial": {
+    "grade": "4x4",
+    "olhos_png": "Pack_Animacao_Cartoon/assets/v3_pixal/export/cida/eyes.png",
+    "boca_png": "public/models/mouth.png",
+    "celulas_olhos": [
+      "neutral", "blink", "happy", "sad", "angry", "surprised", "sleepy", "worried",
+      "wink", "look_left", "look_right", "smug", "shocked", "love", "dizzy", "cry"
+    ],
+    "celulas_boca": [
+      "neutral", "smile", "grin", "laugh", "frown", "flat", "smirk", "o",
+      "A", "E", "U", "M", "surprised", "grit", "wavy", "tongue"
+    ]
+  },
+  "expressoes_disponiveis": ["neutral", "happy", "sad", "surprised", "worried", "love"],
+  "animacoes_disponiveis": [
+    "idle", "walk", "run", "wave", "talk", "jump", "cheer", "sad", "think",
+    "point", "dance", "nod_yes", "shake_no", "sit", "look_around", "surprised", "angry", "shrug"
+  ],
+  "cenarios_compativeis": ["sala", "quarto", "praca", "bairro", "composicao"],
+  "voz_vinculada": {
+    "engine": "voicestudio",
+    "idioma": "pt-BR",
+    "perfil": "Cida",
+    "profile_id": null,
+    "design_prompt": "Voz feminina madura brasileira, serena, acolhedora e sábia."
+  }
+}
+

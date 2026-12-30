@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motionstudio.ai/schemas/character.schema.json",
+  "title": "CharacterSheet",
+  "description": "Ficha canônica declarativa de personagem do MotionStudio AI (Rig Universal 23 Ossos)",
+  "type": "object",
+  "required": [
+    "id",
+    "nome",
+    "descricao",
+    "altura_m",
+    "proporcoes",
+    "paleta",
+    "figurino",
+    "cabelo",
+    "acessorios",
+    "modelo",
+    "atlas_facial",
+    "expressoes_disponiveis",
+    "animacoes_disponiveis",
+    "cenarios_compativeis",
+    "voz_vinculada"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Identificador único do personagem usado em documentos de vídeo"
+    },
+    "nome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "papel": {
+      "type": "string"
+    },
+    "descricao": {
+      "type": "string",
+      "minLength": 5
+    },
+    "altura_m": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 3.0
+    },
+    "proporcoes": {
+      "type": "object",
+      "required": ["hip", "knee", "ankle", "chest", "neck", "head", "shoulderX", "face"],
+      "properties": {
+        "hip": { "type": "number", "minimum": 0, "maximum": 1 },
+        "knee": { "type": "number", "minimum": 0, "maximum": 1 },
+        "ankle": { "type": "number", "minimum": 0, "maximum": 1 },
+        "chest": { "type": "number", "minimum": 0, "maximum": 1 },
+        "neck": { "type": "number", "minimum": 0, "maximum": 1 },
+        "head": { "type": "number", "minimum": 0, "maximum": 1 },
+        "shoulderX": { "type": "number", "minimum": 0, "maximum": 1 },
+        "face": {
+          "type": "object",
+          "required": ["eyeY", "mouthY", "browY", "width"],
+          "properties": {
+            "eyeY": { "type": "number", "minimum": 0, "maximum": 1 },
+            "mouthY": { "type": "number", "minimum": 0, "maximum": 1 },
+            "browY": { "type": "number", "minimum": 0, "maximum": 1 },
+            "width": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        }
+      }
+    },
+    "paleta": {
+      "type": "object",
+      "required": ["pele", "cabelo", "primaria", "secundaria", "calcado", "contorno"],
+      "properties": {
+        "pele": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "cabelo": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "primaria": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "secundaria": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "detalhe": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "calcado": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "contorno": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+      }
+    },
+    "figurino": {
+      "type": "string",
+      "minLength": 3
+    },
+    "cabelo": {
+      "type": "string",
+      "minLength": 3
+    },
+    "acessorios": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "modelo": {
+      "type": "object",
+      "required": ["rig_23_ossos", "glb_3d"],
+      "properties": {
+        "glb_3d": { "type": ["string", "null"] },
+        "rig_json": { "type": ["string", "null"] },
+        "metadata_json": { "type": ["string", "null"] },
+        "rig_23_ossos": { "type": "boolean", "const": true },
+        "componente_2d": { "type": "string" }
+      }
+    },
+    "atlas_facial": {
+      "type": "object",
+      "required": ["grade", "olhos_png", "boca_png", "celulas_olhos", "celulas_boca"],
+      "properties": {
+        "grade": { "type": "string", "pattern": "^[0-9]+x[0-9]+$" },
+        "olhos_png": { "type": ["string", "null"] },
+        "boca_png": { "type": ["string", "null"] },
+        "celulas_olhos": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "celulas_boca": { "type": "array", "items": { "type": "string" }, "minItems": 5 }
+      }
+    },
+    "expressoes_disponiveis": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "animacoes_disponiveis": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "cenarios_compativeis": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "voz_vinculada": {
+      "type": "object",
+      "required": ["engine", "idioma", "perfil"],
+      "properties": {
+        "engine": { "type": "string", "enum": ["voicestudio"] },
+        "idioma": { "type": "string" },
+        "perfil": { "type": "string" },
+        "profile_id": { "type": ["integer", "null"] },
+        "design_prompt": { "type": "string" }
+      }
+    }
+  }
+}
+

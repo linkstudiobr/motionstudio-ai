@@ -1,0 +1,68 @@
+{
+  "id": "kai",
+  "nome": "Kai",
+  "papel": "Adolescente / Estudante",
+  "descricao": "Adolescente alto (1,98 m) com gorro estiloso, moletom urbano descolado e tênis esportivo.",
+  "altura_m": 1.98,
+  "proporcoes": {
+    "hip": 0.489,
+    "knee": 0.278,
+    "ankle": 0.054,
+    "chest": 0.726,
+    "neck": 0.795,
+    "head": 0.825,
+    "shoulderX": 0.087,
+    "face": {
+      "eyeY": 0.885,
+      "mouthY": 0.858,
+      "browY": 0.901,
+      "width": 0.155
+    }
+  },
+  "paleta": {
+    "pele": "#e8b48a",
+    "cabelo": "#18181b",
+    "primaria": "#10b981",
+    "secundaria": "#1e293b",
+    "detalhe": "#f97316",
+    "calcado": "#0f172a",
+    "contorno": "#201923"
+  },
+  "figurino": "Moletom urbano verde-esmeralda com detalhes laranja, calça escura e tênis esportivos.",
+  "cabelo": "Cabelo escuro sob gorro urbano.",
+  "acessorios": ["gorro"],
+  "modelo": {
+    "glb_3d": "Pack_Animacao_Cartoon/assets/v3_pixal/export/kai/kai_v3.glb",
+    "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/kai.json",
+    "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/kai/metadata.json",
+    "rig_23_ossos": true,
+    "componente_2d": "Universal2DCharacter23Bones"
+  },
+  "atlas_facial": {
+    "grade": "4x4",
+    "olhos_png": "Pack_Animacao_Cartoon/assets/v3_pixal/export/kai/eyes.png",
+    "boca_png": "public/models/mouth.png",
+    "celulas_olhos": [
+      "neutral", "blink", "happy", "sad", "angry", "surprised", "sleepy", "worried",
+      "wink", "look_left", "look_right", "smug", "shocked", "love", "dizzy", "cry"
+    ],
+    "celulas_boca": [
+      "neutral", "smile", "grin", "laugh", "frown", "flat", "smirk", "o",
+      "A", "E", "U", "M", "surprised", "grit", "wavy", "tongue"
+    ]
+  },
+  "expressoes_disponiveis": ["neutral", "happy", "sad", "angry", "surprised", "smug", "shocked"],
+  "animacoes_disponiveis": [
+    "idle", "walk", "run", "wave", "talk", "jump", "cheer", "sad", "think",
+    "point", "dance", "nod_yes", "shake_no", "sit", "look_around", "surprised", "angry", "shrug"
+  ],
+  "cenarios_compativeis": ["escola", "aula", "praca", "bairro", "quarto", "composicao"],
+  "voz_vinculada": {
+    "engine": "voicestudio",
+    "idioma": "pt-BR",
+    "perfil": "Kai",
+    "profile_id": null,
+    "design_prompt": "Voz masculina jovem brasileira (adolescente/jovem adulto), ágil, moderna e descontraída."
+  }
+}
+

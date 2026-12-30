@@ -1,0 +1,68 @@
+{
+  "id": "lua",
+  "nome": "Lua",
+  "papel": "Artista / Criadora",
+  "descricao": "Personagem artista (1,76 m) com capa de chuva amarela marcante, cabelo escuro preso e estilo expressivo e criativo.",
+  "altura_m": 1.76,
+  "proporcoes": {
+    "hip": 0.503,
+    "knee": 0.282,
+    "ankle": 0.077,
+    "chest": 0.732,
+    "neck": 0.792,
+    "head": 0.817,
+    "shoulderX": 0.1,
+    "face": {
+      "eyeY": 0.893,
+      "mouthY": 0.855,
+      "browY": 0.909,
+      "width": 0.174
+    }
+  },
+  "paleta": {
+    "pele": "#f3c7a4",
+    "cabelo": "#1f1b24",
+    "primaria": "#eab308",
+    "secundaria": "#334155",
+    "detalhe": "#fef08a",
+    "calcado": "#1e293b",
+    "contorno": "#201923"
+  },
+  "figurino": "Capa amarela de artista sobre roupa escura casual e botas urbanas.",
+  "cabelo": "Cabelo escuro liso/ondulado na altura dos ombros.",
+  "acessorios": ["capa_amarela"],
+  "modelo": {
+    "glb_3d": "Pack_Animacao_Cartoon/assets/v3_pixal/export/lua/lua_v3.glb",
+    "rig_json": "Pack_Animacao_Cartoon/assets/v3_pixal/rig/lua.json",
+    "metadata_json": "Pack_Animacao_Cartoon/assets/v3_pixal/export/lua/metadata.json",
+    "rig_23_ossos": true,
+    "componente_2d": "Universal2DCharacter23Bones"
+  },
+  "atlas_facial": {
+    "grade": "4x4",
+    "olhos_png": "Pack_Animacao_Cartoon/assets/v3_pixal/export/lua/eyes.png",
+    "boca_png": "public/models/mouth.png",
+    "celulas_olhos": [
+      "neutral", "blink", "happy", "sad", "angry", "surprised", "sleepy", "worried",
+      "wink", "look_left", "look_right", "smug", "shocked", "love", "dizzy", "cry"
+    ],
+    "celulas_boca": [
+      "neutral", "smile", "grin", "laugh", "frown", "flat", "smirk", "o",
+      "A", "E", "U", "M", "surprised", "grit", "wavy", "tongue"
+    ]
+  },
+  "expressoes_disponiveis": ["neutral", "happy", "sad", "angry", "surprised", "worried", "wink", "love"],
+  "animacoes_disponiveis": [
+    "idle", "walk", "run", "wave", "talk", "jump", "cheer", "sad", "think",
+    "point", "dance", "nod_yes", "shake_no", "sit", "look_around", "surprised", "angry", "shrug"
+  ],
+  "cenarios_compativeis": ["quarto", "sala", "praca", "bairro", "aula", "escola", "composicao"],
+  "voz_vinculada": {
+    "engine": "voicestudio",
+    "idioma": "pt-BR",
+    "perfil": "Lua",
+    "profile_id": null,
+    "design_prompt": "Voz feminina jovem adulta brasileira, expressiva, criativa e envolvente."
+  }
+}
+

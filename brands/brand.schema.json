@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motionstudio.ai/schemas/brand.schema.json",
+  "title": "BrandKit",
+  "description": "Identidade visual e dados operacionais reutilizáveis de marca/estabelecimento no MotionStudio AI",
+  "type": "object",
+  "required": [
+    "id",
+    "nome",
+    "padrao",
+    "slogan",
+    "logo",
+    "cores",
+    "fontes",
+    "tom_de_voz",
+    "contato",
+    "assinatura_padrao"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "nome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "padrao": {
+      "type": "boolean"
+    },
+    "slogan": {
+      "type": "string",
+      "minLength": 1
+    },
+    "logo": {
+      "type": "object",
+      "required": ["caminho", "fundo_recomendado"],
+      "properties": {
+        "caminho": { "type": "string", "minLength": 1 },
+        "fundo_recomendado": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+      }
+    },
+    "cores": {
+      "type": "object",
+      "required": ["primaria", "secundaria", "destaque", "fundo", "superficie", "texto", "neutro"],
+      "properties": {
+        "primaria": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "secundaria": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "destaque": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "fundo": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "superficie": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "texto": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "neutro": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+      }
+    },
+    "fontes": {
+      "type": "object",
+      "required": ["titulo", "corpo", "destaque"],
+      "properties": {
+        "titulo": { "type": "string", "minLength": 1 },
+        "corpo": { "type": "string", "minLength": 1 },
+        "destaque": { "type": "string", "minLength": 1 }
+      }
+    },
+    "tom_de_voz": {
+      "type": "string",
+      "minLength": 3
+    },
+    "contato": {
+      "type": "object",
+      "required": ["whatsapp", "endereco", "horario", "instagram", "site"],
+      "properties": {
+        "whatsapp": { "type": "string", "minLength": 1 },
+        "endereco": { "type": "string", "minLength": 1 },
+        "horario": { "type": "string", "minLength": 1 },
+        "instagram": { "type": "string", "minLength": 1 },
+        "site": { "type": "string", "minLength": 1 }
+      }
+    },
+    "assinatura_padrao": {
+      "type": "object",
+      "required": ["texto_cta", "duracao_segundos", "animacao"],
+      "properties": {
+        "texto_cta": { "type": "string", "minLength": 1 },
+        "duracao_segundos": { "type": "number", "minimum": 1, "maximum": 10 },
+        "animacao": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}
+
