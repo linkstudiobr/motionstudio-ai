@@ -1,0 +1,87 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 1001,
+      "steps": 18,
+      "cfg": 6.8,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "denoise": 1,
+      "model": ["12", 0],
+      "positive": ["6", 0],
+      "negative": ["7", 0],
+      "latent_image": ["5", 0]
+    },
+    "class_type": "KSampler"
+  },
+  "4": {
+    "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple"
+  },
+  "5": {
+    "inputs": {
+      "width": 576,
+      "height": 768,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage"
+  },
+  "6": {
+    "inputs": {
+      "text": "2D painted cartoon illustration, thick clean ink outline, two-tone cel shading, warm sunset lighting, female reporter Elena with reddish-brown high ponytail, standing in a cozy city street at dusk, confident smile, holding notebook",
+      "clip": ["4", 1]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "7": {
+    "inputs": {
+      "text": "3d render, photorealistic, blurry, deformed hands, extra fingers, watermark, text, multiple people, turnaround sheet",
+      "clip": ["4", 1]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "8": {
+    "inputs": {
+      "samples": ["3", 0],
+      "vae": ["4", 2]
+    },
+    "class_type": "VAEDecode"
+  },
+  "9": {
+    "inputs": {
+      "filename_prefix": "elena_scene_ipadapter",
+      "images": ["8", 0]
+    },
+    "class_type": "SaveImage"
+  },
+  "10": {
+    "inputs": {
+      "image": "elena_ref.png"
+    },
+    "class_type": "LoadImage"
+  },
+  "11": {
+    "inputs": {
+      "preset": "PLUS (high strength)",
+      "model": ["4", 0]
+    },
+    "class_type": "IPAdapterUnifiedLoader"
+  },
+  "12": {
+    "inputs": {
+      "weight": 0.58,
+      "weight_type": "linear",
+      "combine_embeds": "concat",
+      "start_at": 0.0,
+      "end_at": 0.85,
+      "embeds_scaling": "V only",
+      "model": ["11", 0],
+      "ipadapter": ["11", 1],
+      "image": ["10", 0]
+    },
+    "class_type": "IPAdapterAdvanced"
+  }
+}
+

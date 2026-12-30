@@ -1,0 +1,60 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 771101,
+      "steps": 24,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "denoise": 1,
+      "model": ["4", 0],
+      "positive": ["6", 0],
+      "negative": ["7", 0],
+      "latent_image": ["5", 0]
+    },
+    "class_type": "KSampler"
+  },
+  "4": {
+    "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple"
+  },
+  "5": {
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage"
+  },
+  "6": {
+    "inputs": {
+      "text": "character design turnaround sheet, multiple views front view, three quarter view, side profile view, expression grid, 2D flat chibi vector illustration, large expressive head, big glossy eyes, soft pastel palette, clean thin dark blue outline, cute apprentice character named Pipo, oversized pastel coral sweater, blue scarf, denim shorts, messy brown hair, clean cream background, crisp model sheet, no text, no watermark",
+      "clip": ["4", 1]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "7": {
+    "inputs": {
+      "text": "3d render, photorealistic, dark gritty, sharp shadows, deformed hands, extra fingers, watermark, text, letters, lowres",
+      "clip": ["4", 1]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "8": {
+    "inputs": {
+      "samples": ["3", 0],
+      "vae": ["4", 2]
+    },
+    "class_type": "VAEDecode"
+  },
+  "9": {
+    "inputs": {
+      "filename_prefix": "pipo_flatchibi_sheet",
+      "images": ["8", 0]
+    },
+    "class_type": "SaveImage"
+  }
+}
+

@@ -31,7 +31,9 @@
     "studio:build": "vite build",
     "test:studio": "node scripts/test-studio-engines.js",
     "comfy:status": "node scripts/comfyui-client.js status",
-    "test:comfy": "node scripts/test-comfyui-integration.js"
+    "test:comfy": "node scripts/test-comfyui-integration.js",
+    "colab:job": "node scripts/colab-job-generator.js",
+    "test:colab": "node scripts/test-colab-jobs.js"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",

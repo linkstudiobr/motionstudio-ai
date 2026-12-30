@@ -1,0 +1,60 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 882202,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "denoise": 1,
+      "model": ["4", 0],
+      "positive": ["6", 0],
+      "negative": ["7", 0],
+      "latent_image": ["5", 0]
+    },
+    "class_type": "KSampler"
+  },
+  "4": {
+    "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple"
+  },
+  "5": {
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage"
+  },
+  "6": {
+    "inputs": {
+      "text": "character design turnaround sheet, multiple views front view, three quarter view, side profile view, expression grid, bold graphic novel poster art, strictly limited 4-color palette red black yellow white, heavy black ink contour, high contrast dramatic shadows, urban street artist girl named Kora, red bomber jacket, black cargo pants, white sneakers, asymmetrical black hair, red bandana, clean light gray background, no text, no watermark",
+      "clip": ["4", 1]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "7": {
+    "inputs": {
+      "text": "soft gradients, pastel, photorealistic, 3d render, deformed hands, extra fingers, watermark, text, letters, lowres",
+      "clip": ["4", 1]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "8": {
+    "inputs": {
+      "samples": ["3", 0],
+      "vae": ["4", 2]
+    },
+    "class_type": "VAEDecode"
+  },
+  "9": {
+    "inputs": {
+      "filename_prefix": "kora_poster_sheet",
+      "images": ["8", 0]
+    },
+    "class_type": "SaveImage"
+  }
+}
+

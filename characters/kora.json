@@ -41,7 +41,7 @@
     "metadata_json": null,
     "rig_23_ossos": true,
     "componente_2d": "Universal2DCharacter23Bones",
-    "preview_png": null
+    "preview_png": "public/images/characters/kora_sheet.png"
   },
   "atlas_facial": {
     "grade": "3x3",

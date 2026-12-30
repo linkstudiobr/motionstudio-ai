@@ -30,6 +30,10 @@ import {
   Consistencia6CenasSheet,
   TesteAtuacaoClip,
 } from './compositions/Biblia2DShowcase';
+import {
+  Entrega8BConsistencia6Cenas,
+  Entrega8BCenaCompleta12s,
+} from './compositions/Entrega8BShowcase';
 import { getTotalDurationFrames, type VideoDocument } from './video/types';
 import exemploVampiraDoc from '../projects/exemplo-vampira/video.json';
 import exemploAnuncioDoc from '../projects/exemplo-anuncio/video.json';
@@ -383,6 +387,24 @@ export const RemotionRoot: React.FC = () => {
         id="Biblia2D-TesteAtuacao"
         component={TesteAtuacaoClip}
         durationInFrames={360}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{}}
+      />
+      <Composition
+        id="Entrega8B-Consistencia6Cenas"
+        component={Entrega8BConsistencia6Cenas}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{}}
+      />
+      <Composition
+        id="Entrega8B-CenaCompleta12s"
+        component={Entrega8BCenaCompleta12s}
+        durationInFrames={720}
         fps={60}
         width={1080}
         height={1920}

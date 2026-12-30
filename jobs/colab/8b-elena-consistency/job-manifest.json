@@ -1,0 +1,45 @@
+{
+  "jobId": "8b-elena-consistency",
+  "createdAt": "2026-12-30T03:39:22.065Z",
+  "gpuTarget": "L4",
+  "vramGB": 24,
+  "estimatedTimeMin": 4.4,
+  "estimatedComputeUnits": 0.35,
+  "checkpointPerScene": true,
+  "driveOutputDir": "/content/drive/MyDrive/MotionStudio_Jobs/8b-elena-consistency",
+  "referenceImage": "elena_ref.png",
+  "model": "sd_xl_base_1.0.safetensors + ip-adapter-plus_sdxl_vit-h.safetensors",
+  "license": "CreativeML Open RAIL++-M + Apache-2.0 (uso comercial permitido)",
+  "scenes": [
+    {
+      "id": "cena_1",
+      "seed": 202601,
+      "prompt": "2D painted cartoon illustration, thick dark ink outline, two-tone cel shading, young female reporter Elena with reddish-brown high ponytail, teal utility jacket and mustard yellow scarf, standing in a rainy city street at sunset, determined expression, holding notebook"
+    },
+    {
+      "id": "cena_2",
+      "seed": 202602,
+      "prompt": "2D painted cartoon illustration, thick dark ink outline, two-tone cel shading, young female reporter Elena with reddish-brown high ponytail, teal utility jacket and mustard yellow scarf, sitting inside a warm cozy neighborhood cafe with coffee cup, happy smiling expression"
+    },
+    {
+      "id": "cena_3",
+      "seed": 202603,
+      "prompt": "2D painted cartoon illustration, thick dark ink outline, two-tone cel shading, young female reporter Elena with reddish-brown high ponytail, wearing a dark brown trench coat over cream shirt, inside a dusty old archive library holding a flashlight, surprised expression"
+    },
+    {
+      "id": "cena_4",
+      "seed": 202604,
+      "prompt": "2D painted cartoon illustration, thick dark ink outline, two-tone cel shading, young female reporter Elena with reddish-brown high ponytail, wearing a yellow raincoat, standing on a city rooftop at night under purple moonlight, worried cautious expression"
+    },
+    {
+      "id": "cena_5",
+      "seed": 202605,
+      "prompt": "2D painted cartoon illustration, thick dark ink outline, two-tone cel shading, young female reporter Elena with reddish-brown high ponytail, wearing a light cream blazer, inside a bright modern TV studio with microphone, laughing joyful expression"
+    },
+    {
+      "id": "cena_6",
+      "seed": 202606,
+      "prompt": "2D painted cartoon illustration, thick dark ink outline, two-tone cel shading, young female reporter Elena with reddish-brown high ponytail, teal utility jacket and mustard scarf, walking through a sunlit park square at golden hour, confident waving gesture"
+    }
+  ]
+}
