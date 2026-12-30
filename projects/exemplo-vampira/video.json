@@ -1,0 +1,118 @@
+{
+  "id": "exemplo-vampira",
+  "titulo": "A Lenda da Capa Amarela",
+  "tipo": "curta-narrado",
+  "brandId": "linkstudio",
+  "styleId": "flat-chibi",
+  "formato": "9:16",
+  "plataforma": "instagram-reels",
+  "fps": 60,
+  "elenco": ["lua", "beto"],
+  "voz_narrador": "Narrator",
+  "audio": {
+    "trilha": null,
+    "loudness_alvo_lufs": -14
+  },
+  "cenas": [
+    {
+      "id": "cena-1-intro",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "bairro",
+      "respiro_segundos": 0.4,
+      "fala": {
+        "texto": "Todo mundo na rua jurava que a casa da esquina era assombrada.",
+        "characterId": "lua",
+        "duracao_audio_segundos": 3.2
+      },
+      "personagens": [
+        { "characterId": "lua", "posicao": "centro", "acao": "talk", "expressao": "surprised" }
+      ],
+      "camera": { "plano": "medio", "movimento": "zoom-in" },
+      "efeitos": { "particulas": false, "glow": false, "texto_impacto": "MISTÉRIO" },
+      "transicao_entrada": "fade"
+    },
+    {
+      "id": "cena-2-beto-medo",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "praca",
+      "respiro_segundos": 0.4,
+      "fala": {
+        "texto": "Eu não entro lá nem por todo o café da padaria!",
+        "characterId": "beto",
+        "duracao_audio_segundos": 3.0
+      },
+      "personagens": [
+        { "characterId": "beto", "posicao": "centro", "acao": "shake_no", "expressao": "worried" }
+      ],
+      "camera": { "plano": "close", "movimento": "shake" },
+      "efeitos": { "particulas": false, "glow": false, "texto_impacto": null },
+      "transicao_entrada": "corte"
+    },
+    {
+      "id": "cena-3-lua-coragem",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "bairro",
+      "respiro_segundos": 0.4,
+      "fala": {
+        "texto": "Calma Beto, olha bem para aquela janela iluminada!",
+        "characterId": "lua",
+        "duracao_audio_segundos": 3.0
+      },
+      "personagens": [
+        { "characterId": "lua", "posicao": "esquerda", "acao": "point", "expressao": "happy" },
+        { "characterId": "beto", "posicao": "direita", "acao": "look_around", "expressao": "surprised" }
+      ],
+      "camera": { "plano": "aberto", "movimento": "pan-right" },
+      "efeitos": { "particulas": false, "glow": true, "texto_impacto": null },
+      "transicao_entrada": "slide"
+    },
+    {
+      "id": "cena-4-revelacao",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "sala",
+      "respiro_segundos": 0.4,
+      "fala": {
+        "texto": "Não era fantasma nenhum, era só o estúdio de animação da dona Cida!",
+        "characterId": "lua",
+        "duracao_audio_segundos": 3.4
+      },
+      "personagens": [
+        { "characterId": "lua", "posicao": "centro", "acao": "cheer", "expressao": "happy" }
+      ],
+      "camera": { "plano": "medio", "movimento": "zoom-out" },
+      "efeitos": { "particulas": true, "glow": true, "texto_impacto": "PLOT TWIST" },
+      "transicao_entrada": "zoom"
+    },
+    {
+      "id": "cena-5-beto-alivio",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "sala",
+      "respiro_segundos": 0.4,
+      "fala": {
+        "texto": "Ufa! Então agora eu quero aprender a animar também!",
+        "characterId": "beto",
+        "duracao_audio_segundos": 3.0
+      },
+      "personagens": [
+        { "characterId": "beto", "posicao": "centro", "acao": "jump", "expressao": "happy" }
+      ],
+      "camera": { "plano": "medio", "movimento": "zoom-in" },
+      "efeitos": { "particulas": true, "glow": false, "texto_impacto": null },
+      "transicao_entrada": "corte"
+    },
+    {
+      "id": "cena-6-assinatura",
+      "tipo": "assinatura-marca",
+      "duracao_segundos": 2.5,
+      "camera": { "plano": "aberto", "movimento": "fixo" },
+      "efeitos": { "particulas": false, "glow": true, "texto_impacto": null },
+      "transicao_entrada": "fade"
+    }
+  ]
+}
+

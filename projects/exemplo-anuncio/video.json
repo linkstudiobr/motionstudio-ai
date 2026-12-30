@@ -1,0 +1,83 @@
+{
+  "id": "exemplo-anuncio",
+  "titulo": "Anúncio 15s LinkStudio",
+  "tipo": "anuncio",
+  "brandId": "linkstudio",
+  "styleId": "editorial-comercial",
+  "formato": "9:16",
+  "plataforma": "instagram-reels",
+  "fps": 60,
+  "elenco": ["rafa"],
+  "audio": {
+    "trilha": null,
+    "loudness_alvo_lufs": -14
+  },
+  "cenas": [
+    {
+      "id": "cena-1-gancho",
+      "tipo": "texto-cinetico",
+      "duracao_segundos": 3.0,
+      "conteudo": {
+        "linhas": ["SEU NEGÓCIO", "PRECISA VENDER", "TODOS OS DIAS"],
+        "subtitulo": "Vídeos profissionais que chamam atenção em 3 segundos"
+      },
+      "camera": { "plano": "close", "movimento": "zoom-in" },
+      "efeitos": { "particulas": false, "glow": true, "texto_impacto": "ATENÇÃO" },
+      "transicao_entrada": "fade"
+    },
+    {
+      "id": "cena-2-oferta",
+      "tipo": "oferta",
+      "duracao_segundos": 3.5,
+      "conteudo": {
+        "titulo": "Pacote de Vídeos Comerciais",
+        "desconto_badge": "CONDIÇÃO ESPECIAL",
+        "preco_original": "PREENCHER",
+        "preco_promocional": "PREENCHER",
+        "prazo": "PREENCHER"
+      },
+      "camera": { "plano": "medio", "movimento": "zoom-out" },
+      "efeitos": { "particulas": false, "glow": true, "texto_impacto": null },
+      "transicao_entrada": "slide"
+    },
+    {
+      "id": "cena-3-infografico",
+      "tipo": "infografico",
+      "duracao_segundos": 3.0,
+      "conteudo": {
+        "titulo": "Padrão de Entrega",
+        "metricas": [
+          { "label": "Fluidez Cinematográfica", "valor": "60", "unidade": "FPS" },
+          { "label": "Formatos Adaptados", "valor": "4", "unidade": "redes" },
+          { "label": "Zonas Seguras", "valor": "100%", "unidade": "validadas" }
+        ]
+      },
+      "camera": { "plano": "aberto", "movimento": "fixo" },
+      "efeitos": { "particulas": false, "glow": false, "texto_impacto": null },
+      "transicao_entrada": "wipe"
+    },
+    {
+      "id": "cena-4-cta",
+      "tipo": "cta",
+      "duracao_segundos": 3.0,
+      "conteudo": {
+        "titulo": "Solicite seu orçamento",
+        "usar_brand_kit": true,
+        "qr_code": true
+      },
+      "camera": { "plano": "medio", "movimento": "zoom-in" },
+      "efeitos": { "particulas": false, "glow": true, "texto_impacto": "WHATSAPP" },
+      "transicao_entrada": "zoom"
+    },
+    {
+      "id": "cena-5-assinatura",
+      "tipo": "assinatura-marca",
+      "duracao_segundos": 2.5,
+      "conteudo": { "usar_brand_kit": true },
+      "camera": { "plano": "aberto", "movimento": "fixo" },
+      "efeitos": { "particulas": false, "glow": true, "texto_impacto": null },
+      "transicao_entrada": "fade"
+    }
+  ]
+}
+

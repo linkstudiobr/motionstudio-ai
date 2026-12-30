@@ -24,6 +24,10 @@ import { RafaSegurancaDigital } from './compositions/RafaSegurancaDigital';
 import { PlaquinhaGoogleLinkStudio } from './compositions/PlaquinhaGoogleLinkStudio';
 import { RegistryPreviewSheet } from './compositions/RegistryPreviewSheet';
 import { FormatStylePreview } from './compositions/FormatStylePreview';
+import { StoryReel } from './compositions/StoryReel';
+import { getTotalDurationFrames, type VideoDocument } from './video/types';
+import exemploVampiraDoc from '../projects/exemplo-vampira/video.json';
+import exemploAnuncioDoc from '../projects/exemplo-anuncio/video.json';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -311,6 +315,26 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ formatId: '16:9', platformId: 'youtube', styleId: 'flat-chibi', showSafeZoneOverlay: true }}
+      />
+
+      {/* 8. Fase 3: Composição Genérica StoryReel (2 Exemplos Declarativos JSON) */}
+      <Composition
+        id="StoryReel-ExemploVampira"
+        component={StoryReel as unknown as React.ComponentType<Record<string, unknown>>}
+        durationInFrames={getTotalDurationFrames(exemploVampiraDoc as VideoDocument)}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ document: exemploVampiraDoc as VideoDocument }}
+      />
+      <Composition
+        id="StoryReel-ExemploAnuncio15s"
+        component={StoryReel as unknown as React.ComponentType<Record<string, unknown>>}
+        durationInFrames={getTotalDurationFrames(exemploAnuncioDoc as VideoDocument)}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ document: exemploAnuncioDoc as VideoDocument }}
       />
     </>
   );

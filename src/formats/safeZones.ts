@@ -29,6 +29,7 @@ export interface PlatformSafeZoneSpec {
   versao: string;
   atualizado_em: string;
   fonte: string;
+  fonte_url: string;
   formatos_aplicaveis: FormatId[];
   margens_px: Partial<Record<FormatId, SafeZoneMargins>> & { default: SafeZoneMargins };
   notas: string;
@@ -103,6 +104,7 @@ export const PLATFORM_SAFE_ZONES: Record<PlatformId, PlatformSafeZoneSpec> = {
     versao: '2026.1',
     atualizado_em: '2026-12-29',
     fonte: 'TikTok Business Help Center — Safe Zones 9:16 (UI direita + barra inferior)',
+    fonte_url: 'https://ads.tiktok.com/help/article/video-specs',
     formatos_aplicaveis: ['9:16'],
     margens_px: {
       '9:16': { top: 150, bottom: 420, left: 60, right: 140 },
@@ -115,6 +117,7 @@ export const PLATFORM_SAFE_ZONES: Record<PlatformId, PlatformSafeZoneSpec> = {
     versao: '2026.1',
     atualizado_em: '2026-12-29',
     fonte: 'Meta Creative Hub — Instagram Reels Safe Zone Guidelines (9:16)',
+    fonte_url: 'https://www.facebook.com/business/help/270447560766967',
     formatos_aplicaveis: ['9:16'],
     margens_px: {
       '9:16': { top: 210, bottom: 380, left: 64, right: 130 },
@@ -127,6 +130,7 @@ export const PLATFORM_SAFE_ZONES: Record<PlatformId, PlatformSafeZoneSpec> = {
     versao: '2026.1',
     atualizado_em: '2026-12-29',
     fonte: 'YouTube Help — Shorts UI Overlay & Safe Area Spec (9:16)',
+    fonte_url: 'https://support.google.com/youtube/answer/10059070',
     formatos_aplicaveis: ['9:16'],
     margens_px: {
       '9:16': { top: 160, bottom: 360, left: 60, right: 135 },
@@ -139,6 +143,7 @@ export const PLATFORM_SAFE_ZONES: Record<PlatformId, PlatformSafeZoneSpec> = {
     versao: '2026.1',
     atualizado_em: '2026-12-29',
     fonte: 'Meta Ads Manager — Aspect Ratio & Safe Zone Spec (4:5 e 1:1)',
+    fonte_url: 'https://www.facebook.com/business/ads-guide/update/video',
     formatos_aplicaveis: ['4:5', '1:1'],
     margens_px: {
       '4:5': { top: 64, bottom: 110, left: 60, right: 60 },
@@ -152,6 +157,7 @@ export const PLATFORM_SAFE_ZONES: Record<PlatformId, PlatformSafeZoneSpec> = {
     versao: '2026.1',
     atualizado_em: '2026-12-29',
     fonte: 'YouTube Creator Studio — 16:9 Title Safe & Action Safe (90% / 93%)',
+    fonte_url: 'https://support.google.com/youtube/answer/6375112',
     formatos_aplicaveis: ['16:9'],
     margens_px: {
       '16:9': { top: 64, bottom: 96, left: 96, right: 96 },
@@ -164,6 +170,7 @@ export const PLATFORM_SAFE_ZONES: Record<PlatformId, PlatformSafeZoneSpec> = {
     versao: '2026.1',
     atualizado_em: '2026-12-29',
     fonte: 'MotionStudio AI — Envelope Conservador Multi-Plataforma',
+    fonte_url: 'https://github.com/linkstudiobr/motionstudio-ai/blob/feat/studio-curtas/src/formats/safeZones.ts',
     formatos_aplicaveis: ['9:16', '4:5', '1:1', '16:9'],
     margens_px: {
       '9:16': { top: 210, bottom: 420, left: 64, right: 140 },
