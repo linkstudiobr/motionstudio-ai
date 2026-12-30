@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motionstudio.ai/schemas/style.schema.json",
+  "title": "VisualStylePreset",
+  "description": "Preset de estilo visual declarativo do MotionStudio AI",
+  "type": "object",
+  "required": [
+    "id",
+    "nome",
+    "descricao",
+    "paleta",
+    "contorno",
+    "fundo",
+    "legenda",
+    "pos_processamento",
+    "camera_padrao"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "nome": {
+      "type": "string",
+      "minLength": 2
+    },
+    "descricao": {
+      "type": "string",
+      "minLength": 5
+    },
+    "paleta": {
+      "type": "object",
+      "required": ["fundo", "superficie", "primaria", "secundaria", "destaque", "texto", "sombra"],
+      "properties": {
+        "fundo": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "superficie": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "primaria": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "secundaria": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "destaque": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "texto": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "sombra": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+      }
+    },
+    "contorno": {
+      "type": "object",
+      "required": ["ativo", "espessura_px", "cor", "cel_shading_faixas"],
+      "properties": {
+        "ativo": { "type": "boolean" },
+        "espessura_px": { "type": "number", "minimum": 0, "maximum": 12 },
+        "cor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "cel_shading_faixas": { "type": "integer", "minimum": 1, "maximum": 4 }
+      }
+    },
+    "fundo": {
+      "type": "object",
+      "required": ["tipo", "tratamento"],
+      "properties": {
+        "tipo": {
+          "type": "string",
+          "enum": ["solido", "gradiente", "textura-papel", "cenario-ilustrado"]
+        },
+        "tratamento": { "type": "string", "minLength": 2 },
+        "gradiente_cores": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+        }
+      }
+    },
+    "legenda": {
+      "type": "object",
+      "required": ["fonte", "tamanho_px", "cor", "cor_destaque", "contorno_cor", "contorno_px", "posicao", "animacao_entrada"],
+      "properties": {
+        "fonte": { "type": "string", "minLength": 1 },
+        "tamanho_px": { "type": "number", "minimum": 28, "maximum": 120 },
+        "cor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "cor_destaque": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "contorno_cor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "contorno_px": { "type": "number", "minimum": 0, "maximum": 12 },
+        "posicao": { "type": "string", "enum": ["inferior", "centro-inferior", "topo"] },
+        "animacao_entrada": { "type": "string", "enum": ["pop-palavra", "slide-up", "fade-scale", "impacto"] }
+      }
+    },
+    "pos_processamento": {
+      "type": "object",
+      "required": ["grao", "vinheta", "glow"],
+      "properties": {
+        "grao": { "type": "number", "minimum": 0, "maximum": 1 },
+        "vinheta": { "type": "number", "minimum": 0, "maximum": 1 },
+        "glow": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "camera_padrao": {
+      "type": "object",
+      "required": ["zoom_inicial", "zoom_final", "pan_x", "pan_y", "easing"],
+      "properties": {
+        "zoom_inicial": { "type": "number", "minimum": 0.5, "maximum": 2.0 },
+        "zoom_final": { "type": "number", "minimum": 0.5, "maximum": 2.0 },
+        "pan_x": { "type": "number", "minimum": -500, "maximum": 500 },
+        "pan_y": { "type": "number", "minimum": -500, "maximum": 500 },
+        "easing": { "type": "string", "enum": ["ease-out", "ease-in-out", "spring", "linear"] }
+      }
+    }
+  }
+}
+

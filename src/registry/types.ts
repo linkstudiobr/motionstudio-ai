@@ -114,3 +114,51 @@ export interface ValidationResult {
   placeholders: string[];
 }
 
+export interface VisualStylePreset {
+  id: string;
+  nome: string;
+  descricao: string;
+  paleta: {
+    fundo: string;
+    superficie: string;
+    primaria: string;
+    secundaria: string;
+    destaque: string;
+    texto: string;
+    sombra: string;
+  };
+  contorno: {
+    ativo: boolean;
+    espessura_px: number;
+    cor: string;
+    cel_shading_faixas: number;
+  };
+  fundo: {
+    tipo: 'solido' | 'gradiente' | 'textura-papel' | 'cenario-ilustrado';
+    tratamento: string;
+    gradiente_cores?: string[];
+  };
+  legenda: {
+    fonte: string;
+    tamanho_px: number;
+    cor: string;
+    cor_destaque: string;
+    contorno_cor: string;
+    contorno_px: number;
+    posicao: 'inferior' | 'centro-inferior' | 'topo';
+    animacao_entrada: 'pop-palavra' | 'slide-up' | 'fade-scale' | 'impacto';
+  };
+  pos_processamento: {
+    grao: number;
+    vinheta: number;
+    glow: number;
+  };
+  camera_padrao: {
+    zoom_inicial: number;
+    zoom_final: number;
+    pan_x: number;
+    pan_y: number;
+    easing: 'ease-out' | 'ease-in-out' | 'spring' | 'linear';
+  };
+}
+

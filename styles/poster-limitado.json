@@ -1,0 +1,48 @@
+{
+  "id": "poster-limitado",
+  "nome": "Poster Limitado Impacto",
+  "descricao": "Paleta reduzida de alto contraste (3–4 cores), contorno grosso gráfico e tipografia de impacto integrada.",
+  "paleta": {
+    "fundo": "#111111",
+    "superficie": "#1f1f1f",
+    "primaria": "#ff3b30",
+    "secundaria": "#ffcc00",
+    "destaque": "#ffffff",
+    "texto": "#ffffff",
+    "sombra": "#000000"
+  },
+  "contorno": {
+    "ativo": true,
+    "espessura_px": 5.0,
+    "cor": "#000000",
+    "cel_shading_faixas": 2
+  },
+  "fundo": {
+    "tipo": "textura-papel",
+    "tratamento": "Cartaz gráfico com textura de papel e faixas diagonais de contraste",
+    "gradiente_cores": ["#111111", "#261212"]
+  },
+  "legenda": {
+    "fonte": "Plus Jakarta Sans",
+    "tamanho_px": 56,
+    "cor": "#ffffff",
+    "cor_destaque": "#ffcc00",
+    "contorno_cor": "#000000",
+    "contorno_px": 6,
+    "posicao": "centro-inferior",
+    "animacao_entrada": "impacto"
+  },
+  "pos_processamento": {
+    "grao": 0.15,
+    "vinheta": 0.25,
+    "glow": 0.15
+  },
+  "camera_padrao": {
+    "zoom_inicial": 1.04,
+    "zoom_final": 1.0,
+    "pan_x": 0,
+    "pan_y": 0,
+    "easing": "ease-out"
+  }
+}
+

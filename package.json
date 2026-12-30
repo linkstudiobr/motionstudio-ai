@@ -21,7 +21,8 @@
     "inspect": "node scripts/inspect-media.js",
     "typecheck": "tsc --noEmit",
     "validate:registry": "node scripts/validate-registry.js",
-    "test:registry": "node scripts/test-registry.js"
+    "test:registry": "node scripts/test-registry.js",
+    "test:formats": "node scripts/test-formats-styles.js"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",

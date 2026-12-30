@@ -138,6 +138,32 @@ function validateBrand(data) {
   return errors;
 }
 
+function validateStyle(data) {
+  const errors = [];
+  if (!isObj(data)) return ['Documento deve ser objeto JSON'];
+  if (!isNonEmptyStr(data.id) || !ID_REGEX.test(data.id)) errors.push('id inválido');
+  if (!isNonEmptyStr(data.nome)) errors.push('nome obrigatório');
+  if (!isNonEmptyStr(data.descricao)) errors.push('descricao obrigatória');
+  if (!isObj(data.paleta)) errors.push('paleta obrigatório');
+  else {
+    for (const k of ['fundo', 'superficie', 'primaria', 'secundaria', 'destaque', 'texto', 'sombra']) {
+      if (typeof data.paleta[k] !== 'string' || !HEX_REGEX.test(data.paleta[k])) {
+        errors.push(`paleta.${k} deve ser #RRGGBB`);
+      }
+    }
+  }
+  if (!isObj(data.contorno) || typeof data.contorno.ativo !== 'boolean') errors.push('contorno inválido');
+  if (!isObj(data.fundo) || !['solido', 'gradiente', 'textura-papel', 'cenario-ilustrado'].includes(data.fundo.tipo)) {
+    errors.push('fundo.tipo inválido');
+  }
+  if (!isObj(data.legenda) || typeof data.legenda.tamanho_px !== 'number' || data.legenda.tamanho_px < 28) {
+    errors.push('legenda.tamanho_px deve ser >= 28');
+  }
+  if (!isObj(data.pos_processamento)) errors.push('pos_processamento obrigatório');
+  if (!isObj(data.camera_padrao)) errors.push('camera_padrao obrigatório');
+  return errors;
+}
+
 let totalErrors = 0;
 
 console.log('\n=== VALIDANDO PERSONAGENS (characters/) ===');
@@ -178,10 +204,27 @@ for (const file of brandFiles) {
   }
 }
 
+console.log('\n=== VALIDANDO ESTILOS VISUAIS (styles/) ===');
+const styleFiles = fs
+  .readdirSync(path.join(root, 'styles'))
+  .filter((f) => f.endsWith('.json') && !f.endsWith('.schema.json'))
+  .sort();
+
+for (const file of styleFiles) {
+  const data = JSON.parse(fs.readFileSync(path.join(root, 'styles', file), 'utf8'));
+  const errs = validateStyle(data);
+  if (errs.length === 0) {
+    console.log(`  [PASS] styles/${file} (${data.nome}, legenda=${data.legenda.tamanho_px}px)`);
+  } else {
+    console.log(`  [FAIL] styles/${file}:`, errs.join('; '));
+    totalErrors += errs.length;
+  }
+}
+
 console.log('\n=== RESULTADO ===');
 if (totalErrors > 0) {
   console.error(`Falhou com ${totalErrors} erro(s).`);
   process.exit(1);
 }
-console.log(`Todos os ${charFiles.length} personagens e ${brandFiles.length} brand kits validados com sucesso.\n`);
+console.log(`Todos os ${charFiles.length} personagens, ${brandFiles.length} brand kits e ${styleFiles.length} estilos validados com sucesso.\n`);
 

@@ -1,0 +1,48 @@
+{
+  "id": "flat-chibi",
+  "nome": "Flat Chibi Pastel",
+  "descricao": "Vetorial limpo com cores pastel suaves, contorno leve e atmosfera amigável para histórias leves e educativas.",
+  "paleta": {
+    "fundo": "#fef6e4",
+    "superficie": "#f3d2c1",
+    "primaria": "#f582ae",
+    "secundaria": "#8bd3dd",
+    "destaque": "#ffd803",
+    "texto": "#001858",
+    "sombra": "#d8c3b8"
+  },
+  "contorno": {
+    "ativo": true,
+    "espessura_px": 2.0,
+    "cor": "#001858",
+    "cel_shading_faixas": 1
+  },
+  "fundo": {
+    "tipo": "gradiente",
+    "tratamento": "Gradiente pastel suave com formas orgânicas difusas",
+    "gradiente_cores": ["#fef6e4", "#f3d2c1"]
+  },
+  "legenda": {
+    "fonte": "Plus Jakarta Sans",
+    "tamanho_px": 46,
+    "cor": "#001858",
+    "cor_destaque": "#f582ae",
+    "contorno_cor": "#fef6e4",
+    "contorno_px": 4,
+    "posicao": "centro-inferior",
+    "animacao_entrada": "pop-palavra"
+  },
+  "pos_processamento": {
+    "grao": 0.03,
+    "vinheta": 0.08,
+    "glow": 0.1
+  },
+  "camera_padrao": {
+    "zoom_inicial": 1.0,
+    "zoom_final": 1.06,
+    "pan_x": 0,
+    "pan_y": -12,
+    "easing": "spring"
+  }
+}
+

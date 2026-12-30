@@ -1,0 +1,48 @@
+{
+  "id": "editorial-comercial",
+  "nome": "Editorial Comercial Agência",
+  "descricao": "Estética limpa de agência para anúncios, ofertas e institucionais com foco em legibilidade, marca e CTA.",
+  "paleta": {
+    "fundo": "#0c0a09",
+    "superficie": "#1c1917",
+    "primaria": "#fbbf24",
+    "secundaria": "#f59e0b",
+    "destaque": "#fef08a",
+    "texto": "#fafaf9",
+    "sombra": "#09090b"
+  },
+  "contorno": {
+    "ativo": false,
+    "espessura_px": 0,
+    "cor": "#0c0a09",
+    "cel_shading_faixas": 1
+  },
+  "fundo": {
+    "tipo": "gradiente",
+    "tratamento": "Gradiente escuro editorial com vinheta suave e luz de estúdio",
+    "gradiente_cores": ["#0c0a09", "#1c1917"]
+  },
+  "legenda": {
+    "fonte": "Inter",
+    "tamanho_px": 48,
+    "cor": "#fafaf9",
+    "cor_destaque": "#fbbf24",
+    "contorno_cor": "#0c0a09",
+    "contorno_px": 4,
+    "posicao": "inferior",
+    "animacao_entrada": "slide-up"
+  },
+  "pos_processamento": {
+    "grao": 0.04,
+    "vinheta": 0.3,
+    "glow": 0.35
+  },
+  "camera_padrao": {
+    "zoom_inicial": 1.0,
+    "zoom_final": 1.04,
+    "pan_x": 0,
+    "pan_y": 0,
+    "easing": "ease-out"
+  }
+}
+

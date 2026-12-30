@@ -23,6 +23,7 @@ import { Hybrid2D3DReferenceDemo } from './compositions/Hybrid2D3DReferenceDemo'
 import { RafaSegurancaDigital } from './compositions/RafaSegurancaDigital';
 import { PlaquinhaGoogleLinkStudio } from './compositions/PlaquinhaGoogleLinkStudio';
 import { RegistryPreviewSheet } from './compositions/RegistryPreviewSheet';
+import { FormatStylePreview } from './compositions/FormatStylePreview';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -272,6 +273,44 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{}}
+      />
+
+      {/* 7. Provas Visuais da Fase 2: Mesma Cena em 4 Formatos e 4 Estilos com Safe Zone Overlay */}
+      <Composition
+        id="FormatStyle-9-16-Cartoon"
+        component={FormatStylePreview}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ formatId: '9:16', platformId: 'instagram-reels', styleId: 'cartoon-pintado', showSafeZoneOverlay: true }}
+      />
+      <Composition
+        id="FormatStyle-4-5-Editorial"
+        component={FormatStylePreview}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1350}
+        defaultProps={{ formatId: '4:5', platformId: 'meta-feed', styleId: 'editorial-comercial', showSafeZoneOverlay: true }}
+      />
+      <Composition
+        id="FormatStyle-1-1-Poster"
+        component={FormatStylePreview}
+        durationInFrames={1}
+        fps={60}
+        width={1080}
+        height={1080}
+        defaultProps={{ formatId: '1:1', platformId: 'meta-feed', styleId: 'poster-limitado', showSafeZoneOverlay: true }}
+      />
+      <Composition
+        id="FormatStyle-16-9-FlatChibi"
+        component={FormatStylePreview}
+        durationInFrames={1}
+        fps={60}
+        width={1920}
+        height={1080}
+        defaultProps={{ formatId: '16:9', platformId: 'youtube', styleId: 'flat-chibi', showSafeZoneOverlay: true }}
       />
     </>
   );

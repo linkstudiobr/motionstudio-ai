@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-pintado",
+  "nome": "Cartoon Pintado Entardecer",
+  "descricao": "Cel shading em 2 faixas com sombras frias estilizadas, contorno nanquim 3px e iluminação quente de entardecer.",
+  "paleta": {
+    "fundo": "#1a1423",
+    "superficie": "#2b213a",
+    "primaria": "#f59e0b",
+    "secundaria": "#6366f1",
+    "destaque": "#fde047",
+    "texto": "#fffbeb",
+    "sombra": "#323043"
+  },
+  "contorno": {
+    "ativo": true,
+    "espessura_px": 3.0,
+    "cor": "#201923",
+    "cel_shading_faixas": 2
+  },
+  "fundo": {
+    "tipo": "cenario-ilustrado",
+    "tratamento": "Céu de entardecer quente/frio com profundidade em 3 camadas de parallax",
+    "gradiente_cores": ["#1a1423", "#4c2b4f"]
+  },
+  "legenda": {
+    "fonte": "Plus Jakarta Sans",
+    "tamanho_px": 50,
+    "cor": "#fffbeb",
+    "cor_destaque": "#fde047",
+    "contorno_cor": "#201923",
+    "contorno_px": 5,
+    "posicao": "centro-inferior",
+    "animacao_entrada": "pop-palavra"
+  },
+  "pos_processamento": {
+    "grao": 0.06,
+    "vinheta": 0.22,
+    "glow": 0.28
+  },
+  "camera_padrao": {
+    "zoom_inicial": 1.0,
+    "zoom_final": 1.08,
+    "pan_x": 15,
+    "pan_y": -10,
+    "easing": "ease-in-out"
+  }
+}
+
