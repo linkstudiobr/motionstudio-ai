@@ -1,0 +1,125 @@
+{
+  "id": "elena-atuacao-8c",
+  "titulo": "Elena — Teste de Atuação e Lip-Sync Real (8C)",
+  "tipo": "curta-narrado",
+  "brandId": "linkstudio",
+  "styleId": "cartoon-pintado",
+  "formato": "9:16",
+  "plataforma": "instagram-reels",
+  "fps": 60,
+  "elenco": [
+    "elena"
+  ],
+  "voz_narrador": "Elena",
+  "audio": {
+    "trilha": {
+      "caminho": "public/audio/projects/elena-atuacao-8c/trilha_ambiente.wav",
+      "origem": "MotionStudio AI Procedural Audio Synth (gerado localmente)",
+      "licenca": "CC0 / Uso comercial livre (gerado no repositório)",
+      "volume": 0.22,
+      "ducking_db": -12
+    },
+    "loudness_alvo_lufs": -14
+  },
+  "cenas": [
+    {
+      "id": "cena-1-pista",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "bairro",
+      "respiro_segundos": 0.4,
+      "fala": {
+        "texto": "Olha só o que eu encontrei escondido atrás daquela porta antiga!",
+        "characterId": "elena",
+        "duracao_audio_segundos": 4.392,
+        "audio_arquivo": "public/audio/projects/elena-atuacao-8c/cena-1-pista.mp3",
+        "visemas_arquivo": "public/audio/projects/elena-atuacao-8c/cena-1-pista.visemes.json",
+        "legenda_arquivo": "public/audio/projects/elena-atuacao-8c/cena-1-pista.captions.json"
+      },
+      "personagens": [
+        {
+          "characterId": "elena",
+          "posicao": "centro",
+          "acao": "talk",
+          "expressao": "surpreso"
+        }
+      ],
+      "camera": {
+        "plano": "medio",
+        "movimento": "zoom-in"
+      },
+      "efeitos": {
+        "particulas": false,
+        "glow": true,
+        "texto_impacto": "PISTA"
+      },
+      "transicao_entrada": "fade"
+    },
+    {
+      "id": "cena-2-revelacao",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "sala",
+      "respiro_segundos": 0.4,
+      "fala": {
+        "texto": "Cada detalhe dessa investigação faz todo o sentido agora!",
+        "characterId": "elena",
+        "duracao_audio_segundos": 4.104,
+        "audio_arquivo": "public/audio/projects/elena-atuacao-8c/cena-2-revelacao.mp3",
+        "visemas_arquivo": "public/audio/projects/elena-atuacao-8c/cena-2-revelacao.visemes.json",
+        "legenda_arquivo": "public/audio/projects/elena-atuacao-8c/cena-2-revelacao.captions.json"
+      },
+      "personagens": [
+        {
+          "characterId": "elena",
+          "posicao": "centro",
+          "acao": "point",
+          "expressao": "determinado"
+        }
+      ],
+      "camera": {
+        "plano": "close",
+        "movimento": "pan-right"
+      },
+      "efeitos": {
+        "particulas": true,
+        "glow": true,
+        "texto_impacto": null
+      },
+      "transicao_entrada": "slide"
+    },
+    {
+      "id": "cena-3-conclusao",
+      "tipo": "fala-personagem",
+      "rota_producao": "hibrida",
+      "cenario": "praca",
+      "respiro_segundos": 0.4,
+      "fala": {
+        "texto": "Agora sim, vamos contar a história completa para todo mundo!",
+        "characterId": "elena",
+        "duracao_audio_segundos": 4.32,
+        "audio_arquivo": "public/audio/projects/elena-atuacao-8c/cena-3-conclusao.mp3",
+        "visemas_arquivo": "public/audio/projects/elena-atuacao-8c/cena-3-conclusao.visemes.json",
+        "legenda_arquivo": "public/audio/projects/elena-atuacao-8c/cena-3-conclusao.captions.json"
+      },
+      "personagens": [
+        {
+          "characterId": "elena",
+          "posicao": "centro",
+          "acao": "cheer",
+          "expressao": "feliz"
+        }
+      ],
+      "camera": {
+        "plano": "medio",
+        "movimento": "zoom-out"
+      },
+      "efeitos": {
+        "particulas": true,
+        "glow": false,
+        "texto_impacto": null
+      },
+      "transicao_entrada": "zoom"
+    }
+  ]
+}

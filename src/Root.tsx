@@ -37,6 +37,7 @@ import {
 import { getTotalDurationFrames, type VideoDocument } from './video/types';
 import exemploVampiraDoc from '../projects/exemplo-vampira/video.json';
 import exemploAnuncioDoc from '../projects/exemplo-anuncio/video.json';
+import elenaAtuacao8CDoc from '../projects/elena-atuacao-8c/video.json';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -409,6 +410,15 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{}}
+      />
+      <Composition
+        id="StoryReel-ElenaAtuacao8C"
+        component={StoryReel as unknown as React.ComponentType<Record<string, unknown>>}
+        durationInFrames={getTotalDurationFrames(elenaAtuacao8CDoc as VideoDocument)}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ document: elenaAtuacao8CDoc as VideoDocument }}
       />
     </>
   );

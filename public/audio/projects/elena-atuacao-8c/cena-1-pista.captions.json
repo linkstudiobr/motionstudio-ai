@@ -1,0 +1,61 @@
+{
+  "cenaId": "cena-1-pista",
+  "source": "fallback-syllable-estimate",
+  "words": [
+    {
+      "word": "Olha",
+      "startSec": 0.04,
+      "endSec": 0.301
+    },
+    {
+      "word": "só",
+      "startSec": 0.301,
+      "endSec": 0.432
+    },
+    {
+      "word": "o",
+      "startSec": 0.432,
+      "endSec": 0.563
+    },
+    {
+      "word": "que",
+      "startSec": 0.563,
+      "endSec": 0.824
+    },
+    {
+      "word": "eu",
+      "startSec": 0.824,
+      "endSec": 1.085
+    },
+    {
+      "word": "encontrei",
+      "startSec": 1.085,
+      "endSec": 1.739
+    },
+    {
+      "word": "escondido",
+      "startSec": 1.739,
+      "endSec": 2.392
+    },
+    {
+      "word": "atrás",
+      "startSec": 2.392,
+      "endSec": 2.784
+    },
+    {
+      "word": "daquela",
+      "startSec": 2.784,
+      "endSec": 3.437
+    },
+    {
+      "word": "porta",
+      "startSec": 3.437,
+      "endSec": 3.829
+    },
+    {
+      "word": "antiga!",
+      "startSec": 3.829,
+      "endSec": 4.352
+    }
+  ]
+}

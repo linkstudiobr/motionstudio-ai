@@ -175,7 +175,8 @@ const KineticWordCaption: React.FC<{
 };
 
 const LipSyncMouthSvg: React.FC<{ viseme: string }> = ({ viseme }) => {
-  if (viseme === 'A') {
+  // Rhubarb A-H / X + legacy M/O/neutral
+  if (viseme === 'D' || viseme === 'H') {
     return (
       <svg width={36} height={24} viewBox="0 0 36 24">
         <ellipse cx={18} cy={12} rx={12} ry={9} fill="#7f1d1d" stroke="#201923" strokeWidth={2} />
@@ -183,14 +184,14 @@ const LipSyncMouthSvg: React.FC<{ viseme: string }> = ({ viseme }) => {
       </svg>
     );
   }
-  if (viseme === 'O') {
+  if (viseme === 'E' || viseme === 'F' || viseme === 'O') {
     return (
       <svg width={36} height={24} viewBox="0 0 36 24">
-        <circle cx={18} cy={12} r={8} fill="#7f1d1d" stroke="#201923" strokeWidth={2} />
+        <circle cx={18} cy={12} r={viseme === 'F' ? 6 : 8} fill="#7f1d1d" stroke="#201923" strokeWidth={2} />
       </svg>
     );
   }
-  if (viseme === 'E') {
+  if (viseme === 'B' || viseme === 'C' || viseme === 'G') {
     return (
       <svg width={36} height={24} viewBox="0 0 36 24">
         <rect x={6} y={7} width={24} height={10} rx={5} fill="#7f1d1d" stroke="#201923" strokeWidth={2} />
@@ -198,7 +199,7 @@ const LipSyncMouthSvg: React.FC<{ viseme: string }> = ({ viseme }) => {
       </svg>
     );
   }
-  if (viseme === 'M') {
+  if (viseme === 'A' || viseme === 'M') {
     return (
       <svg width={36} height={24} viewBox="0 0 36 24">
         <line x1={7} y1={12} x2={29} y2={12} stroke="#201923" strokeWidth={3.5} strokeLinecap="round" />

@@ -1,0 +1,51 @@
+{
+  "cenaId": "cena-2-revelacao",
+  "source": "fallback-syllable-estimate",
+  "words": [
+    {
+      "word": "Cada",
+      "startSec": 0.04,
+      "endSec": 0.318
+    },
+    {
+      "word": "detalhe",
+      "startSec": 0.318,
+      "endSec": 0.873
+    },
+    {
+      "word": "dessa",
+      "startSec": 0.873,
+      "endSec": 1.289
+    },
+    {
+      "word": "investigação",
+      "startSec": 1.289,
+      "endSec": 2.399
+    },
+    {
+      "word": "faz",
+      "startSec": 2.399,
+      "endSec": 2.538
+    },
+    {
+      "word": "todo",
+      "startSec": 2.538,
+      "endSec": 2.815
+    },
+    {
+      "word": "o",
+      "startSec": 2.815,
+      "endSec": 2.954
+    },
+    {
+      "word": "sentido",
+      "startSec": 2.954,
+      "endSec": 3.509
+    },
+    {
+      "word": "agora!",
+      "startSec": 3.509,
+      "endSec": 4.064
+    }
+  ]
+}

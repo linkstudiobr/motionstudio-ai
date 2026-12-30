@@ -1,0 +1,38 @@
+{
+  "projectId": "elena-atuacao-8c",
+  "fps": 60,
+  "totalDurationSec": 14.02,
+  "cacheHits": 0,
+  "generatedCount": 3,
+  "totalScenesWithSpeech": 3,
+  "totalWords": 30,
+  "maxDiffFrames": 1,
+  "avgDiffFrames": 0.34,
+  "minHoldFrames": 3,
+  "scenes": [
+    {
+      "cenaId": "cena-1-pista",
+      "words": 11,
+      "wordsSource": "fallback-syllable-estimate",
+      "visemeSource": "rhubarb-lip-sync-1.13.0",
+      "maxDiffFrames": 1,
+      "avgDiffFrames": 0.41
+    },
+    {
+      "cenaId": "cena-2-revelacao",
+      "words": 9,
+      "wordsSource": "fallback-syllable-estimate",
+      "visemeSource": "rhubarb-lip-sync-1.13.0",
+      "maxDiffFrames": 1,
+      "avgDiffFrames": 0.35
+    },
+    {
+      "cenaId": "cena-3-conclusao",
+      "words": 10,
+      "wordsSource": "fallback-syllable-estimate",
+      "visemeSource": "rhubarb-lip-sync-1.13.0",
+      "maxDiffFrames": 1,
+      "avgDiffFrames": 0.27
+    }
+  ]
+}

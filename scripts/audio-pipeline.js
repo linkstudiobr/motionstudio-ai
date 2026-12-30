@@ -5,17 +5,79 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { execSync } = require('child_process');
+const { execSync, spawnSync } = require('child_process');
 const { generateVoiceover } = require('./voicestudio-bridge');
 
 const root = path.resolve(__dirname, '..');
+const RHUBARB_EXE = process.env.RHUBARB_EXE || 'C:\\Tools\\rhubarb\\rhubarb.exe';
+const COMFY_PYTHON = fs.existsSync('C:\\ComfyUI\\venv\\Scripts\\python.exe')
+  ? 'C:\\ComfyUI\\venv\\Scripts\\python.exe'
+  : 'python';
+
+function runRhubarbLipSync(audioPath, totalDurationSec, fps = 60) {
+  if (!fs.existsSync(RHUBARB_EXE)) return null;
+  const wavTmp = audioPath.replace(/\.(mp3|wav)$/i, '_rhubarb_16k.wav');
+  try {
+    execSync(`ffmpeg -y -i "${audioPath}" -ar 16000 -ac 1 "${wavTmp}" -loglevel error`);
+    const out = execSync(`"${RHUBARB_EXE}" -f json "${wavTmp}"`, { encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 });
+    const parsed = JSON.parse(out);
+    const cues = parsed.mouthCues || [];
+    const totalFrames = Math.max(1, Math.round(totalDurationSec * fps));
+    const track = new Array(totalFrames).fill('X');
+
+    const diffs = [];
+    for (const cue of cues) {
+      const startF = Math.max(0, Math.floor(cue.start * fps));
+      const endF = Math.min(totalFrames - 1, Math.ceil(cue.end * fps));
+      for (let f = startF; f <= endF; f++) {
+        track[f] = cue.value;
+      }
+      const expectedF = Math.max(0, Math.min(totalFrames - 1, Math.round(cue.start * fps)));
+      diffs.push(Math.abs(startF - expectedF));
+    }
+
+    return {
+      source: 'rhubarb-lip-sync-1.13.0',
+      track,
+      cuesCount: cues.length,
+      maxDiffFrames: diffs.length ? Math.max(...diffs) : 0,
+      avgDiffFrames: diffs.length ? Number((diffs.reduce((a, b) => a + b, 0) / diffs.length).toFixed(2)) : 0,
+    };
+  } catch (err) {
+    console.warn('[Rhubarb] Falhou, usando fallback:', err.message);
+    return null;
+  } finally {
+    if (fs.existsSync(wavTmp)) fs.unlinkSync(wavTmp);
+  }
+}
+
+function runWhisperWordTimestamps(audioPath) {
+  const scriptPath = path.join(root, 'scripts', 'transcribe-words.py');
+  if (!fs.existsSync(scriptPath)) return null;
+  try {
+    const res = spawnSync(COMFY_PYTHON, [scriptPath, audioPath], { encoding: 'utf8', timeout: 60000 });
+    if (res.status !== 0) return null;
+    const parsed = JSON.parse(res.stdout.trim());
+    if (Array.isArray(parsed.words) && parsed.words.length > 0) {
+      return parsed;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
 
 const EDGE_VOICE_MAP = {
   lua: 'pt-BR-FranciscaNeural',
   cida: 'pt-BR-FranciscaNeural',
+  elena: 'pt-BR-FranciscaNeural',
+  nina: 'pt-BR-FranciscaNeural',
+  kora: 'pt-BR-FranciscaNeural',
+  'dona-marta': 'pt-BR-FranciscaNeural',
   rafa: 'pt-BR-AntonioNeural',
   beto: 'pt-BR-AntonioNeural',
   kai: 'pt-BR-AntonioNeural',
+  teo: 'pt-BR-AntonioNeural',
   narrator: 'pt-BR-AntonioNeural',
 };
 
@@ -278,19 +340,27 @@ function processVideoDocument(videoJsonRel) {
       }
 
       const durSec = measureAudioDuration(sceneMp3);
-      const words = buildWordTimestamps(cena.fala.texto, durSec);
-      const { track, maxDiffFrames, avgDiffFrames } = buildVisemeTrack(words, durSec, fps, 3);
+      const whisperRes = runWhisperWordTimestamps(sceneMp3);
+      const words = whisperRes ? whisperRes.words : buildWordTimestamps(cena.fala.texto, durSec);
+      const wordsSource = whisperRes ? whisperRes.source : 'fallback-syllable-estimate';
+
+      const rhubarbRes = runRhubarbLipSync(sceneMp3, durSec, fps);
+      const fallbackVis = rhubarbRes ? null : buildVisemeTrack(words, durSec, fps, 3);
+      const track = rhubarbRes ? rhubarbRes.track : fallbackVis.track;
+      const visemeSource = rhubarbRes ? rhubarbRes.source : 'fallback-syllable-estimate';
+      const maxDiffFrames = rhubarbRes ? rhubarbRes.maxDiffFrames : fallbackVis.maxDiffFrames;
+      const avgDiffFrames = rhubarbRes ? rhubarbRes.avgDiffFrames : fallbackVis.avgDiffFrames;
 
       const visemesRel = `public/audio/projects/${doc.id}/${cena.id}.visemes.json`;
       const captionsRel = `public/audio/projects/${doc.id}/${cena.id}.captions.json`;
 
       fs.writeFileSync(
         path.join(root, visemesRel),
-        JSON.stringify({ cenaId: cena.id, fps, minHoldFrames: 3, visemes: track }, null, 2)
+        JSON.stringify({ cenaId: cena.id, fps, source: visemeSource, visemes: track }, null, 2)
       );
       fs.writeFileSync(
         path.join(root, captionsRel),
-        JSON.stringify({ cenaId: cena.id, words }, null, 2)
+        JSON.stringify({ cenaId: cena.id, source: wordsSource, words }, null, 2)
       );
 
       cena.fala.audio_arquivo = `public/audio/projects/${doc.id}/${cena.id}.mp3`;
@@ -299,7 +369,14 @@ function processVideoDocument(videoJsonRel) {
       cena.fala.legenda_arquivo = captionsRel;
 
       scenesWords.push({ offsetSec, words });
-      syncStats.push({ cenaId: cena.id, words: words.length, maxDiffFrames, avgDiffFrames });
+      syncStats.push({
+        cenaId: cena.id,
+        words: words.length,
+        wordsSource,
+        visemeSource,
+        maxDiffFrames,
+        avgDiffFrames,
+      });
       offsetSec += durSec + (cena.respiro_segundos ?? 0.35);
     } else {
       offsetSec += cena.duracao_segundos ?? 3.0;

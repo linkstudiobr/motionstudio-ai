@@ -1,0 +1,56 @@
+{
+  "cenaId": "cena-3-conclusao",
+  "source": "fallback-syllable-estimate",
+  "words": [
+    {
+      "word": "Agora",
+      "startSec": 0.04,
+      "endSec": 0.646
+    },
+    {
+      "word": "sim,",
+      "startSec": 0.646,
+      "endSec": 0.797
+    },
+    {
+      "word": "vamos",
+      "startSec": 0.797,
+      "endSec": 1.251
+    },
+    {
+      "word": "contar",
+      "startSec": 1.251,
+      "endSec": 1.706
+    },
+    {
+      "word": "a",
+      "startSec": 1.706,
+      "endSec": 1.857
+    },
+    {
+      "word": "história",
+      "startSec": 1.857,
+      "endSec": 2.614
+    },
+    {
+      "word": "completa",
+      "startSec": 2.614,
+      "endSec": 3.22
+    },
+    {
+      "word": "para",
+      "startSec": 3.22,
+      "endSec": 3.523
+    },
+    {
+      "word": "todo",
+      "startSec": 3.523,
+      "endSec": 3.826
+    },
+    {
+      "word": "mundo!",
+      "startSec": 3.826,
+      "endSec": 4.28
+    }
+  ]
+}

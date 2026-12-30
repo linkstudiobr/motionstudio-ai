@@ -1,0 +1,37 @@
+{
+  "jobId": "8c-wan22-i2v",
+  "createdAt": "2026-12-30T03:54:56.829Z",
+  "gpuTarget": "A100",
+  "model": "Wan2.2-I2V-A14B (Apache-2.0)",
+  "resolution": "480x832 (com upscale RealESRGAN 2x na montagem)",
+  "estimatedTimeMin": 8.8,
+  "estimatedComputeUnits": 1.72,
+  "checkpointPerScene": true,
+  "driveOutputDir": "/content/drive/MyDrive/MotionStudio_Jobs/8c-wan22-i2v",
+  "scenes": [
+    {
+      "id": "cena_1",
+      "image": "cena_1.png",
+      "prompt": "subtle camera push-in, character blinking naturally, wind moving scarf gently, 2D painted cartoon animation, smooth 16fps",
+      "frames": 49,
+      "width": 480,
+      "height": 832
+    },
+    {
+      "id": "cena_3",
+      "image": "cena_3.png",
+      "prompt": "character looking surprised holding flashlight, dust particles floating in warm light, subtle head turn, 2D painted cartoon animation",
+      "frames": 49,
+      "width": 480,
+      "height": 832
+    },
+    {
+      "id": "cena_6",
+      "image": "cena_6.png",
+      "prompt": "character walking gently and waving at camera, golden hour park background parallax, 2D painted cartoon animation",
+      "frames": 49,
+      "width": 480,
+      "height": 832
+    }
+  ]
+}
